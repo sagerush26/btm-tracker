@@ -5,7 +5,7 @@
     "Performance": 114,
     "Other": 101,
     "Center Console": 26,
-    "Pontoon / Tritoon": 251,
+    "Pontoon / Tritoon": 252,
     "Wakeboard / Ski": 51,
     "Fishing": 53,
     "Yacht": 15,
@@ -15,7 +15,7 @@
   "soldByLengthBand": {},
   "soldByCondition": {
     "New": 3717,
-    "Used": 2445
+    "Used": 2446
   },
   "soldByBrand": {
     "Cruisers Yachts": 1,
@@ -54,7 +54,7 @@
     "Tige": 3,
     "Donzi": 1,
     "Tiara Yachts": 1,
-    "Barletta": 1,
+    "Barletta": 2,
     "Yamaha": 11,
     "Scarab": 5,
     "HCB": 2,
@@ -88,7 +88,7 @@
     "Stateamind Water Sports": 139,
     "All About Boats": 24,
     "Village Marina & Yacht Club": 62,
-    "Big Thunder Marine": 111,
+    "Big Thunder Marine": 112,
     "Surdyke Yamaha & Marina": 346
   },
   "addedByCategory": {
@@ -763,6 +763,12 @@
       "totalMarket": 1181,
       "btm": 208,
       "competitors": 973
+    },
+    {
+      "date": "2026-11-28",
+      "totalMarket": 1180,
+      "btm": 207,
+      "competitors": 973
     }
   ],
   "priceTrend": [
@@ -1335,19 +1341,14 @@
       "date": "2026-11-27",
       "marketAvg": 221471.03,
       "btmAvg": 252836.66
+    },
+    {
+      "date": "2026-11-28",
+      "marketAvg": 221564.84,
+      "btmAvg": 253522.92
     }
   ],
   "recentlySold": [
-    {
-      "date": "2026-11-03",
-      "scanId": "scan-20261103",
-      "dealer": "Iguana Marine Group",
-      "competitorId": "iguana-marine",
-      "count": 1,
-      "previousTotal": 101,
-      "newTotal": 100,
-      "detail": "Inventory decreased by 1 (was 101, now 100). New: 66, Used: 34. Reflects the normal one-day change since the prior scan on 2026-11-02."
-    },
     {
       "date": "2026-11-03",
       "scanId": "scan-20261103",
@@ -1837,6 +1838,16 @@
       "previousTotal": 55,
       "newTotal": 54,
       "detail": "Inventory decreased by 1 (was 55, now 54). New: 17, Used: 37. Reflects the normal one-day change since the prior scan on 2026-11-26."
+    },
+    {
+      "date": "2026-11-28",
+      "scanId": "scan-20261128",
+      "dealer": "Big Thunder Marine",
+      "competitorId": "big-thunder-marine",
+      "count": 1,
+      "previousTotal": 208,
+      "newTotal": 207,
+      "detail": "Inventory decreased by 1 (was 208, now 207). New: 110, Used: 97. Reflects the normal one-day change since the prior scan on 2026-11-27."
     }
   ],
   "recentlyAdded": [
@@ -4229,14 +4240,19 @@
       "date": "2026-11-27",
       "type": "data_quality",
       "text": "Nightly scan completed 2026-11-27 (scan-20261127). 1 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: martys-marine."
+    },
+    {
+      "date": "2026-11-28",
+      "type": "data_quality",
+      "text": "Nightly scan completed 2026-11-28 (scan-20261128). 2 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: martys-marine, premier-advantage."
     }
   ],
   "summary": {
-    "date": "2026-11-27",
-    "scanId": "scan-20261127",
-    "marketTotal": 1181,
+    "date": "2026-11-28",
+    "scanId": "scan-20261128",
+    "marketTotal": 1180,
     "credibleChangesCount": 1,
-    "soldCount": 1862,
+    "soldCount": 1863,
     "addedCount": 1079
   },
   "addedByDealer": {
