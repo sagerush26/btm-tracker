@@ -885,8 +885,8 @@
     "marinemax": {
       "name": "MarineMax",
       "isOwn": false,
-      "total": 46,
-      "new": 23,
+      "total": 47,
+      "new": 24,
       "used": 23,
       "category": {
         "Cruiser / Cabin": 15,
@@ -896,11 +896,12 @@
         "Other": 1,
         "Wakeboard / Ski": 1,
         "Pontoon / Tritoon": 4,
-        "Bowrider": 2
+        "Bowrider": 2,
+        "Center Console": 1
       },
       "brand": {
         "Sea Ray": 25,
-        "Boston Whaler": 3,
+        "Boston Whaler": 4,
         "Chaparral": 1,
         "Sunseeker": 1,
         "Aviara": 3,
@@ -1046,6 +1047,10 @@
         ],
         [
           30381,
+          "new"
+        ],
+        [
+          64522,
           "new"
         ],
         [
@@ -1446,7 +1451,7 @@
           "used"
         ],
         [
-          849950,
+          799950,
           "used"
         ],
         [
@@ -2029,13 +2034,13 @@
       "new": 17,
       "used": 37,
       "category": {
-        "Bowrider": 40,
-        "Performance": 1,
-        "Wakeboard / Ski": 6,
-        "Fishing": 1,
-        "Yacht": 1,
         "Pontoon / Tritoon": 3,
-        "Cruiser / Cabin": 2
+        "Fishing": 1,
+        "Wakeboard / Ski": 6,
+        "Bowrider": 40,
+        "Cruiser / Cabin": 2,
+        "Yacht": 1,
+        "Performance": 1
       },
       "brand": {
         "Carver": 1,
@@ -2756,17 +2761,17 @@
     "formula-boats-mo": {
       "name": "Formula Boats of Missouri",
       "isOwn": false,
-      "total": 29,
-      "new": 15,
+      "total": 30,
+      "new": 16,
       "used": 14,
       "category": {
         "Center Console": 1,
         "Cruiser / Cabin": 2,
-        "Bowrider": 24,
+        "Bowrider": 25,
         "Other": 2
       },
       "brand": {
-        "Formula": 26,
+        "Formula": 27,
         "Cobalt": 1,
         "Regal": 1,
         "Chaparral": 1
@@ -2835,7 +2840,7 @@
       ],
       "priceLow": 69995,
       "priceHigh": 914454,
-      "priceQuality": "partial-52pct"
+      "priceQuality": "partial-50pct"
     },
     "performance-marine": {
       "name": "Performance Marine Watersports",
@@ -3015,34 +3020,35 @@
     "heartland-marine": {
       "name": "Heartland Marine",
       "isOwn": false,
-      "total": 64,
-      "new": 24,
-      "used": 40,
+      "total": 67,
+      "new": 25,
+      "used": 42,
       "category": {
-        "Pontoon / Tritoon": 29,
+        "Pontoon / Tritoon": 30,
         "Wakeboard / Ski": 1,
         "Cruiser / Cabin": 1,
-        "Bowrider": 18,
+        "Bowrider": 19,
+        "Power": 1,
         "Other": 15
       },
       "brand": {
         "South": 3,
         "Southbay": 4,
-        "Chaparral": 6,
+        "Chaparral": 7,
         "Cobalt": 1,
         "Manitou": 1,
         "Bennington": 3,
-        "Sylvan": 17,
+        "Sylvan": 18,
         "Crownline": 2,
         "Regal": 5,
         "Monterey": 2,
-        "Sea Ray": 3,
+        "Sea Ray": 4,
         "Formula": 2,
         "Baja": 1,
         "MasterCraft": 1,
         "JC": 1,
-        "Ebbtide": 1,
         "Crest": 1,
+        "Ebbtide": 1,
         "Four Winns": 3,
         "Lowe": 2,
         "Misty Harbor": 1,
@@ -3094,6 +3100,10 @@
         ],
         [
           114900,
+          "new"
+        ],
+        [
+          109900,
           "new"
         ],
         [
@@ -3230,6 +3240,10 @@
         ],
         [
           29900,
+          "used"
+        ],
+        [
+          25900,
           "used"
         ],
         [
