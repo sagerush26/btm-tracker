@@ -319,20 +319,55 @@ def _parse_page(page_html: str, condition: str) -> list:
     return listings
 
 
+BOATS_FOR_SALE_PATH = "/boats-for-sale/"  # Sage supplied 2026-11-30; Boats Group site, 10 per page at /boats-for-sale/N/
+BOWRIDER_BRANDS = ("chaparral", "cobalt", "regal", "sea ray", "crownline", "four winns", "monterey")
+
+
+def _scrape_boats_for_sale() -> list:
+    """UPDATE 2026-11-30: the dealer's live inventory is the Boats Group listing at /boats-for-sale/
+    ("1 to 10 of 45 Results"). Each card is <div class="col-xs-12 boat list-group-item"> with
+    data-boat-* attributes, the price in .main-boat-price and condition in class "boat-image New|Used"."""
+    out, seen = [], set()
+    for page in range(1, 30):
+        url = f"{BASE_URL}{BOATS_FOR_SALE_PATH}" + ("" if page == 1 else f"{page}/")
+        page_html = _fetch(url)
+        if not page_html:
+            break
+        cards = page_html.split('<div class="col-xs-12 boat list-group-item">')[1:]
+        if not cards:
+            break
+        for c in cards:
+            def g(rx):
+                m = re.search(rx, c, re.S)
+                return m.group(1).strip() if m else None
+            bid = g(r'data-boat-id="(\d+)"')
+            if not bid or bid in seen:
+                continue
+            seen.add(bid)
+            make = html.unescape(g(r'data-boat-make="([^"]*)"') or "")
+            model = html.unescape(g(r'data-boat-model="([^"]*)"') or "")
+            year = g(r'data-boat-year="(\d+)"') or ""
+            name = f"{year} {make} {model}".strip()
+            cond = (g(r'class="boat-image ([A-Za-z\-]+)') or "").lower()
+            ptxt = html.unescape(re.sub(r"<[^>]+>", "", g(r'main-boat-price[^>]*>(.*?)</div>') or ""))
+            pm = PRICE_RE.search(ptxt)
+            price = int(round(float(pm.group(1).replace(",", "")))) if pm else None
+            cat = "Bowrider" if make.lower() in BOWRIDER_BRANDS else _normalize_category(name)
+            out.append({"key": bid, "name": name, "condition": "new" if cond == "new" else "used",
+                        "brand": _extract_brand(name) if make.lower() in ("barletta", "playcraft") else (make or _extract_brand(name)),
+                        "category": cat, "price": price})
+        if len(cards) < 10:
+            break
+        time.sleep(0.3)
+    return out
+
+
 def scrape() -> dict:
-    """Scrape Marty's Marine's full public inventory.
-
-    Fetches the three static inventory pages (/inventory, /clearance-inventory
-    for new stock, /used-inventory for used/trade-in stock). Each page is
-    fully server-rendered HTML with no pagination, so a single GET per page
-    is sufficient. Listings marked "Sold" are excluded. Listings appearing on
-    more than one page (observed for at least one clearance-priced new unit)
-    are de-duplicated by their detail-page href.
-    """
+    """Scrape Marty's Marine's public inventory from /boats-for-sale/ (all pages).
+    Falls back to the older Duda pages only if that listing returns nothing."""
+    all_listings = _scrape_boats_for_sale()
     seen_keys = set()
-    all_listings = []
-
-    for path, condition in INVENTORY_PAGES:
+    for path, condition in ([] if all_listings else INVENTORY_PAGES):
         url = f"{BASE_URL}{path}"
         page_html = _fetch(url)
         if not page_html:

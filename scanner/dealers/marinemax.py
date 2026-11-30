@@ -49,7 +49,11 @@ import requests
 
 DEALER_ID = "marinemax"
 DEALER_NAME = "MarineMax"
-BASE_PRODUCTS_URL = "https://www.marinemax.com/collections/all/products.json"
+# UPDATE 2026-11-30: MarineMax has a Lake Ozark store collection (Sage supplied
+# https://www.marinemax.com/collections/stores-lake-ozark). One small request instead of ~12 national pages,
+# which were getting 429 rate-limit errors. The handle token filter below still applies.
+BASE_PRODUCTS_URL = "https://www.marinemax.com/collections/stores-lake-ozark/products.json"
+FALLBACK_PRODUCTS_URL = "https://www.marinemax.com/collections/all/products.json"
 LOCATION_TOKEN = "lake-ozark"  # Lake of the Ozarks store, embedded in product handles
 PAGE_LIMIT = 250
 MAX_PAGES = 40  # safety cap (national catalog is ~3000 products / 250 per page = ~12 pages)
@@ -136,12 +140,28 @@ def _strip_html(html: str) -> str:
 
 
 def _fetch_all_products(session: requests.Session) -> list[dict]:
+    for url in (BASE_PRODUCTS_URL, FALLBACK_PRODUCTS_URL):
+        try:
+            products = _fetch_from(session, url)
+            if products:
+                return products
+        except requests.RequestException:
+            if url == FALLBACK_PRODUCTS_URL:
+                raise
+    return []
+
+
+def _fetch_from(session: requests.Session, url: str) -> list[dict]:
     """Fetch MarineMax's full Shopify catalog via the JSON API, paginating
     until an empty page is returned."""
     all_products: list[dict] = []
     for page in range(1, MAX_PAGES + 1):
         params = {"limit": PAGE_LIMIT, "page": page}
-        resp = session.get(BASE_PRODUCTS_URL, params=params, timeout=REQUEST_TIMEOUT)
+        for wait in (0, 10, 30):
+            time.sleep(wait)
+            resp = session.get(url, params=params, timeout=REQUEST_TIMEOUT)
+            if resp.status_code != 429:
+                break
         resp.raise_for_status()
         data = resp.json()
         products = data.get("products", [])

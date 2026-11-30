@@ -245,8 +245,19 @@ def _get_price_dollars(product: dict) -> Optional[int]:
     return round(cents / divisor)
 
 
+def _is_real_unit(product: dict) -> bool:
+    """UPDATE 2026-11-30: the Store API also returns manufacturer brochure pages filed under the
+    "Showroom Display" category (no year, mostly $0) and units in "Sold Boats". Those aren't boats for
+    sale on https://premieradvantagemarine.com/boats-for-sale/, so they're excluded (73 products -> 34)."""
+    for c in product.get("categories") or []:
+        tag = f"{c.get('slug', '')} {c.get('name', '')}".lower()
+        if "showroom-display" in tag or "showroom display" in tag or "sold-boats" in tag or "sold boats" in tag:
+            return False
+    return True
+
+
 def scrape() -> dict:
-    products = _fetch_all_products()
+    products = [p for p in _fetch_all_products() if _is_real_unit(p)]
 
     total = len(products)
     new_count = 0
