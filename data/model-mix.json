@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T19:30:44.224792+00:00",
+  "lastUpdated": "2026-11-30T19:52:03.386556+00:00",
   "dealers": [
     {
       "id": "big-thunder-marine",
@@ -235,13 +235,13 @@
         "Used": 37
       },
       "byCategory": {
-        "Cruiser / Cabin": 2,
+        "Yacht": 1,
         "Performance": 1,
-        "Wakeboard / Ski": 6,
+        "Bowrider": 40,
         "Pontoon / Tritoon": 3,
         "Fishing": 1,
-        "Yacht": 1,
-        "Bowrider": 40
+        "Wakeboard / Ski": 6,
+        "Cruiser / Cabin": 2
       },
       "byBrand": {
         "Carver": 1,
@@ -326,30 +326,30 @@
       "id": "premier-advantage",
       "name": "Premier Advantage Marine",
       "isOwn": false,
-      "totalBoats": 34,
+      "totalBoats": 73,
       "newBoats": 11,
-      "usedBoats": 23,
-      "avgPriceNew": 92015.0,
-      "avgPriceUsed": 46969.57,
+      "usedBoats": 62,
+      "avgPriceNew": 99813.18,
+      "avgPriceUsed": 47536.6,
       "byCondition": {
         "New": 11,
-        "Used": 23
+        "Used": 62
       },
       "byCategory": {
         "Pontoon / Tritoon": 5,
-        "Wakeboard / Ski": 0,
-        "Center Console": 2,
-        "Cruiser / Cabin": 5,
-        "Bowrider": 20,
+        "Wakeboard / Ski": 5,
+        "Center Console": 3,
+        "Cruiser / Cabin": 6,
+        "Bowrider": 38,
         "Performance": 0,
         "Yacht": 0,
-        "Fishing": 2,
+        "Fishing": 16,
         "Power": 0,
         "Other": 0
       },
       "byBrand": {
         "Fountain": 1,
-        "Four Winns": 9,
+        "Four Winns": 33,
         "Sea Ray": 2,
         "Regal": 1,
         "Chaparral": 4,
@@ -357,8 +357,8 @@
         "Baja": 1,
         "Scarab": 1,
         "Bennington": 2,
-        "Wellcraft": 2,
-        "Alumacraft": 2
+        "Wellcraft": 3,
+        "Alumacraft": 16
       },
       "byLength": {},
       "byPropulsion": {}
@@ -367,23 +367,23 @@
       "id": "formula-boats-mo",
       "name": "Formula Boats of Missouri",
       "isOwn": false,
-      "totalBoats": 30,
-      "newBoats": 16,
+      "totalBoats": 31,
+      "newBoats": 17,
       "usedBoats": 14,
       "avgPriceNew": 914454.0,
       "avgPriceUsed": 273182.86,
       "byCondition": {
-        "New": 16,
+        "New": 17,
         "Used": 14
       },
       "byCategory": {
         "Center Console": 1,
         "Cruiser / Cabin": 2,
-        "Bowrider": 25,
+        "Bowrider": 26,
         "Other": 2
       },
       "byBrand": {
-        "Formula": 27,
+        "Formula": 28,
         "Cobalt": 1,
         "Regal": 1,
         "Chaparral": 1
@@ -459,8 +459,8 @@
         "Baja": 1,
         "MasterCraft": 1,
         "JC": 1,
-        "Crest": 1,
         "Ebbtide": 1,
+        "Crest": 1,
         "Four Winns": 3,
         "Lowe": 2,
         "Misty Harbor": 1,
@@ -681,37 +681,37 @@
     }
   ],
   "marketTotals": {
-    "totalBoats": 1147,
-    "newBoats": 596,
-    "usedBoats": 547,
+    "totalBoats": 1187,
+    "newBoats": 597,
+    "usedBoats": 586,
     "byCondition": {
-      "New": 596,
-      "Used": 547
+      "New": 597,
+      "Used": 586
     },
     "byCategory": {
       "Pontoon / Tritoon": 299,
-      "Wakeboard / Ski": 160,
-      "Center Console": 93,
-      "Cruiser / Cabin": 87,
-      "Bowrider": 229,
+      "Wakeboard / Ski": 165,
+      "Center Console": 94,
+      "Cruiser / Cabin": 88,
+      "Bowrider": 248,
       "Performance": 94,
       "Yacht": 29,
-      "Fishing": 53,
+      "Fishing": 67,
       "Power": 13,
       "Other": 90
     },
     "byBrand": {
       "Chaparral": 63,
       "Bennington": 58,
+      "Four Winns": 54,
       "Godfrey": 52,
+      "Formula": 48,
       "Cobalt": 47,
-      "Formula": 47,
       "MasterCraft": 45,
       "Sea Ray": 44,
       "Regal": 44,
       "Barletta": 44,
       "Yamaha": 30,
-      "Four Winns": 30,
       "Crownline": 28,
       "Viaggio": 27,
       "Tige": 25,
@@ -725,6 +725,7 @@
       "Sylvan": 18,
       "G3": 18,
       "Cigarette": 16,
+      "Alumacraft": 16,
       "SunCatcher": 16,
       "Axis": 14,
       "MB Sports": 13,
@@ -752,6 +753,7 @@
       "South Bay": 5,
       "Outerlimits": 4,
       "Performance Powerboats": 4,
+      "Wellcraft": 4,
       "HCB": 4,
       "Lowe": 4,
       "Robalo": 4,
@@ -763,7 +765,6 @@
       "Aviara": 3,
       "Ranger": 3,
       "Baja": 3,
-      "Wellcraft": 3,
       "Tiara Yachts": 3,
       "Manitou": 3,
       "Coach Pontoons": 3,
@@ -784,7 +785,6 @@
       "Black Thunder Powerboats": 2,
       "Avalon": 2,
       "Caymas": 2,
-      "Alumacraft": 2,
       "Misty Harbor": 2,
       "Sun Tracker": 2,
       "Sea": 2,

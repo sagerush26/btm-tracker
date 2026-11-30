@@ -2031,13 +2031,13 @@
       "new": 17,
       "used": 37,
       "category": {
-        "Cruiser / Cabin": 2,
+        "Yacht": 1,
         "Performance": 1,
-        "Wakeboard / Ski": 6,
+        "Bowrider": 40,
         "Pontoon / Tritoon": 3,
         "Fishing": 1,
-        "Yacht": 1,
-        "Bowrider": 40
+        "Wakeboard / Ski": 6,
+        "Cruiser / Cabin": 2
       },
       "brand": {
         "Carver": 1,
@@ -2577,24 +2577,24 @@
     "premier-advantage": {
       "name": "Premier Advantage Marine",
       "isOwn": false,
-      "total": 34,
+      "total": 73,
       "new": 11,
-      "used": 23,
+      "used": 62,
       "category": {
         "Pontoon / Tritoon": 5,
-        "Wakeboard / Ski": 0,
-        "Center Console": 2,
-        "Cruiser / Cabin": 5,
-        "Bowrider": 20,
+        "Wakeboard / Ski": 5,
+        "Center Console": 3,
+        "Cruiser / Cabin": 6,
+        "Bowrider": 38,
         "Performance": 0,
         "Yacht": 0,
-        "Fishing": 2,
+        "Fishing": 16,
         "Power": 0,
         "Other": 0
       },
       "brand": {
         "Fountain": 1,
-        "Four Winns": 9,
+        "Four Winns": 33,
         "Sea Ray": 2,
         "Regal": 1,
         "Chaparral": 4,
@@ -2602,8 +2602,8 @@
         "Baja": 1,
         "Scarab": 1,
         "Bennington": 2,
-        "Wellcraft": 2,
-        "Alumacraft": 2
+        "Wellcraft": 3,
+        "Alumacraft": 16
       },
       "prices": [
         [
@@ -2645,6 +2645,10 @@
         [
           32900,
           "used"
+        ],
+        [
+          152995,
+          "new"
         ],
         [
           89900,
@@ -2740,27 +2744,31 @@
         ],
         [
           67215,
-          "new"
+          "used"
+        ],
+        [
+          40900,
+          "used"
         ]
       ],
       "priceLow": 9900,
       "priceHigh": 239995,
-      "priceQuality": "full"
+      "priceQuality": "partial-49pct"
     },
     "formula-boats-mo": {
       "name": "Formula Boats of Missouri",
       "isOwn": false,
-      "total": 30,
-      "new": 16,
+      "total": 31,
+      "new": 17,
       "used": 14,
       "category": {
         "Center Console": 1,
         "Cruiser / Cabin": 2,
-        "Bowrider": 25,
+        "Bowrider": 26,
         "Other": 2
       },
       "brand": {
-        "Formula": 27,
+        "Formula": 28,
         "Cobalt": 1,
         "Regal": 1,
         "Chaparral": 1
@@ -2829,7 +2837,7 @@
       ],
       "priceLow": 69995,
       "priceHigh": 914454,
-      "priceQuality": "partial-50pct"
+      "priceQuality": "partial-48pct"
     },
     "performance-marine": {
       "name": "Performance Marine Watersports",
@@ -3036,8 +3044,8 @@
         "Baja": 1,
         "MasterCraft": 1,
         "JC": 1,
-        "Crest": 1,
         "Ebbtide": 1,
+        "Crest": 1,
         "Four Winns": 3,
         "Lowe": 2,
         "Misty Harbor": 1,

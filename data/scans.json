@@ -58566,13 +58566,13 @@
           "avgPriceUsed": 132761.95,
           "priceRange": "$9,800 - $509,114",
           "category": {
-            "Cruiser / Cabin": 2,
+            "Yacht": 1,
             "Performance": 1,
-            "Wakeboard / Ski": 6,
+            "Bowrider": 40,
             "Pontoon / Tritoon": 3,
             "Fishing": 1,
-            "Yacht": 1,
-            "Bowrider": 40
+            "Wakeboard / Ski": 6,
+            "Cruiser / Cabin": 2
           },
           "brand": {
             "Carver": 1,
@@ -58647,28 +58647,28 @@
         },
         {
           "competitorId": "premier-advantage",
-          "totalBoats": 34,
+          "totalBoats": 73,
           "newBoats": 11,
-          "usedBoats": 23,
-          "avgPrice": 61543.09,
-          "avgPriceNew": 92015.0,
-          "avgPriceUsed": 46969.57,
+          "usedBoats": 62,
+          "avgPrice": 63510.0,
+          "avgPriceNew": 99813.18,
+          "avgPriceUsed": 47536.6,
           "priceRange": "$9,900 - $239,995",
           "category": {
             "Pontoon / Tritoon": 5,
-            "Wakeboard / Ski": 0,
-            "Center Console": 2,
-            "Cruiser / Cabin": 5,
-            "Bowrider": 20,
+            "Wakeboard / Ski": 5,
+            "Center Console": 3,
+            "Cruiser / Cabin": 6,
+            "Bowrider": 38,
             "Performance": 0,
             "Yacht": 0,
-            "Fishing": 2,
+            "Fishing": 16,
             "Power": 0,
             "Other": 0
           },
           "brand": {
             "Fountain": 1,
-            "Four Winns": 9,
+            "Four Winns": 33,
             "Sea Ray": 2,
             "Regal": 1,
             "Chaparral": 4,
@@ -58676,14 +58676,14 @@
             "Baja": 1,
             "Scarab": 1,
             "Bennington": 2,
-            "Wellcraft": 2,
-            "Alumacraft": 2
+            "Wellcraft": 3,
+            "Alumacraft": 16
           }
         },
         {
           "competitorId": "formula-boats-mo",
-          "totalBoats": 30,
-          "newBoats": 16,
+          "totalBoats": 31,
+          "newBoats": 17,
           "usedBoats": 14,
           "avgPrice": 315934.27,
           "avgPriceNew": 914454.0,
@@ -58692,11 +58692,11 @@
           "category": {
             "Center Console": 1,
             "Cruiser / Cabin": 2,
-            "Bowrider": 25,
+            "Bowrider": 26,
             "Other": 2
           },
           "brand": {
-            "Formula": 27,
+            "Formula": 28,
             "Cobalt": 1,
             "Regal": 1,
             "Chaparral": 1
@@ -58760,8 +58760,8 @@
             "Baja": 1,
             "MasterCraft": 1,
             "JC": 1,
-            "Crest": 1,
             "Ebbtide": 1,
+            "Crest": 1,
             "Four Winns": 3,
             "Lowe": 2,
             "Misty Harbor": 1,
@@ -68235,31 +68235,16 @@
     {
       "scanId": "scan-20261130",
       "date": "2026-11-30",
-      "competitorId": "premier-advantage",
-      "dealerId": "premier-advantage",
-      "dealerName": "Premier Advantage Marine",
-      "previousTotal": 73,
-      "newTotal": 34,
-      "change": -39,
-      "type": "inventory_decrease",
-      "count": 39,
-      "description": "Premier Advantage Marine: 73 -> 34 (-39)",
-      "detail": "Inventory decreased by 39 (was 73, now 34). New: 11, Used: 23. Reflects the normal one-day change since the prior scan on 2026-11-29.",
-      "note": "Reflects the normal one-day change since the prior scan on 2026-11-29."
-    },
-    {
-      "scanId": "scan-20261130",
-      "date": "2026-11-30",
       "competitorId": "formula-boats-mo",
       "dealerId": "formula-boats-mo",
       "dealerName": "Formula Boats of Missouri",
       "previousTotal": 29,
-      "newTotal": 30,
-      "change": 1,
+      "newTotal": 31,
+      "change": 2,
       "type": "inventory_increase",
-      "count": 1,
-      "description": "Formula Boats of Missouri: 29 -> 30 (+1)",
-      "detail": "Inventory increased by 1 (was 29, now 30). New: 16, Used: 14. Reflects the normal one-day change since the prior scan on 2026-11-29.",
+      "count": 2,
+      "description": "Formula Boats of Missouri: 29 -> 31 (+2)",
+      "detail": "Inventory increased by 2 (was 29, now 31). New: 17, Used: 14. Reflects the normal one-day change since the prior scan on 2026-11-29.",
       "note": "Reflects the normal one-day change since the prior scan on 2026-11-29."
     },
     {
@@ -68293,5 +68278,5 @@
       "note": "Reflects the normal one-day change since the prior scan on 2026-11-29."
     }
   ],
-  "lastUpdated": "2026-11-30T19:30:44.224792+00:00"
+  "lastUpdated": "2026-11-30T19:52:03.386556+00:00"
 }
