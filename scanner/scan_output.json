@@ -3,15 +3,15 @@
     "big-thunder-marine": {
       "name": "Big Thunder Marine",
       "isOwn": true,
-      "total": 207,
+      "total": 208,
       "new": 110,
-      "used": 97,
+      "used": 98,
       "category": {
         "Pontoon / Tritoon": 44,
         "Wakeboard / Ski": 53,
         "Center Console": 37,
         "Cruiser / Cabin": 23,
-        "Bowrider": 19,
+        "Bowrider": 20,
         "Performance": 14,
         "Yacht": 4,
         "Fishing": 0,
@@ -64,6 +64,7 @@
         "Heritage": 1,
         "Crest": 1,
         "Moomba": 1,
+        "Crownline": 1,
         "Princecraft": 1,
         "Chaparral": 2,
         "Correct Craft": 1,
@@ -722,6 +723,10 @@
           "used"
         ],
         [
+          64900,
+          "used"
+        ],
+        [
           59990,
           "used"
         ],
@@ -885,34 +890,62 @@
     "marinemax": {
       "name": "MarineMax",
       "isOwn": false,
-      "total": 47,
-      "new": 24,
+      "total": 45,
+      "new": 22,
       "used": 23,
       "category": {
-        "Cruiser / Cabin": 15,
         "Fishing": 4,
+        "Pontoon / Tritoon": 5,
+        "Center Console": 1,
+        "Performance": 6,
+        "Cruiser / Cabin": 14,
         "Yacht": 11,
-        "Performance": 8,
         "Other": 1,
         "Wakeboard / Ski": 1,
-        "Pontoon / Tritoon": 4,
-        "Bowrider": 2,
-        "Center Console": 1
+        "Bowrider": 2
       },
       "brand": {
-        "Sea Ray": 25,
-        "Boston Whaler": 4,
-        "Chaparral": 1,
+        "Sea Ray": 23,
+        "Harris": 5,
+        "Boston Whaler": 3,
         "Sunseeker": 1,
+        "Regal": 1,
+        "Chaparral": 1,
         "Aviara": 3,
         "Nautique": 1,
-        "Azimut": 1,
-        "Regal": 1,
         "Cruisers Yachts": 5,
-        "Harris": 4,
-        "Saxdor": 1
+        "Saxdor": 1,
+        "Azimut": 1
       },
       "prices": [
+        [
+          208762,
+          "new"
+        ],
+        [
+          91567,
+          "new"
+        ],
+        [
+          83879,
+          "new"
+        ],
+        [
+          64522,
+          "new"
+        ],
+        [
+          199900,
+          "used"
+        ],
+        [
+          149900,
+          "used"
+        ],
+        [
+          811639,
+          "new"
+        ],
         [
           64900,
           "used"
@@ -920,6 +953,38 @@
         [
           39900,
           "used"
+        ],
+        [
+          1499999,
+          "used"
+        ],
+        [
+          149900,
+          "used"
+        ],
+        [
+          531006,
+          "new"
+        ],
+        [
+          249900,
+          "used"
+        ],
+        [
+          189900,
+          "used"
+        ],
+        [
+          598379,
+          "used"
+        ],
+        [
+          149900,
+          "used"
+        ],
+        [
+          200906,
+          "new"
         ],
         [
           97900,
@@ -930,27 +995,7 @@
           "used"
         ],
         [
-          149900,
-          "used"
-        ],
-        [
-          349900,
-          "used"
-        ],
-        [
-          165000,
-          "used"
-        ],
-        [
-          149900,
-          "used"
-        ],
-        [
-          149900,
-          "used"
-        ],
-        [
-          249900,
+          289000,
           "used"
         ],
         [
@@ -958,23 +1003,7 @@
           "used"
         ],
         [
-          189900,
-          "used"
-        ],
-        [
-          199900,
-          "used"
-        ],
-        [
-          289000,
-          "used"
-        ],
-        [
-          1499999,
-          "used"
-        ],
-        [
-          353186,
+          679000,
           "used"
         ],
         [
@@ -982,36 +1011,48 @@
           "used"
         ],
         [
-          524900,
+          422256,
+          "new"
+        ],
+        [
+          1283611,
+          "new"
+        ],
+        [
+          189900,
           "used"
         ],
         [
-          679000,
+          165000,
           "used"
+        ],
+        [
+          583181,
+          "new"
+        ],
+        [
+          922918,
+          "new"
+        ],
+        [
+          349900,
+          "used"
+        ],
+        [
+          395401,
+          "new"
         ],
         [
           1999900,
           "used"
         ],
         [
+          1390926,
+          "new"
+        ],
+        [
           549000,
           "used"
-        ],
-        [
-          598379,
-          "used"
-        ],
-        [
-          809000,
-          "new"
-        ],
-        [
-          665783,
-          "new"
-        ],
-        [
-          834530,
-          "new"
         ],
         [
           267123,
@@ -1022,11 +1063,11 @@
           "new"
         ],
         [
-          189900,
-          "used"
+          1177488,
+          "new"
         ],
         [
-          188771,
+          665783,
           "new"
         ],
         [
@@ -1034,11 +1075,7 @@
           "new"
         ],
         [
-          1177488,
-          "new"
-        ],
-        [
-          922918,
+          188771,
           "new"
         ],
         [
@@ -1046,63 +1083,23 @@
           "new"
         ],
         [
-          30381,
+          524900,
+          "used"
+        ],
+        [
+          809000,
           "new"
         ],
         [
-          64522,
-          "new"
+          353186,
+          "used"
         ],
         [
-          583181,
-          "new"
-        ],
-        [
-          1283611,
-          "new"
-        ],
-        [
-          1390926,
-          "new"
-        ],
-        [
-          200906,
-          "new"
-        ],
-        [
-          110469,
-          "new"
-        ],
-        [
-          395401,
-          "new"
-        ],
-        [
-          239832,
-          "new"
-        ],
-        [
-          227389,
-          "new"
-        ],
-        [
-          422256,
-          "new"
-        ],
-        [
-          811639,
-          "new"
-        ],
-        [
-          99502,
-          "new"
-        ],
-        [
-          531006,
+          834530,
           "new"
         ]
       ],
-      "priceLow": 30381,
+      "priceLow": 39900,
       "priceHigh": 1999900,
       "priceQuality": "full"
     },
@@ -2034,13 +2031,13 @@
       "new": 17,
       "used": 37,
       "category": {
+        "Cruiser / Cabin": 2,
+        "Performance": 1,
+        "Wakeboard / Ski": 6,
         "Pontoon / Tritoon": 3,
         "Fishing": 1,
-        "Wakeboard / Ski": 6,
-        "Bowrider": 40,
-        "Cruiser / Cabin": 2,
         "Yacht": 1,
-        "Performance": 1
+        "Bowrider": 40
       },
       "brand": {
         "Carver": 1,
@@ -2580,24 +2577,24 @@
     "premier-advantage": {
       "name": "Premier Advantage Marine",
       "isOwn": false,
-      "total": 73,
-      "new": 12,
-      "used": 61,
+      "total": 34,
+      "new": 11,
+      "used": 23,
       "category": {
         "Pontoon / Tritoon": 5,
-        "Wakeboard / Ski": 5,
-        "Center Console": 3,
-        "Cruiser / Cabin": 6,
-        "Bowrider": 38,
+        "Wakeboard / Ski": 0,
+        "Center Console": 2,
+        "Cruiser / Cabin": 5,
+        "Bowrider": 20,
         "Performance": 0,
         "Yacht": 0,
-        "Fishing": 16,
+        "Fishing": 2,
         "Power": 0,
         "Other": 0
       },
       "brand": {
         "Fountain": 1,
-        "Four Winns": 33,
+        "Four Winns": 9,
         "Sea Ray": 2,
         "Regal": 1,
         "Chaparral": 4,
@@ -2605,8 +2602,8 @@
         "Baja": 1,
         "Scarab": 1,
         "Bennington": 2,
-        "Wellcraft": 3,
-        "Alumacraft": 16
+        "Wellcraft": 2,
+        "Alumacraft": 2
       },
       "prices": [
         [
@@ -2648,10 +2645,6 @@
         [
           32900,
           "used"
-        ],
-        [
-          152995,
-          "new"
         ],
         [
           89900,
@@ -2748,15 +2741,11 @@
         [
           67215,
           "new"
-        ],
-        [
-          40900,
-          "used"
         ]
       ],
       "priceLow": 9900,
       "priceHigh": 239995,
-      "priceQuality": "partial-49pct"
+      "priceQuality": "full"
     },
     "formula-boats-mo": {
       "name": "Formula Boats of Missouri",
@@ -3152,11 +3141,11 @@
         ],
         [
           75900,
-          "new"
+          "used"
         ],
         [
           75900,
-          "used"
+          "new"
         ],
         [
           73900,
@@ -3941,22 +3930,203 @@
     "martys-marine": {
       "name": "Marty's Marine",
       "isOwn": false,
-      "total": 42,
-      "new": 41,
+      "total": 45,
+      "new": 44,
       "used": 1,
       "category": {
-        "Pontoon / Tritoon": 41,
+        "Pontoon / Tritoon": 44,
         "Bowrider": 1
       },
       "brand": {
-        "Barletta": 40,
+        "Barletta": 43,
         "PlayCraft": 1,
         "Chaparral": 1
       },
-      "prices": [],
-      "priceLow": 0,
-      "priceHigh": 0,
-      "priceQuality": "range-only"
+      "prices": [
+        [
+          349590,
+          "new"
+        ],
+        [
+          252583,
+          "new"
+        ],
+        [
+          211170,
+          "new"
+        ],
+        [
+          206198,
+          "new"
+        ],
+        [
+          200168,
+          "new"
+        ],
+        [
+          199900,
+          "new"
+        ],
+        [
+          199900,
+          "new"
+        ],
+        [
+          199644,
+          "new"
+        ],
+        [
+          198511,
+          "new"
+        ],
+        [
+          190730,
+          "new"
+        ],
+        [
+          187609,
+          "new"
+        ],
+        [
+          187604,
+          "new"
+        ],
+        [
+          186321,
+          "new"
+        ],
+        [
+          172174,
+          "new"
+        ],
+        [
+          161503,
+          "new"
+        ],
+        [
+          161503,
+          "new"
+        ],
+        [
+          157285,
+          "new"
+        ],
+        [
+          157285,
+          "new"
+        ],
+        [
+          156997,
+          "new"
+        ],
+        [
+          156889,
+          "new"
+        ],
+        [
+          156754,
+          "new"
+        ],
+        [
+          156754,
+          "new"
+        ],
+        [
+          156269,
+          "new"
+        ],
+        [
+          155997,
+          "new"
+        ],
+        [
+          155873,
+          "new"
+        ],
+        [
+          146269,
+          "new"
+        ],
+        [
+          145350,
+          "new"
+        ],
+        [
+          144534,
+          "new"
+        ],
+        [
+          124419,
+          "new"
+        ],
+        [
+          121093,
+          "new"
+        ],
+        [
+          119703,
+          "new"
+        ],
+        [
+          117321,
+          "new"
+        ],
+        [
+          113236,
+          "new"
+        ],
+        [
+          110764,
+          "new"
+        ],
+        [
+          109535,
+          "new"
+        ],
+        [
+          108375,
+          "new"
+        ],
+        [
+          108260,
+          "new"
+        ],
+        [
+          107431,
+          "new"
+        ],
+        [
+          103555,
+          "new"
+        ],
+        [
+          102095,
+          "new"
+        ],
+        [
+          101500,
+          "new"
+        ],
+        [
+          92500,
+          "new"
+        ],
+        [
+          92500,
+          "new"
+        ],
+        [
+          69721,
+          "new"
+        ],
+        [
+          68500,
+          "used"
+        ]
+      ],
+      "priceLow": 68500,
+      "priceHigh": 349590,
+      "priceQuality": "full"
     },
     "surdyke-yamaha": {
       "name": "Surdyke Yamaha & Marina",
@@ -4597,29 +4767,6 @@
       "priceQuality": "partial-79pct"
     }
   },
-  "failures": [
-    [
-      "martys-marine",
-      "using count confirmed on 2026-11-11 (42); scrape() returned total <= 0"
-    ]
-  ],
-  "confirmed": {
-    "martys-marine": {
-      "total": 42,
-      "new": 41,
-      "used": 1,
-      "confirmedOn": "2026-11-11",
-      "confirmedBy": "Sage",
-      "evidence": "martysmarineloz.com inventory: Sage confirmed 41 new / 1 used (42 total) on Nov 11, 2026; new boats by make on the site's power-pontoon filter: Barletta 40, PlayCraft 1 ; used: 1 Chaparral 23 SSi (bowrider), Osage Beach",
-      "category": {
-        "Pontoon / Tritoon": 41,
-        "Bowrider": 1
-      },
-      "brand": {
-        "Barletta": 40,
-        "PlayCraft": 1,
-        "Chaparral": 1
-      }
-    }
-  }
+  "failures": [],
+  "confirmed": {}
 }

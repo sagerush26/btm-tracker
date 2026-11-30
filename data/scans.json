@@ -58362,19 +58362,19 @@
       "results": [
         {
           "competitorId": "big-thunder-marine",
-          "totalBoats": 207,
+          "totalBoats": 208,
           "newBoats": 110,
-          "usedBoats": 97,
-          "avgPrice": 253522.92,
+          "usedBoats": 98,
+          "avgPrice": 252589.14,
           "avgPriceNew": 321912.98,
-          "avgPriceUsed": 180197.48,
+          "avgPriceUsed": 179020.98,
           "priceRange": "$6,495 - $2,697,900",
           "category": {
             "Pontoon / Tritoon": 44,
             "Wakeboard / Ski": 53,
             "Center Console": 37,
             "Cruiser / Cabin": 23,
-            "Bowrider": 19,
+            "Bowrider": 20,
             "Performance": 14,
             "Yacht": 4,
             "Fishing": 0,
@@ -58427,6 +58427,7 @@
             "Heritage": 1,
             "Crest": 1,
             "Moomba": 1,
+            "Crownline": 1,
             "Princecraft": 1,
             "Chaparral": 2,
             "Correct Craft": 1,
@@ -58438,36 +58439,36 @@
         },
         {
           "competitorId": "marinemax",
-          "totalBoats": 47,
-          "newBoats": 24,
+          "totalBoats": 45,
+          "newBoats": 22,
           "usedBoats": 23,
-          "avgPrice": 461108.34,
-          "avgPriceNew": 528713.67,
+          "avgPrice": 474416.16,
+          "avgPriceNew": 562080.14,
           "avgPriceUsed": 390563.65,
-          "priceRange": "$30,381 - $1,999,900",
+          "priceRange": "$39,900 - $1,999,900",
           "category": {
-            "Cruiser / Cabin": 15,
             "Fishing": 4,
+            "Pontoon / Tritoon": 5,
+            "Center Console": 1,
+            "Performance": 6,
+            "Cruiser / Cabin": 14,
             "Yacht": 11,
-            "Performance": 8,
             "Other": 1,
             "Wakeboard / Ski": 1,
-            "Pontoon / Tritoon": 4,
-            "Bowrider": 2,
-            "Center Console": 1
+            "Bowrider": 2
           },
           "brand": {
-            "Sea Ray": 25,
-            "Boston Whaler": 4,
-            "Chaparral": 1,
+            "Sea Ray": 23,
+            "Harris": 5,
+            "Boston Whaler": 3,
             "Sunseeker": 1,
+            "Regal": 1,
+            "Chaparral": 1,
             "Aviara": 3,
             "Nautique": 1,
-            "Azimut": 1,
-            "Regal": 1,
             "Cruisers Yachts": 5,
-            "Harris": 4,
-            "Saxdor": 1
+            "Saxdor": 1,
+            "Azimut": 1
           }
         },
         {
@@ -58565,13 +58566,13 @@
           "avgPriceUsed": 132761.95,
           "priceRange": "$9,800 - $509,114",
           "category": {
+            "Cruiser / Cabin": 2,
+            "Performance": 1,
+            "Wakeboard / Ski": 6,
             "Pontoon / Tritoon": 3,
             "Fishing": 1,
-            "Wakeboard / Ski": 6,
-            "Bowrider": 40,
-            "Cruiser / Cabin": 2,
             "Yacht": 1,
-            "Performance": 1
+            "Bowrider": 40
           },
           "brand": {
             "Carver": 1,
@@ -58646,28 +58647,28 @@
         },
         {
           "competitorId": "premier-advantage",
-          "totalBoats": 73,
-          "newBoats": 12,
-          "usedBoats": 61,
-          "avgPrice": 63510.0,
-          "avgPriceNew": 97096.67,
-          "avgPriceUsed": 46716.67,
+          "totalBoats": 34,
+          "newBoats": 11,
+          "usedBoats": 23,
+          "avgPrice": 61543.09,
+          "avgPriceNew": 92015.0,
+          "avgPriceUsed": 46969.57,
           "priceRange": "$9,900 - $239,995",
           "category": {
             "Pontoon / Tritoon": 5,
-            "Wakeboard / Ski": 5,
-            "Center Console": 3,
-            "Cruiser / Cabin": 6,
-            "Bowrider": 38,
+            "Wakeboard / Ski": 0,
+            "Center Console": 2,
+            "Cruiser / Cabin": 5,
+            "Bowrider": 20,
             "Performance": 0,
             "Yacht": 0,
-            "Fishing": 16,
+            "Fishing": 2,
             "Power": 0,
             "Other": 0
           },
           "brand": {
             "Fountain": 1,
-            "Four Winns": 33,
+            "Four Winns": 9,
             "Sea Ray": 2,
             "Regal": 1,
             "Chaparral": 4,
@@ -58675,8 +58676,8 @@
             "Baja": 1,
             "Scarab": 1,
             "Bennington": 2,
-            "Wellcraft": 3,
-            "Alumacraft": 16
+            "Wellcraft": 2,
+            "Alumacraft": 2
           }
         },
         {
@@ -58850,19 +58851,19 @@
         },
         {
           "competitorId": "martys-marine",
-          "totalBoats": 42,
-          "newBoats": 41,
+          "totalBoats": 45,
+          "newBoats": 44,
           "usedBoats": 1,
-          "avgPrice": 107698.0,
-          "avgPriceNew": 107698.0,
-          "avgPriceUsed": 107698.0,
-          "priceRange": "N/A",
+          "avgPrice": 152930.49,
+          "avgPriceNew": 154849.36,
+          "avgPriceUsed": 68500.0,
+          "priceRange": "$68,500 - $349,590",
           "category": {
-            "Pontoon / Tritoon": 41,
+            "Pontoon / Tritoon": 44,
             "Bowrider": 1
           },
           "brand": {
-            "Barletta": 40,
+            "Barletta": 43,
             "PlayCraft": 1,
             "Chaparral": 1
           }
@@ -68204,16 +68205,46 @@
     {
       "scanId": "scan-20261130",
       "date": "2026-11-30",
+      "competitorId": "big-thunder-marine",
+      "dealerId": "big-thunder-marine",
+      "dealerName": "Big Thunder Marine",
+      "previousTotal": 207,
+      "newTotal": 208,
+      "change": 1,
+      "type": "inventory_increase",
+      "count": 1,
+      "description": "Big Thunder Marine: 207 -> 208 (+1)",
+      "detail": "Inventory increased by 1 (was 207, now 208). New: 110, Used: 98. Reflects the normal one-day change since the prior scan on 2026-11-29.",
+      "note": "Reflects the normal one-day change since the prior scan on 2026-11-29."
+    },
+    {
+      "scanId": "scan-20261130",
+      "date": "2026-11-30",
       "competitorId": "marinemax",
       "dealerId": "marinemax",
       "dealerName": "MarineMax",
       "previousTotal": 46,
-      "newTotal": 47,
-      "change": 1,
-      "type": "inventory_increase",
+      "newTotal": 45,
+      "change": -1,
+      "type": "inventory_decrease",
       "count": 1,
-      "description": "MarineMax: 46 -> 47 (+1)",
-      "detail": "Inventory increased by 1 (was 46, now 47). New: 24, Used: 23. Reflects the normal one-day change since the prior scan on 2026-11-29.",
+      "description": "MarineMax: 46 -> 45 (-1)",
+      "detail": "Inventory decreased by 1 (was 46, now 45). New: 22, Used: 23. Reflects the normal one-day change since the prior scan on 2026-11-29.",
+      "note": "Reflects the normal one-day change since the prior scan on 2026-11-29."
+    },
+    {
+      "scanId": "scan-20261130",
+      "date": "2026-11-30",
+      "competitorId": "premier-advantage",
+      "dealerId": "premier-advantage",
+      "dealerName": "Premier Advantage Marine",
+      "previousTotal": 73,
+      "newTotal": 34,
+      "change": -39,
+      "type": "inventory_decrease",
+      "count": 39,
+      "description": "Premier Advantage Marine: 73 -> 34 (-39)",
+      "detail": "Inventory decreased by 39 (was 73, now 34). New: 11, Used: 23. Reflects the normal one-day change since the prior scan on 2026-11-29.",
       "note": "Reflects the normal one-day change since the prior scan on 2026-11-29."
     },
     {
@@ -68245,7 +68276,22 @@
       "description": "Heartland Marine: 64 -> 67 (+3)",
       "detail": "Inventory increased by 3 (was 64, now 67). New: 25, Used: 42. Reflects the normal one-day change since the prior scan on 2026-11-29.",
       "note": "Reflects the normal one-day change since the prior scan on 2026-11-29."
+    },
+    {
+      "scanId": "scan-20261130",
+      "date": "2026-11-30",
+      "competitorId": "martys-marine",
+      "dealerId": "martys-marine",
+      "dealerName": "Marty's Marine",
+      "previousTotal": 42,
+      "newTotal": 45,
+      "change": 3,
+      "type": "inventory_increase",
+      "count": 3,
+      "description": "Marty's Marine: 42 -> 45 (+3)",
+      "detail": "Inventory increased by 3 (was 42, now 45). New: 44, Used: 1. Reflects the normal one-day change since the prior scan on 2026-11-29.",
+      "note": "Reflects the normal one-day change since the prior scan on 2026-11-29."
     }
   ],
-  "lastUpdated": "2026-11-30T17:38:19.913033+00:00"
+  "lastUpdated": "2026-11-30T19:30:44.224792+00:00"
 }
