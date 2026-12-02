@@ -890,22 +890,22 @@
     "marinemax": {
       "name": "MarineMax",
       "isOwn": false,
-      "total": 45,
-      "new": 22,
+      "total": 46,
+      "new": 23,
       "used": 23,
       "category": {
+        "Cruiser / Cabin": 15,
+        "Performance": 6,
         "Fishing": 4,
         "Pontoon / Tritoon": 5,
         "Center Console": 1,
-        "Performance": 6,
-        "Cruiser / Cabin": 14,
         "Yacht": 11,
         "Other": 1,
         "Wakeboard / Ski": 1,
         "Bowrider": 2
       },
       "brand": {
-        "Sea Ray": 23,
+        "Sea Ray": 24,
         "Harris": 5,
         "Boston Whaler": 3,
         "Sunseeker": 1,
@@ -918,6 +918,14 @@
         "Azimut": 1
       },
       "prices": [
+        [
+          95341,
+          "new"
+        ],
+        [
+          434053,
+          "new"
+        ],
         [
           208762,
           "new"
@@ -941,10 +949,6 @@
         [
           149900,
           "used"
-        ],
-        [
-          811639,
-          "new"
         ],
         [
           64900,
@@ -1106,12 +1110,12 @@
     "performance-boat-center": {
       "name": "Performance Boat Center",
       "isOwn": false,
-      "total": 110,
+      "total": 108,
       "new": 9,
-      "used": 99,
+      "used": 97,
       "category": {
         "Fishing": 1,
-        "Other": 43,
+        "Other": 41,
         "Bowrider": 8,
         "Center Console": 32,
         "Performance": 20,
@@ -1120,7 +1124,7 @@
       },
       "brand": {
         "Skater": 10,
-        "Sunsation Powerboats": 18,
+        "Sunsation Powerboats": 16,
         "MTI": 20,
         "Outerlimits": 3,
         "IRON": 2,
@@ -1212,10 +1216,6 @@
           "new"
         ],
         [
-          439950,
-          "used"
-        ],
-        [
           889950,
           "used"
         ],
@@ -1284,10 +1284,6 @@
           "used"
         ],
         [
-          359950,
-          "used"
-        ],
-        [
           1999950,
           "used"
         ],
@@ -1324,10 +1320,6 @@
           "used"
         ],
         [
-          699950,
-          "used"
-        ],
-        [
           1099950,
           "used"
         ],
@@ -1353,6 +1345,10 @@
         ],
         [
           259950,
+          "used"
+        ],
+        [
+          699950,
           "used"
         ],
         [
@@ -1500,10 +1496,6 @@
           "used"
         ],
         [
-          259950,
-          "used"
-        ],
-        [
           474950,
           "used"
         ],
@@ -1599,25 +1591,25 @@
     "kellys-port": {
       "name": "Kelly's Port",
       "isOwn": false,
-      "total": 108,
-      "new": 62,
-      "used": 45,
+      "total": 105,
+      "new": 60,
+      "used": 44,
       "category": {
-        "Bowrider": 33,
-        "Pontoon / Tritoon": 48,
-        "Cruiser / Cabin": 12,
+        "Bowrider": 32,
+        "Pontoon / Tritoon": 47,
+        "Cruiser / Cabin": 11,
         "Wakeboard / Ski": 14,
         "Other": 1
       },
       "brand": {
         "Regal": 27,
-        "Bennington": 48,
-        "Grady-White": 7,
+        "Bennington": 47,
+        "Grady-White": 6,
         "Nautique": 13,
         "Cobalt Boats": 4,
         "Cruisers Yachts": 2,
         "MasterCraft": 1,
-        "Tiara Yachts": 3,
+        "Tiara Yachts": 2,
         "Sea Ray": 1,
         "Crownline": 1,
         "Prestige": 1
@@ -1772,10 +1764,6 @@
           "used"
         ],
         [
-          139900,
-          "new"
-        ],
-        [
           99000,
           "used"
         ],
@@ -1828,16 +1816,8 @@
           "new"
         ],
         [
-          399900,
-          "used"
-        ],
-        [
           59900,
           "used"
-        ],
-        [
-          1499900,
-          "new"
         ],
         [
           104900,
@@ -2022,26 +2002,26 @@
       ],
       "priceLow": 44900,
       "priceHigh": 1619900,
-      "priceQuality": "partial-92pct"
+      "priceQuality": "partial-91pct"
     },
     "village-marina": {
       "name": "Village Marina & Yacht Club",
       "isOwn": false,
-      "total": 54,
+      "total": 53,
       "new": 17,
-      "used": 37,
+      "used": 36,
       "category": {
-        "Yacht": 1,
-        "Performance": 1,
-        "Bowrider": 40,
-        "Pontoon / Tritoon": 3,
-        "Fishing": 1,
         "Wakeboard / Ski": 6,
-        "Cruiser / Cabin": 2
+        "Bowrider": 39,
+        "Cruiser / Cabin": 2,
+        "Fishing": 1,
+        "Pontoon / Tritoon": 3,
+        "Performance": 1,
+        "Yacht": 1
       },
       "brand": {
         "Carver": 1,
-        "Cobalt": 31,
+        "Cobalt": 30,
         "Sea-Doo": 1,
         "Premier": 1,
         "Manitou": 1,
@@ -2066,10 +2046,6 @@
         ],
         [
           239000,
-          "used"
-        ],
-        [
-          369000,
           "used"
         ],
         [
@@ -2211,7 +2187,7 @@
       ],
       "priceLow": 9800,
       "priceHigh": 509114,
-      "priceQuality": "partial-69pct"
+      "priceQuality": "partial-68pct"
     },
     "iguana-marine": {
       "name": "Iguana Marine Group",
@@ -2577,15 +2553,15 @@
     "premier-advantage": {
       "name": "Premier Advantage Marine",
       "isOwn": false,
-      "total": 73,
+      "total": 74,
       "new": 11,
-      "used": 62,
+      "used": 63,
       "category": {
         "Pontoon / Tritoon": 5,
         "Wakeboard / Ski": 5,
         "Center Console": 3,
         "Cruiser / Cabin": 6,
-        "Bowrider": 38,
+        "Bowrider": 39,
         "Performance": 0,
         "Yacht": 0,
         "Fishing": 16,
@@ -2597,7 +2573,7 @@
         "Four Winns": 33,
         "Sea Ray": 2,
         "Regal": 1,
-        "Chaparral": 4,
+        "Chaparral": 5,
         "Crownline": 2,
         "Baja": 1,
         "Scarab": 1,
@@ -2644,6 +2620,10 @@
         ],
         [
           32900,
+          "used"
+        ],
+        [
+          24900,
           "used"
         ],
         [
@@ -2753,22 +2733,22 @@
       ],
       "priceLow": 9900,
       "priceHigh": 239995,
-      "priceQuality": "partial-49pct"
+      "priceQuality": "partial-50pct"
     },
     "formula-boats-mo": {
       "name": "Formula Boats of Missouri",
       "isOwn": false,
-      "total": 31,
-      "new": 17,
+      "total": 30,
+      "new": 16,
       "used": 14,
       "category": {
         "Center Console": 1,
         "Cruiser / Cabin": 2,
-        "Bowrider": 26,
+        "Bowrider": 25,
         "Other": 2
       },
       "brand": {
-        "Formula": 28,
+        "Formula": 27,
         "Cobalt": 1,
         "Regal": 1,
         "Chaparral": 1
@@ -2837,7 +2817,7 @@
       ],
       "priceLow": 69995,
       "priceHigh": 914454,
-      "priceQuality": "partial-48pct"
+      "priceQuality": "partial-50pct"
     },
     "performance-marine": {
       "name": "Performance Marine Watersports",
@@ -3017,30 +2997,30 @@
     "heartland-marine": {
       "name": "Heartland Marine",
       "isOwn": false,
-      "total": 67,
+      "total": 70,
       "new": 25,
-      "used": 42,
+      "used": 45,
       "category": {
         "Pontoon / Tritoon": 30,
         "Wakeboard / Ski": 1,
         "Cruiser / Cabin": 1,
-        "Bowrider": 19,
+        "Bowrider": 21,
         "Power": 1,
-        "Other": 15
+        "Other": 16
       },
       "brand": {
         "South": 3,
         "Southbay": 4,
-        "Chaparral": 7,
+        "Chaparral": 8,
         "Cobalt": 1,
         "Manitou": 1,
         "Bennington": 3,
         "Sylvan": 18,
+        "Formula": 4,
         "Crownline": 2,
         "Regal": 5,
         "Monterey": 2,
         "Sea Ray": 4,
-        "Formula": 2,
         "Baja": 1,
         "MasterCraft": 1,
         "JC": 1,
@@ -3106,6 +3086,10 @@
         [
           107900,
           "new"
+        ],
+        [
+          99900,
+          "used"
         ],
         [
           95900,
@@ -3184,6 +3168,14 @@
           "used"
         ],
         [
+          59900,
+          "used"
+        ],
+        [
+          55900,
+          "used"
+        ],
+        [
           55900,
           "used"
         ],
@@ -3237,6 +3229,10 @@
         ],
         [
           29900,
+          "used"
+        ],
+        [
+          25900,
           "used"
         ],
         [
