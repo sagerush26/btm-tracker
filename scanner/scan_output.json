@@ -3,11 +3,11 @@
     "big-thunder-marine": {
       "name": "Big Thunder Marine",
       "isOwn": true,
-      "total": 208,
+      "total": 207,
       "new": 110,
-      "used": 98,
+      "used": 97,
       "category": {
-        "Pontoon / Tritoon": 44,
+        "Pontoon / Tritoon": 43,
         "Wakeboard / Ski": 53,
         "Center Console": 37,
         "Cruiser / Cabin": 23,
@@ -62,15 +62,14 @@
         "Nautique": 2,
         "Spectre": 1,
         "Heritage": 1,
-        "Crest": 1,
         "Moomba": 1,
-        "Crownline": 1,
+        "Crest": 1,
         "Princecraft": 1,
         "Chaparral": 2,
         "Correct Craft": 1,
         "SEA DOO": 4,
         "CYPRESS CAY": 1,
-        "Harris FloteBote": 1,
+        "Crownline": 1,
         "Bennington": 1
       },
       "prices": [
@@ -148,10 +147,6 @@
         ],
         [
           531295,
-          "new"
-        ],
-        [
-          529900,
           "new"
         ],
         [
@@ -687,15 +682,11 @@
           "used"
         ],
         [
-          74900,
-          "used"
-        ],
-        [
           71900,
           "used"
         ],
         [
-          64990,
+          69500,
           "used"
         ],
         [
@@ -723,7 +714,7 @@
           "used"
         ],
         [
-          64900,
+          64990,
           "used"
         ],
         [
@@ -811,12 +802,12 @@
           "new"
         ],
         [
-          39900,
+          25997,
           "used"
         ],
         [
-          25997,
-          "used"
+          529900,
+          "new"
         ],
         [
           421878,
@@ -824,6 +815,10 @@
         ],
         [
           119900,
+          "used"
+        ],
+        [
+          64900,
           "used"
         ],
         [
@@ -890,24 +885,24 @@
     "marinemax": {
       "name": "MarineMax",
       "isOwn": false,
-      "total": 46,
-      "new": 23,
-      "used": 23,
+      "total": 50,
+      "new": 26,
+      "used": 24,
       "category": {
+        "Other": 2,
+        "Performance": 7,
+        "Pontoon / Tritoon": 7,
         "Cruiser / Cabin": 15,
-        "Performance": 6,
         "Fishing": 4,
-        "Pontoon / Tritoon": 5,
         "Center Console": 1,
         "Yacht": 11,
-        "Other": 1,
         "Wakeboard / Ski": 1,
         "Bowrider": 2
       },
       "brand": {
+        "Boston Whaler": 4,
         "Sea Ray": 24,
-        "Harris": 5,
-        "Boston Whaler": 3,
+        "Harris": 7,
         "Sunseeker": 1,
         "Regal": 1,
         "Chaparral": 1,
@@ -915,9 +910,26 @@
         "Nautique": 1,
         "Cruisers Yachts": 5,
         "Saxdor": 1,
-        "Azimut": 1
+        "Azimut": 1,
+        "Ocean Alexander": 1
       },
       "prices": [
+        [
+          144900,
+          "used"
+        ],
+        [
+          215995,
+          "new"
+        ],
+        [
+          219558,
+          "new"
+        ],
+        [
+          213443,
+          "new"
+        ],
         [
           95341,
           "new"
@@ -1027,10 +1039,6 @@
           "used"
         ],
         [
-          165000,
-          "used"
-        ],
-        [
           583181,
           "new"
         ],
@@ -1053,6 +1061,10 @@
         [
           1390926,
           "new"
+        ],
+        [
+          745000,
+          "used"
         ],
         [
           549000,
@@ -1115,9 +1127,9 @@
       "used": 97,
       "category": {
         "Fishing": 1,
-        "Other": 41,
+        "Other": 42,
         "Bowrider": 8,
-        "Center Console": 32,
+        "Center Console": 31,
         "Performance": 20,
         "Power": 2,
         "Cruiser / Cabin": 4
@@ -1591,21 +1603,21 @@
     "kellys-port": {
       "name": "Kelly's Port",
       "isOwn": false,
-      "total": 105,
+      "total": 104,
       "new": 60,
-      "used": 44,
+      "used": 43,
       "category": {
         "Bowrider": 32,
         "Pontoon / Tritoon": 47,
         "Cruiser / Cabin": 11,
-        "Wakeboard / Ski": 14,
+        "Wakeboard / Ski": 13,
         "Other": 1
       },
       "brand": {
         "Regal": 27,
         "Bennington": 47,
         "Grady-White": 6,
-        "Nautique": 13,
+        "Nautique": 12,
         "Cobalt Boats": 4,
         "Cruisers Yachts": 2,
         "MasterCraft": 1,
@@ -1641,10 +1653,6 @@
         ],
         [
           460000,
-          "used"
-        ],
-        [
-          249900,
           "used"
         ],
         [
@@ -2007,21 +2015,21 @@
     "village-marina": {
       "name": "Village Marina & Yacht Club",
       "isOwn": false,
-      "total": 53,
+      "total": 54,
       "new": 17,
-      "used": 36,
+      "used": 37,
       "category": {
-        "Wakeboard / Ski": 6,
-        "Bowrider": 39,
-        "Cruiser / Cabin": 2,
-        "Fishing": 1,
-        "Pontoon / Tritoon": 3,
         "Performance": 1,
-        "Yacht": 1
+        "Fishing": 1,
+        "Wakeboard / Ski": 7,
+        "Yacht": 1,
+        "Bowrider": 39,
+        "Pontoon / Tritoon": 3,
+        "Cruiser / Cabin": 2
       },
       "brand": {
         "Carver": 1,
-        "Cobalt": 30,
+        "Cobalt": 31,
         "Sea-Doo": 1,
         "Premier": 1,
         "Manitou": 1,
@@ -2187,7 +2195,7 @@
       ],
       "priceLow": 9800,
       "priceHigh": 509114,
-      "priceQuality": "partial-68pct"
+      "priceQuality": "partial-67pct"
     },
     "iguana-marine": {
       "name": "Iguana Marine Group",
@@ -2738,17 +2746,17 @@
     "formula-boats-mo": {
       "name": "Formula Boats of Missouri",
       "isOwn": false,
-      "total": 30,
-      "new": 16,
+      "total": 31,
+      "new": 17,
       "used": 14,
       "category": {
         "Center Console": 1,
         "Cruiser / Cabin": 2,
-        "Bowrider": 25,
+        "Bowrider": 26,
         "Other": 2
       },
       "brand": {
-        "Formula": 27,
+        "Formula": 28,
         "Cobalt": 1,
         "Regal": 1,
         "Chaparral": 1
@@ -2817,7 +2825,7 @@
       ],
       "priceLow": 69995,
       "priceHigh": 914454,
-      "priceQuality": "partial-50pct"
+      "priceQuality": "partial-48pct"
     },
     "performance-marine": {
       "name": "Performance Marine Watersports",
@@ -2926,11 +2934,11 @@
           "used"
         ],
         [
-          309990,
+          299990,
           "used"
         ],
         [
-          259990,
+          246990,
           "used"
         ],
         [
@@ -2962,7 +2970,7 @@
           "used"
         ],
         [
-          135990,
+          129990,
           "used"
         ],
         [
@@ -2970,11 +2978,15 @@
           "used"
         ],
         [
-          129990,
+          123990,
           "used"
         ],
         [
           179990,
+          "used"
+        ],
+        [
+          139990,
           "used"
         ],
         [
@@ -2992,21 +3004,21 @@
       ],
       "priceLow": 49990,
       "priceHigh": 435990,
-      "priceQuality": "partial-82pct"
+      "priceQuality": "partial-84pct"
     },
     "heartland-marine": {
       "name": "Heartland Marine",
       "isOwn": false,
-      "total": 70,
+      "total": 73,
       "new": 25,
-      "used": 45,
+      "used": 48,
       "category": {
         "Pontoon / Tritoon": 30,
         "Wakeboard / Ski": 1,
         "Cruiser / Cabin": 1,
-        "Bowrider": 21,
+        "Bowrider": 22,
         "Power": 1,
-        "Other": 16
+        "Other": 18
       },
       "brand": {
         "South": 3,
@@ -3017,15 +3029,15 @@
         "Bennington": 3,
         "Sylvan": 18,
         "Formula": 4,
-        "Crownline": 2,
-        "Regal": 5,
+        "Crownline": 4,
+        "Regal": 6,
         "Monterey": 2,
         "Sea Ray": 4,
         "Baja": 1,
         "MasterCraft": 1,
         "JC": 1,
-        "Ebbtide": 1,
         "Crest": 1,
+        "Ebbtide": 1,
         "Four Winns": 3,
         "Lowe": 2,
         "Misty Harbor": 1,
@@ -3124,6 +3136,10 @@
           "new"
         ],
         [
+          79900,
+          "used"
+        ],
+        [
           76900,
           "new"
         ],
@@ -3200,6 +3216,10 @@
           "used"
         ],
         [
+          47900,
+          "used"
+        ],
+        [
           45900,
           "used"
         ],
@@ -3213,6 +3233,10 @@
         ],
         [
           42900,
+          "used"
+        ],
+        [
+          39900,
           "used"
         ],
         [
@@ -3935,8 +3959,8 @@
       "name": "Marty's Marine",
       "isOwn": false,
       "total": 45,
-      "new": 44,
-      "used": 1,
+      "new": 42,
+      "used": 3,
       "category": {
         "Pontoon / Tritoon": 44,
         "Bowrider": 1
@@ -3993,7 +4017,7 @@
         ],
         [
           187604,
-          "new"
+          "used"
         ],
         [
           186321,
@@ -4073,7 +4097,7 @@
         ],
         [
           117321,
-          "new"
+          "used"
         ],
         [
           113236,
@@ -4135,14 +4159,14 @@
     "surdyke-yamaha": {
       "name": "Surdyke Yamaha & Marina",
       "isOwn": false,
-      "total": 116,
-      "new": 78,
+      "total": 115,
+      "new": 77,
       "used": 38,
       "category": {
         "Pontoon / Tritoon": 19,
         "Wakeboard / Ski": 1,
         "Center Console": 11,
-        "Cruiser / Cabin": 17,
+        "Cruiser / Cabin": 16,
         "Bowrider": 28,
         "Performance": 6,
         "Yacht": 1,
@@ -4152,7 +4176,7 @@
       },
       "brand": {
         "Yamaha Marine": 10,
-        "Beneteau": 6,
+        "Beneteau": 5,
         "Cobalt Boats": 1,
         "Yamaha Boats": 18,
         "Scarab": 6,
@@ -4615,7 +4639,7 @@
       ],
       "priceLow": 3399,
       "priceHigh": 699900,
-      "priceQuality": "partial-93pct"
+      "priceQuality": "partial-94pct"
     },
     "all-about-boats": {
       "name": "All About Boats",
