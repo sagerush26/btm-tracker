@@ -1,9 +1,9 @@
 {
   "soldByCategory": {
     "Cruiser / Cabin": 53,
-    "Bowrider": 114,
+    "Bowrider": 115,
     "Performance": 116,
-    "Other": 103,
+    "Other": 104,
     "Center Console": 27,
     "Pontoon / Tritoon": 254,
     "Wakeboard / Ski": 52,
@@ -14,7 +14,7 @@
   "soldByPriceBand": {},
   "soldByLengthBand": {},
   "soldByCondition": {
-    "New": 3726,
+    "New": 3730,
     "Used": 2452
   },
   "soldByBrand": {
@@ -33,7 +33,7 @@
     "Godfrey": 6,
     "Skater": 3,
     "MTI": 3,
-    "Formula": 26,
+    "Formula": 27,
     "Manitou": 4,
     "Harris": 4,
     "Fountain": 3,
@@ -84,7 +84,7 @@
     "Premier 54 Motorsports": 80,
     "MarineMax": 162,
     "Performance Boat Center": 159,
-    "Formula Boats of Missouri": 67,
+    "Formula Boats of Missouri": 68,
     "Marty's Marine": 109,
     "Performance Marine Watersports": 87,
     "Stateamind Water Sports": 139,
@@ -97,12 +97,12 @@
     "Cruiser / Cabin": 196,
     "Bowrider": 833,
     "Performance": 91,
-    "Wakeboard / Ski": 218,
-    "Pontoon / Tritoon": 725,
+    "Wakeboard / Ski": 219,
+    "Pontoon / Tritoon": 727,
     "Center Console": 91,
-    "Other": 180,
+    "Other": 181,
     "Yacht": 14,
-    "Fishing": 206,
+    "Fishing": 207,
     "Power": 18
   },
   "inventoryTrend": [
@@ -795,6 +795,12 @@
       "totalMarket": 1191,
       "btm": 207,
       "competitors": 984
+    },
+    {
+      "date": "2026-12-04",
+      "totalMarket": 1195,
+      "btm": 207,
+      "competitors": 988
     }
   ],
   "priceTrend": [
@@ -1392,19 +1398,14 @@
       "date": "2026-12-02",
       "marketAvg": 219892.08,
       "btmAvg": 253620.43
+    },
+    {
+      "date": "2026-12-04",
+      "marketAvg": 219564.08,
+      "btmAvg": 253620.43
     }
   ],
   "recentlySold": [
-    {
-      "date": "2026-11-08",
-      "scanId": "scan-20261108",
-      "dealer": "Iguana Marine Group",
-      "competitorId": "iguana-marine",
-      "count": 1,
-      "previousTotal": 100,
-      "newTotal": 99,
-      "detail": "Inventory decreased by 1 (was 100, now 99). New: 65, Used: 34. Reflects the normal one-day change since the prior scan on 2026-11-07."
-    },
     {
       "date": "2026-11-08",
       "scanId": "scan-20261108",
@@ -1894,49 +1895,19 @@
       "previousTotal": 116,
       "newTotal": 115,
       "detail": "Inventory decreased by 1 (was 116, now 115). New: 77, Used: 38. Reflects the normal one-day change since the prior scan on 2026-12-01."
-    }
-  ],
-  "recentlyAdded": [
-    {
-      "date": "2026-11-04",
-      "scanId": "scan-20261104",
-      "dealer": "Performance Boat Center",
-      "competitorId": "performance-boat-center",
-      "count": 2,
-      "previousTotal": 103,
-      "newTotal": 105,
-      "detail": "Inventory increased by 2 (was 103, now 105). New: 9, Used: 95. Reflects the normal one-day change since the prior scan on 2026-11-03."
     },
     {
-      "date": "2026-11-04",
-      "scanId": "scan-20261104",
-      "dealer": "Premier Advantage Marine",
-      "competitorId": "premier-advantage",
-      "count": 2,
-      "previousTotal": 74,
-      "newTotal": 76,
-      "detail": "Inventory increased by 2 (was 74, now 76). New: 13, Used: 63. Reflects the normal one-day change since the prior scan on 2026-11-03."
-    },
-    {
-      "date": "2026-11-05",
-      "scanId": "scan-20261105",
+      "date": "2026-12-04",
+      "scanId": "scan-20261204",
       "dealer": "Formula Boats of Missouri",
       "competitorId": "formula-boats-mo",
       "count": 1,
-      "previousTotal": 32,
-      "newTotal": 33,
-      "detail": "Inventory increased by 1 (was 32, now 33). New: 18, Used: 15. Reflects the normal one-day change since the prior scan on 2026-11-04."
-    },
-    {
-      "date": "2026-11-05",
-      "scanId": "scan-20261105",
-      "dealer": "Surdyke Yamaha & Marina",
-      "competitorId": "surdyke-yamaha",
-      "count": 1,
-      "previousTotal": 103,
-      "newTotal": 104,
-      "detail": "Inventory increased by 1 (was 103, now 104). New: 67, Used: 37. Reflects the normal one-day change since the prior scan on 2026-11-04."
-    },
+      "previousTotal": 31,
+      "newTotal": 30,
+      "detail": "Inventory decreased by 1 (was 31, now 30). New: 16, Used: 14. Reflects the normal one-day change since the prior scan on 2026-12-02."
+    }
+  ],
+  "recentlyAdded": [
     {
       "date": "2026-11-06",
       "scanId": "scan-20261106",
@@ -2396,6 +2367,46 @@
       "previousTotal": 70,
       "newTotal": 73,
       "detail": "Inventory increased by 3 (was 70, now 73). New: 25, Used: 48. Reflects the normal one-day change since the prior scan on 2026-12-01."
+    },
+    {
+      "date": "2026-12-04",
+      "scanId": "scan-20261204",
+      "dealer": "MarineMax",
+      "competitorId": "marinemax",
+      "count": 2,
+      "previousTotal": 50,
+      "newTotal": 52,
+      "detail": "Inventory increased by 2 (was 50, now 52). New: 28, Used: 24. Reflects the normal one-day change since the prior scan on 2026-12-02."
+    },
+    {
+      "date": "2026-12-04",
+      "scanId": "scan-20261204",
+      "dealer": "Kelly's Port",
+      "competitorId": "kellys-port",
+      "count": 1,
+      "previousTotal": 104,
+      "newTotal": 105,
+      "detail": "Inventory increased by 1 (was 104, now 105). New: 57, Used: 48. Reflects the normal one-day change since the prior scan on 2026-12-02."
+    },
+    {
+      "date": "2026-12-04",
+      "scanId": "scan-20261204",
+      "dealer": "Performance Marine Watersports",
+      "competitorId": "performance-marine",
+      "count": 1,
+      "previousTotal": 45,
+      "newTotal": 46,
+      "detail": "Inventory increased by 1 (was 45, now 46). New: 22, Used: 24. Reflects the normal one-day change since the prior scan on 2026-12-02."
+    },
+    {
+      "date": "2026-12-04",
+      "scanId": "scan-20261204",
+      "dealer": "Heartland Marine",
+      "competitorId": "heartland-marine",
+      "count": 1,
+      "previousTotal": 73,
+      "newTotal": 74,
+      "detail": "Inventory increased by 1 (was 73, now 74). New: 25, Used: 49. Reflects the normal one-day change since the prior scan on 2026-12-02."
     }
   ],
   "insights": [
@@ -4311,42 +4322,47 @@
       "date": "2026-12-02",
       "type": "data_quality",
       "text": "Nightly scan completed 2026-12-02 (scan-20261202), reflecting the normal one-day change since 2026-12-01."
+    },
+    {
+      "date": "2026-12-04",
+      "type": "data_quality",
+      "text": "Nightly scan completed 2026-12-04 (scan-20261204). 2 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: big-thunder-marine, kellys-port."
     }
   ],
   "summary": {
-    "date": "2026-12-02",
-    "scanId": "scan-20261202",
-    "marketTotal": 1191,
-    "credibleChangesCount": 7,
-    "soldCount": 1875,
-    "addedCount": 1102
+    "date": "2026-12-04",
+    "scanId": "scan-20261204",
+    "marketTotal": 1195,
+    "credibleChangesCount": 5,
+    "soldCount": 1876,
+    "addedCount": 1107
   },
   "addedByDealer": {
     "Big Thunder Marine": 93,
     "Formula Boats of Missouri": 43,
-    "Performance Marine Watersports": 28,
+    "Performance Marine Watersports": 29,
     "Marty's Marine": 124,
     "Iguana Marine Group": 72,
     "Premier Advantage Marine": 35,
-    "Heartland Marine": 235,
+    "Heartland Marine": 236,
     "Premier 54 Motorsports": 90,
-    "MarineMax": 64,
+    "MarineMax": 66,
     "Performance Boat Center": 56,
     "Village Marina & Yacht Club": 46,
-    "Kelly's Port": 77,
+    "Kelly's Port": 78,
     "Surdyke Yamaha & Marina": 49,
     "Stateamind Water Sports": 79,
     "All About Boats": 11
   },
   "addedByCondition": {
-    "New": 3325,
-    "Used": 2390
+    "New": 3328,
+    "Used": 2396
   },
   "addedByBrand": {
     "Aviara": 5,
     "Sunsation Powerboats": 5,
     "Formula": 75,
-    "MasterCraft": 54,
+    "MasterCraft": 55,
     "Nautique": 76,
     "Bennington": 316,
     "Grady-White": 46,
@@ -4354,7 +4370,7 @@
     "Regal": 194,
     "Cobalt": 153,
     "Tiara Yachts": 17,
-    "Sea Ray": 63,
+    "Sea Ray": 64,
     "Cruiser": 5,
     "Prestige": 6,
     "Yamaha": 91,
@@ -4385,7 +4401,7 @@
     "Tahoe\u00ae": 3,
     "Tracker\u00ae": 4,
     "Bayliner": 5,
-    "Harris": 8,
+    "Harris": 10,
     "Chaparral": 59,
     "Premier": 11,
     "Tige": 8,

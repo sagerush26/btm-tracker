@@ -6,903 +6,34 @@
       "total": 207,
       "new": 110,
       "used": 97,
-      "category": {
-        "Pontoon / Tritoon": 43,
-        "Wakeboard / Ski": 53,
-        "Center Console": 37,
-        "Cruiser / Cabin": 23,
-        "Bowrider": 20,
-        "Performance": 14,
-        "Yacht": 4,
-        "Fishing": 0,
-        "Power": 7,
-        "Other": 6
-      },
-      "brand": {
-        "Dutch American": 2,
-        "Cigarette": 4,
-        "Fountain": 13,
-        "Invictus": 8,
-        "Pirelli": 1,
-        "Chris Craft": 6,
-        "Monterey": 14,
-        "Sea Ray": 8,
-        "Jeanneau": 1,
-        "YOT": 2,
-        "Opus": 2,
-        "Schaefer": 1,
-        "Tige": 21,
-        "Amp": 1,
-        "Donzi": 6,
-        "Cobalt": 4,
-        "Formula": 6,
-        "Regal": 2,
-        "Midnight Express": 1,
-        "Anthem": 2,
-        "Sunsation": 1,
-        "Dock & Jetski Dock": 1,
-        "Concept": 1,
-        "Navan": 1,
-        "Capoforte": 6,
-        "Deep Impact": 1,
-        "Glasstream": 1,
-        "JC Tritoon": 7,
-        "Montara": 2,
-        "MB Sports": 12,
-        "MasterCraft": 10,
-        "Outerlimits": 1,
-        "ATX": 5,
-        "Evotti": 3,
-        "Viaggio": 27,
-        "Yamaha": 2,
-        "Barletta": 1,
-        "CRUISERS": 1,
-        "Nautical Racing Group": 1,
-        "Four Winns": 1,
-        "Nautique": 2,
-        "Spectre": 1,
-        "Heritage": 1,
-        "Moomba": 1,
-        "Crest": 1,
-        "Princecraft": 1,
-        "Chaparral": 2,
-        "Correct Craft": 1,
-        "SEA DOO": 4,
-        "CYPRESS CAY": 1,
-        "Crownline": 1,
-        "Bennington": 1
-      },
-      "prices": [
-        [
-          2697900,
-          "new"
-        ],
-        [
-          2570580,
-          "new"
-        ],
-        [
-          1584060,
-          "new"
-        ],
-        [
-          1285580,
-          "new"
-        ],
-        [
-          925000,
-          "new"
-        ],
-        [
-          889880,
-          "new"
-        ],
-        [
-          838111,
-          "new"
-        ],
-        [
-          673260,
-          "new"
-        ],
-        [
-          669900,
-          "used"
-        ],
-        [
-          639900,
-          "used"
-        ],
-        [
-          619000,
-          "used"
-        ],
-        [
-          599900,
-          "used"
-        ],
-        [
-          599900,
-          "new"
-        ],
-        [
-          575900,
-          "used"
-        ],
-        [
-          571996,
-          "new"
-        ],
-        [
-          563042,
-          "new"
-        ],
-        [
-          550222,
-          "new"
-        ],
-        [
-          544737,
-          "new"
-        ],
-        [
-          531295,
-          "new"
-        ],
-        [
-          516789,
-          "new"
-        ],
-        [
-          499900,
-          "used"
-        ],
-        [
-          475000,
-          "used"
-        ],
-        [
-          457957,
-          "new"
-        ],
-        [
-          454870,
-          "new"
-        ],
-        [
-          449900,
-          "used"
-        ],
-        [
-          449900,
-          "used"
-        ],
-        [
-          447282,
-          "new"
-        ],
-        [
-          435000,
-          "new"
-        ],
-        [
-          426449,
-          "new"
-        ],
-        [
-          419900,
-          "used"
-        ],
-        [
-          410000,
-          "new"
-        ],
-        [
-          404900,
-          "used"
-        ],
-        [
-          369900,
-          "used"
-        ],
-        [
-          353363,
-          "new"
-        ],
-        [
-          352540,
-          "new"
-        ],
-        [
-          350000,
-          "new"
-        ],
-        [
-          350000,
-          "new"
-        ],
-        [
-          349999,
-          "used"
-        ],
-        [
-          349900,
-          "used"
-        ],
-        [
-          349900,
-          "used"
-        ],
-        [
-          349164,
-          "new"
-        ],
-        [
-          326435,
-          "new"
-        ],
-        [
-          319997,
-          "used"
-        ],
-        [
-          319900,
-          "used"
-        ],
-        [
-          317860,
-          "new"
-        ],
-        [
-          303220,
-          "new"
-        ],
-        [
-          299900,
-          "used"
-        ],
-        [
-          299900,
-          "used"
-        ],
-        [
-          293830,
-          "new"
-        ],
-        [
-          289900,
-          "used"
-        ],
-        [
-          287850,
-          "new"
-        ],
-        [
-          272506,
-          "new"
-        ],
-        [
-          269900,
-          "used"
-        ],
-        [
-          267900,
-          "used"
-        ],
-        [
-          263090,
-          "new"
-        ],
-        [
-          259900,
-          "used"
-        ],
-        [
-          254900,
-          "used"
-        ],
-        [
-          251390,
-          "new"
-        ],
-        [
-          250000,
-          "used"
-        ],
-        [
-          249900,
-          "used"
-        ],
-        [
-          239900,
-          "used"
-        ],
-        [
-          239900,
-          "used"
-        ],
-        [
-          238996,
-          "used"
-        ],
-        [
-          229060,
-          "new"
-        ],
-        [
-          224150,
-          "new"
-        ],
-        [
-          212500,
-          "new"
-        ],
-        [
-          209280,
-          "new"
-        ],
-        [
-          208460,
-          "new"
-        ],
-        [
-          206580,
-          "new"
-        ],
-        [
-          202500,
-          "new"
-        ],
-        [
-          200880,
-          "new"
-        ],
-        [
-          199997,
-          "used"
-        ],
-        [
-          199000,
-          "used"
-        ],
-        [
-          195900,
-          "used"
-        ],
-        [
-          191520,
-          "new"
-        ],
-        [
-          191000,
-          "new"
-        ],
-        [
-          190710,
-          "new"
-        ],
-        [
-          186730,
-          "new"
-        ],
-        [
-          186370,
-          "new"
-        ],
-        [
-          184900,
-          "used"
-        ],
-        [
-          184900,
-          "used"
-        ],
-        [
-          179900,
-          "used"
-        ],
-        [
-          171380,
-          "new"
-        ],
-        [
-          169997,
-          "used"
-        ],
-        [
-          169990,
-          "used"
-        ],
-        [
-          169900,
-          "used"
-        ],
-        [
-          165000,
-          "new"
-        ],
-        [
-          165000,
-          "new"
-        ],
-        [
-          164997,
-          "used"
-        ],
-        [
-          164740,
-          "new"
-        ],
-        [
-          164270,
-          "new"
-        ],
-        [
-          162280,
-          "new"
-        ],
-        [
-          159900,
-          "used"
-        ],
-        [
-          159900,
-          "used"
-        ],
-        [
-          151760,
-          "new"
-        ],
-        [
-          151330,
-          "new"
-        ],
-        [
-          149997,
-          "used"
-        ],
-        [
-          149900,
-          "used"
-        ],
-        [
-          149900,
-          "used"
-        ],
-        [
-          148780,
-          "new"
-        ],
-        [
-          146200,
-          "new"
-        ],
-        [
-          146200,
-          "new"
-        ],
-        [
-          145160,
-          "new"
-        ],
-        [
-          145160,
-          "new"
-        ],
-        [
-          144660,
-          "new"
-        ],
-        [
-          143010,
-          "new"
-        ],
-        [
-          141030,
-          "new"
-        ],
-        [
-          139900,
-          "used"
-        ],
-        [
-          139900,
-          "used"
-        ],
-        [
-          139730,
-          "new"
-        ],
-        [
-          136360,
-          "new"
-        ],
-        [
-          134997,
-          "used"
-        ],
-        [
-          134270,
-          "new"
-        ],
-        [
-          134270,
-          "new"
-        ],
-        [
-          132390,
-          "used"
-        ],
-        [
-          129997,
-          "used"
-        ],
-        [
-          129670,
-          "new"
-        ],
-        [
-          126890,
-          "new"
-        ],
-        [
-          126250,
-          "new"
-        ],
-        [
-          123690,
-          "new"
-        ],
-        [
-          122250,
-          "new"
-        ],
-        [
-          120730,
-          "new"
-        ],
-        [
-          117500,
-          "used"
-        ],
-        [
-          116020,
-          "new"
-        ],
-        [
-          111280,
-          "new"
-        ],
-        [
-          109900,
-          "used"
-        ],
-        [
-          106995,
-          "new"
-        ],
-        [
-          106995,
-          "new"
-        ],
-        [
-          105900,
-          "used"
-        ],
-        [
-          104900,
-          "used"
-        ],
-        [
-          101810,
-          "new"
-        ],
-        [
-          99900,
-          "used"
-        ],
-        [
-          99900,
-          "used"
-        ],
-        [
-          96640,
-          "new"
-        ],
-        [
-          96610,
-          "new"
-        ],
-        [
-          95990,
-          "new"
-        ],
-        [
-          94997,
-          "used"
-        ],
-        [
-          93760,
-          "new"
-        ],
-        [
-          93760,
-          "new"
-        ],
-        [
-          89900,
-          "used"
-        ],
-        [
-          89900,
-          "used"
-        ],
-        [
-          89900,
-          "used"
-        ],
-        [
-          89900,
-          "used"
-        ],
-        [
-          89900,
-          "used"
-        ],
-        [
-          88940,
-          "new"
-        ],
-        [
-          85760,
-          "new"
-        ],
-        [
-          84900,
-          "used"
-        ],
-        [
-          84890,
-          "new"
-        ],
-        [
-          83870,
-          "new"
-        ],
-        [
-          79990,
-          "used"
-        ],
-        [
-          79900,
-          "used"
-        ],
-        [
-          79000,
-          "used"
-        ],
-        [
-          71900,
-          "used"
-        ],
-        [
-          69500,
-          "used"
-        ],
-        [
-          64990,
-          "used"
-        ],
-        [
-          64990,
-          "used"
-        ],
-        [
-          64990,
-          "used"
-        ],
-        [
-          64990,
-          "used"
-        ],
-        [
-          64990,
-          "used"
-        ],
-        [
-          64990,
-          "used"
-        ],
-        [
-          64990,
-          "used"
-        ],
-        [
-          59990,
-          "used"
-        ],
-        [
-          57500,
-          "used"
-        ],
-        [
-          56500,
-          "new"
-        ],
-        [
-          56500,
-          "new"
-        ],
-        [
-          55997,
-          "used"
-        ],
-        [
-          54997,
-          "used"
-        ],
-        [
-          49997,
-          "used"
-        ],
-        [
-          49990,
-          "used"
-        ],
-        [
-          49990,
-          "used"
-        ],
-        [
-          49990,
-          "used"
-        ],
-        [
-          37500,
-          "used"
-        ],
-        [
-          29990,
-          "used"
-        ],
-        [
-          27780,
-          "used"
-        ],
-        [
-          6495,
-          "used"
-        ],
-        [
-          6495,
-          "used"
-        ],
-        [
-          6495,
-          "used"
-        ],
-        [
-          6495,
-          "used"
-        ],
-        [
-          59900,
-          "used"
-        ],
-        [
-          89330,
-          "new"
-        ],
-        [
-          212500,
-          "new"
-        ],
-        [
-          194370,
-          "new"
-        ],
-        [
-          25997,
-          "used"
-        ],
-        [
-          529900,
-          "new"
-        ],
-        [
-          421878,
-          "new"
-        ],
-        [
-          119900,
-          "used"
-        ],
-        [
-          64900,
-          "used"
-        ],
-        [
-          49990,
-          "used"
-        ],
-        [
-          39997,
-          "used"
-        ],
-        [
-          610924,
-          "new"
-        ],
-        [
-          263600,
-          "new"
-        ],
-        [
-          212500,
-          "new"
-        ],
-        [
-          190610,
-          "new"
-        ],
-        [
-          182020,
-          "new"
-        ],
-        [
-          177380,
-          "new"
-        ],
-        [
-          161030,
-          "new"
-        ],
-        [
-          124060,
-          "new"
-        ],
-        [
-          122250,
-          "new"
-        ],
-        [
-          99900,
-          "used"
-        ],
-        [
-          94900,
-          "used"
-        ],
-        [
-          75310,
-          "new"
-        ]
-      ],
-      "priceLow": 6495,
-      "priceHigh": 2697900,
-      "priceQuality": "full"
+      "category": {},
+      "brand": {},
+      "prices": [],
+      "priceLow": 0,
+      "priceHigh": 0,
+      "priceQuality": "range-only"
     },
     "marinemax": {
       "name": "MarineMax",
       "isOwn": false,
-      "total": 50,
-      "new": 26,
+      "total": 52,
+      "new": 28,
       "used": 24,
       "category": {
-        "Other": 2,
+        "Pontoon / Tritoon": 9,
+        "Fishing": 5,
         "Performance": 7,
-        "Pontoon / Tritoon": 7,
         "Cruiser / Cabin": 15,
-        "Fishing": 4,
         "Center Console": 1,
         "Yacht": 11,
+        "Other": 1,
         "Wakeboard / Ski": 1,
         "Bowrider": 2
       },
       "brand": {
+        "Harris": 9,
         "Boston Whaler": 4,
         "Sea Ray": 24,
-        "Harris": 7,
         "Sunseeker": 1,
         "Regal": 1,
         "Chaparral": 1,
@@ -914,6 +45,14 @@
         "Ocean Alexander": 1
       },
       "prices": [
+        [
+          110465,
+          "new"
+        ],
+        [
+          217806,
+          "new"
+        ],
         [
           144900,
           "used"
@@ -1603,414 +742,15 @@
     "kellys-port": {
       "name": "Kelly's Port",
       "isOwn": false,
-      "total": 104,
-      "new": 60,
-      "used": 43,
-      "category": {
-        "Bowrider": 32,
-        "Pontoon / Tritoon": 47,
-        "Cruiser / Cabin": 11,
-        "Wakeboard / Ski": 13,
-        "Other": 1
-      },
-      "brand": {
-        "Regal": 27,
-        "Bennington": 47,
-        "Grady-White": 6,
-        "Nautique": 12,
-        "Cobalt Boats": 4,
-        "Cruisers Yachts": 2,
-        "MasterCraft": 1,
-        "Tiara Yachts": 2,
-        "Sea Ray": 1,
-        "Crownline": 1,
-        "Prestige": 1
-      },
-      "prices": [
-        [
-          234900,
-          "new"
-        ],
-        [
-          399900,
-          "new"
-        ],
-        [
-          109900,
-          "new"
-        ],
-        [
-          54900,
-          "used"
-        ],
-        [
-          129900,
-          "new"
-        ],
-        [
-          449900,
-          "new"
-        ],
-        [
-          460000,
-          "used"
-        ],
-        [
-          369900,
-          "new"
-        ],
-        [
-          199900,
-          "new"
-        ],
-        [
-          289900,
-          "new"
-        ],
-        [
-          409900,
-          "new"
-        ],
-        [
-          339900,
-          "new"
-        ],
-        [
-          309900,
-          "new"
-        ],
-        [
-          325900,
-          "new"
-        ],
-        [
-          359900,
-          "used"
-        ],
-        [
-          649000,
-          "used"
-        ],
-        [
-          94900,
-          "used"
-        ],
-        [
-          639900,
-          "new"
-        ],
-        [
-          449900,
-          "new"
-        ],
-        [
-          339900,
-          "new"
-        ],
-        [
-          415900,
-          "new"
-        ],
-        [
-          339900,
-          "used"
-        ],
-        [
-          189900,
-          "new"
-        ],
-        [
-          1619900,
-          "new"
-        ],
-        [
-          99900,
-          "new"
-        ],
-        [
-          119900,
-          "new"
-        ],
-        [
-          349900,
-          "new"
-        ],
-        [
-          104900,
-          "new"
-        ],
-        [
-          249900,
-          "used"
-        ],
-        [
-          839900,
-          "new"
-        ],
-        [
-          314900,
-          "new"
-        ],
-        [
-          209900,
-          "new"
-        ],
-        [
-          524900,
-          "used"
-        ],
-        [
-          124995,
-          "used"
-        ],
-        [
-          324900,
-          "used"
-        ],
-        [
-          139900,
-          "used"
-        ],
-        [
-          99000,
-          "used"
-        ],
-        [
-          119900,
-          "new"
-        ],
-        [
-          139900,
-          "new"
-        ],
-        [
-          134900,
-          "new"
-        ],
-        [
-          574900,
-          "used"
-        ],
-        [
-          699900,
-          "used"
-        ],
-        [
-          299900,
-          "used"
-        ],
-        [
-          44900,
-          "used"
-        ],
-        [
-          249900,
-          "used"
-        ],
-        [
-          229900,
-          "new"
-        ],
-        [
-          199900,
-          "new"
-        ],
-        [
-          124900,
-          "new"
-        ],
-        [
-          209900,
-          "new"
-        ],
-        [
-          59900,
-          "used"
-        ],
-        [
-          104900,
-          "new"
-        ],
-        [
-          99900,
-          "new"
-        ],
-        [
-          144900,
-          "new"
-        ],
-        [
-          199900,
-          "used"
-        ],
-        [
-          194900,
-          "new"
-        ],
-        [
-          144900,
-          "new"
-        ],
-        [
-          1349990,
-          "new"
-        ],
-        [
-          139900,
-          "new"
-        ],
-        [
-          229900,
-          "used"
-        ],
-        [
-          509900,
-          "new"
-        ],
-        [
-          101900,
-          "new"
-        ],
-        [
-          174900,
-          "new"
-        ],
-        [
-          374900,
-          "used"
-        ],
-        [
-          142900,
-          "new"
-        ],
-        [
-          142900,
-          "new"
-        ],
-        [
-          239900,
-          "new"
-        ],
-        [
-          149900,
-          "used"
-        ],
-        [
-          236900,
-          "new"
-        ],
-        [
-          209900,
-          "new"
-        ],
-        [
-          309900,
-          "new"
-        ],
-        [
-          439900,
-          "new"
-        ],
-        [
-          199900,
-          "used"
-        ],
-        [
-          189900,
-          "used"
-        ],
-        [
-          294900,
-          "new"
-        ],
-        [
-          209900,
-          "new"
-        ],
-        [
-          274900,
-          "new"
-        ],
-        [
-          199900,
-          "used"
-        ],
-        [
-          129900,
-          "used"
-        ],
-        [
-          64900,
-          "used"
-        ],
-        [
-          414900,
-          "new"
-        ],
-        [
-          99900,
-          "used"
-        ],
-        [
-          239900,
-          "used"
-        ],
-        [
-          1249900,
-          "used"
-        ],
-        [
-          54900,
-          "used"
-        ],
-        [
-          174900,
-          "used"
-        ],
-        [
-          89900,
-          "used"
-        ],
-        [
-          1150000,
-          "used"
-        ],
-        [
-          229900,
-          "used"
-        ],
-        [
-          59900,
-          "used"
-        ],
-        [
-          599900,
-          "used"
-        ],
-        [
-          399900,
-          "used"
-        ],
-        [
-          749000,
-          "used"
-        ],
-        [
-          199900,
-          "used"
-        ],
-        [
-          219900,
-          "used"
-        ],
-        [
-          194900,
-          "used"
-        ]
-      ],
-      "priceLow": 44900,
-      "priceHigh": 1619900,
-      "priceQuality": "partial-91pct"
+      "total": 105,
+      "new": 57,
+      "used": 48,
+      "category": {},
+      "brand": {},
+      "prices": [],
+      "priceLow": 0,
+      "priceHigh": 0,
+      "priceQuality": "range-only"
     },
     "village-marina": {
       "name": "Village Marina & Yacht Club",
@@ -2020,10 +760,10 @@
       "used": 37,
       "category": {
         "Performance": 1,
+        "Bowrider": 39,
         "Fishing": 1,
         "Wakeboard / Ski": 7,
         "Yacht": 1,
-        "Bowrider": 39,
         "Pontoon / Tritoon": 3,
         "Cruiser / Cabin": 2
       },
@@ -2191,11 +931,15 @@
         [
           34997,
           "used"
+        ],
+        [
+          89900,
+          "used"
         ]
       ],
       "priceLow": 9800,
       "priceHigh": 509114,
-      "priceQuality": "partial-67pct"
+      "priceQuality": "partial-69pct"
     },
     "iguana-marine": {
       "name": "Iguana Marine Group",
@@ -2746,17 +1490,17 @@
     "formula-boats-mo": {
       "name": "Formula Boats of Missouri",
       "isOwn": false,
-      "total": 31,
-      "new": 17,
+      "total": 30,
+      "new": 16,
       "used": 14,
       "category": {
         "Center Console": 1,
         "Cruiser / Cabin": 2,
-        "Bowrider": 26,
+        "Bowrider": 25,
         "Other": 2
       },
       "brand": {
-        "Formula": 28,
+        "Formula": 27,
         "Cobalt": 1,
         "Regal": 1,
         "Chaparral": 1
@@ -2825,21 +1569,21 @@
       ],
       "priceLow": 69995,
       "priceHigh": 914454,
-      "priceQuality": "partial-48pct"
+      "priceQuality": "partial-50pct"
     },
     "performance-marine": {
       "name": "Performance Marine Watersports",
       "isOwn": false,
-      "total": 45,
-      "new": 21,
+      "total": 46,
+      "new": 22,
       "used": 24,
       "category": {
-        "Wakeboard / Ski": 37,
+        "Wakeboard / Ski": 38,
         "Pontoon / Tritoon": 6,
         "Other": 2
       },
       "brand": {
-        "Mastercraft": 28,
+        "Mastercraft": 29,
         "Crest": 3,
         "Balise": 3,
         "Supra": 6,
@@ -3004,21 +1748,21 @@
       ],
       "priceLow": 49990,
       "priceHigh": 435990,
-      "priceQuality": "partial-84pct"
+      "priceQuality": "partial-83pct"
     },
     "heartland-marine": {
       "name": "Heartland Marine",
       "isOwn": false,
-      "total": 73,
+      "total": 74,
       "new": 25,
-      "used": 48,
+      "used": 49,
       "category": {
         "Pontoon / Tritoon": 30,
         "Wakeboard / Ski": 1,
         "Cruiser / Cabin": 1,
         "Bowrider": 22,
         "Power": 1,
-        "Other": 18
+        "Other": 19
       },
       "brand": {
         "South": 3,
@@ -3032,7 +1776,7 @@
         "Crownline": 4,
         "Regal": 6,
         "Monterey": 2,
-        "Sea Ray": 4,
+        "Sea Ray": 5,
         "Baja": 1,
         "MasterCraft": 1,
         "JC": 1,
@@ -3241,6 +1985,10 @@
         ],
         [
           39900,
+          "used"
+        ],
+        [
+          35900,
           "used"
         ],
         [
@@ -4795,6 +3543,24 @@
       "priceQuality": "partial-79pct"
     }
   },
-  "failures": [],
-  "confirmed": {}
+  "failures": [
+    [
+      "big-thunder-marine",
+      "Traceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 540, in _make_request\n    response = conn.getresponse()\n               ^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py\", line 638, in getresponse\n    httplib_response = super().getresponse()\n                       ^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py\", line 1478, in getresponse\n    response.begin()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py\", line 343, in begin\n    version, status, reason = self._read_status()\n                              ^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py\", line 304, in _read_status\n    line = str(self.fp.readline(_MAXLINE + 1), \"iso-8859-1\")\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/socket.py\", line 720, in readinto\n    return self._sock.recv_into(b)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py\", line 1264, in recv_into\n    return self.read(nbytes, buffer)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py\", line 1116, in read\n    return self._sslobj.read(len, buffer)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTimeoutError: The read operation timed out\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py\", line 696, in send\n    resp = conn.urlopen(\n           ^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 847, in urlopen\n    retries = retries.increment(\n              ^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py\", line 510, in increment\n    raise reraise(type(error), error, _stacktrace)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/util.py\", line 39, in reraise\n    raise value\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 793, in urlopen\n    response = self._make_request(\n               ^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 542, in _make_request\n    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 373, in _raise_timeout\n    raise ReadTimeoutError(\nurllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='inventory.coasttechnology.org', port=443): Read timed out. (read timeout=30)\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/btm-tracker/btm-tracker/scanner/run_scan.py\", line 82, in run_one\n    result = mod.scrape()\n             ^^^^^^^^^^^^\n  File \"/home/runner/work/btm-tracker/btm-tracker/scanner/dealers/big_thunder_marine.py\", line 270, in scrape\n    listings = _fetch_all_listings()\n               ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/btm-tracker/btm-tracker/scanner/dealers/big_thunder_marine.py\", line 234, in _fetch_all_listings\n    data = _fetch_page(session, page)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/btm-tracker/btm-tracker/scanner/dealers/big_thunder_marine.py\", line 200, in _fetch_page\n    resp = session.get(API_URL, params=params, headers=HEADERS, timeout=30)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 671, in get\n    return self.request(\"GET\", url, params=params, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py\", line 742, in send\n    raise ReadTimeout(e, request=request)\nrequests.exceptions.ReadTimeout: HTTPSConnectionPool(host='inventory.coasttechnology.org', port=443): Read timed out. (read timeout=30)\n"
+    ],
+    [
+      "kellys-port",
+      "using count confirmed on 2026-11-04 (105); scrape() returned total <= 0"
+    ]
+  ],
+  "confirmed": {
+    "kellys-port": {
+      "total": 105,
+      "new": 57,
+      "used": 48,
+      "confirmedOn": "2026-11-04",
+      "confirmedBy": "Sage",
+      "evidence": "kellysport.com inventory: Sage confirmed 105 total = 57 new / 48 used on Nov 4, 2026"
+    }
+  }
 }
