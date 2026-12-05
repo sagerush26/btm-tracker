@@ -16,7 +16,7 @@ concurrency:
 jobs:
   boards:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
@@ -34,13 +34,13 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: BTM_Inventory_Boards
-          path: boards/BTM_Inventory_Boards.pdf
+          path: boards/*.pdf
 
       - name: Commit boards
         run: |
           git config user.name "BTM Competitor Tracker Bot"
           git config user.email "actions@users.noreply.github.com"
-          git add boards/BTM_Inventory_Boards.pdf boards/photo_check.json
+          git add boards/*.pdf boards/photo_check.json
           if git diff --cached --quiet; then
             echo "No changes."
             exit 0
