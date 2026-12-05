@@ -1,27 +1,27 @@
-"""Build inventory boards (with photos) for Big Thunder Marine.
+"""Build 24 x 72 in inventory boards for Big Thunder Marine.
 
 Uses the same WARP10 / coasttechnology.org JSON feed as scanner/dealers/big_thunder_marine.py.
 All three locations are combined; each card shows its location.
 
-Output (boards/):
-  BTM_NEW_Inventory.pdf          every available new boat
-  BTM_PRE-OWNED_Inventory.pdf    every available pre-owned boat
-  photo_check.json               which photo each boat uses
+Output (boards/), each file is one 24 in wide x 72 in tall board:
+  BTM_NEW_Board_1_of_N.pdf ...        new boats
+  BTM_PRE-OWNED_Board_1_of_N.pdf ...  pre-owned boats
+  photo_check.json                    which photo each boat uses
 
-Layout: one continuous grid with no blank gaps. Each category starts with a blue header tile
-that sits in the grid, so the cards flow straight on from one category to the next.
+Layout: 4 cards across. Boats flow in one continuous grid grouped by category, each category starting
+with a blue header tile inside the grid. If a condition needs more than one board, the rows are split
+evenly and the cards are stretched so every board is filled top to bottom (no blank areas).
 Photo rule: the listing's own `display_image`; else the first entry of its own `images` list.
 Photos are scaled to COVER the whole photo box (centered crop).
 Price rule: shows MSRP (struck through) when the feed lists one, next to the current price.
 """
 from __future__ import annotations
-import glob, io, json, os, re, sys, time
+import glob, io, json, math, os, re, sys, time
 from datetime import datetime
 from zoneinfo import ZoneInfo
 import requests
 from PIL import Image
 from reportlab.lib import colors
-from reportlab.lib.pagesizes import letter
 from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase.pdfmetrics import stringWidth
 from reportlab.pdfgen import canvas
@@ -42,6 +42,7 @@ CAT_ALIAS = {"express cruiser": "Cruiser", "deck boats": "Bowrider", "deck boat"
 SKIP_CLASS = {"boat trailer", "trailer", "suv", "convertible"}
 SKIP_STATUS = {"sold", "production slot"}
 BLUE, RED = colors.HexColor("#004A87"), colors.HexColor("#E2211C")
+PAGE_W, PAGE_H = 24 * 72, 72 * 72
 _PHOTO_CACHE: dict[str, bytes | None] = {}
 
 def fetch_all():
@@ -82,8 +83,8 @@ def photo_bytes(session, url):
     try:
         r = session.get(url, headers={"User-Agent": HEADERS["User-Agent"], "Referer": HEADERS["Referer"]}, timeout=30)
         r.raise_for_status()
-        im = Image.open(io.BytesIO(r.content)).convert("RGB"); im.thumbnail((700, 500))
-        buf = io.BytesIO(); im.save(buf, "JPEG", quality=82); data = buf.getvalue()
+        im = Image.open(io.BytesIO(r.content)).convert("RGB"); im.thumbnail((1400, 1000))
+        buf = io.BytesIO(); im.save(buf, "JPEG", quality=85); data = buf.getvalue()
     except Exception as e:
         print("photo failed", url, e, file=sys.stderr)
     _PHOTO_CACHE[url] = data
@@ -134,19 +135,21 @@ def prep(items):
                          sort=pval or (it.get("price_msrp") or 0)))
     return rows
 
-def build(rows, path, cond):
+def build(rows, base, cond, sess):
+    """Write one PDF per board. Returns list of file names."""
     sub = [r for r in rows if r["cond"] == cond]
-    if not sub: return 0
-    W, H = letter; M = 30; cols = 3; gap = 10; vgap = 6
-    cw = (W - 2 * M - gap * (cols - 1)) / cols; ch = 150; PH = 100
-    label = "New Inventory" if cond == "New" else "Pre-Owned Inventory"
-    logo = ImageReader(LOGO); lw0, lh0 = logo.getSize(); lw = W - 2 * M; lh = min(lw * lh0 / lw0, 62)
-    lw = lh * lw0 / lh0
+    if not sub: return []
+    W, H = PAGE_W, PAGE_H
+    M, cols, gap = 54, 4, 18
+    cw = (W - 2 * M - gap * (cols - 1)) / cols
+    s = cw / 169.0
+    label = "NEW INVENTORY" if cond == "New" else "PRE-OWNED INVENTORY"
+    logo = ImageReader(LOGO); lw0, lh0 = logo.getSize()
+    lh = min((W - 2 * M) * lh0 / lw0, 330); lw = lh * lw0 / lh0
     stamp = datetime.now(ZoneInfo("America/Chicago")).strftime("%m/%d/%Y %I:%M %p CT")
-    c = canvas.Canvas(path, pagesize=letter); sess = requests.Session()
-    top = H - M - lh - 16
-    avail = top - 14 - M
-    nrows = int((avail + vgap) // (ch + vgap)); cap = nrows * cols
+    y_title = H - M - lh - 50
+    y0 = y_title - 40
+    avail = y0 - M
     total = len(sub)
 
     items = []
@@ -156,41 +159,45 @@ def build(rows, path, cond):
         items.append(("hdr", cat, len(g)))
         items.extend(("card", r) for r in g)
 
-    pages, cur = [[]], 0
-    for k, it in enumerate(items):
-        if it[0] == "hdr" and cur == cap - 1:
-            pages.append([]); cur = 0
-        if cur == cap:
-            pages.append([]); cur = 0
-        pages[-1].append(it); cur += 1
+    rows_total = math.ceil(len(items) / cols)
+    max_rows = max(1, int((avail + gap) // (360 + gap)))
+    n_boards = math.ceil(rows_total / max_rows)
+    rows_per = math.ceil(rows_total / n_boards)
+    ch = (avail - (rows_per - 1) * gap) / rows_per
+    PH = ch - 50 * s
+    cap = rows_per * cols
+    files = []
 
-    def header(pno):
+    for b in range(n_boards):
+        chunk = items[b * cap:(b + 1) * cap]
+        if not chunk: continue
+        name = f"{base}_Board_{b + 1}_of_{n_boards}.pdf"
+        c = canvas.Canvas(os.path.join(OUTDIR, name), pagesize=(W, H))
         c.drawImage(logo, (W - lw) / 2, H - M - lh, lw, lh, mask="auto")
-        y = H - M - lh - 14
-        c.setFillColor(BLUE); c.setFont("Helvetica-Bold", 14); c.drawString(M, y, f"{label}  -  {total} boats")
-        c.setFont("Helvetica", 8); c.setFillColor(colors.grey)
-        c.drawRightString(W - M, y, f"Updated {stamp}   |   Page {pno} of {len(pages)}")
-        return y - 14
-
-    for pno, page_items in enumerate(pages, 1):
-        y0 = header(pno)
-        for idx, it in enumerate(page_items):
+        c.setFillColor(BLUE); c.setFont("Helvetica-Bold", 44)
+        c.drawString(M, y_title, f"{label}  -  {total} BOATS")
+        c.setFont("Helvetica", 20); c.setFillColor(colors.grey)
+        c.drawRightString(W - M, y_title, f"Updated {stamp}   |   Board {b + 1} of {n_boards}")
+        nrows_here = math.ceil(len(chunk) / cols)
+        for idx, it in enumerate(chunk):
             rr, cc = divmod(idx, cols)
-            x = M + cc * (cw + gap); y = y0 - rr * (ch + vgap)
+            x = M + cc * (cw + gap); y = y0 - rr * (ch + gap)
+            c.setLineWidth(1.5)
             if it[0] == "hdr":
-                c.setFillColor(BLUE); c.setStrokeColor(BLUE); c.roundRect(x, y - ch, cw, ch, 4, fill=1)
-                c.setFillColor(colors.white); c.setFont("Helvetica-Bold", 15)
-                nm_ = it[1].upper()
-                while stringWidth(nm_, "Helvetica-Bold", 15) > cw - 14 and len(nm_) > 4: nm_ = nm_[:-1]
-                c.drawCentredString(x + cw / 2, y - ch / 2 + 2, nm_)
-                c.setFont("Helvetica", 10); c.drawCentredString(x + cw / 2, y - ch / 2 - 14, f"{it[2]} boat" + ("s" if it[2] != 1 else ""))
-                c.setFillColor(RED); c.rect(x + cw / 2 - 18, y - ch / 2 - 24, 36, 2, stroke=0, fill=1)
+                c.setFillColor(BLUE); c.setStrokeColor(BLUE); c.roundRect(x, y - ch, cw, ch, 4 * s, fill=1)
+                c.setFillColor(colors.white); c.setFont("Helvetica-Bold", 15 * s)
+                t = it[1].upper()
+                while stringWidth(t, "Helvetica-Bold", 15 * s) > cw - 14 * s and len(t) > 4: t = t[:-1]
+                c.drawCentredString(x + cw / 2, y - ch / 2 + 2 * s, t)
+                c.setFont("Helvetica", 10 * s)
+                c.drawCentredString(x + cw / 2, y - ch / 2 - 14 * s, f"{it[2]} boat" + ("s" if it[2] != 1 else ""))
+                c.setFillColor(RED); c.rect(x + cw / 2 - 18 * s, y - ch / 2 - 24 * s, 36 * s, 2 * s, stroke=0, fill=1)
                 continue
             r = it[1]
             c.setStrokeColor(colors.lightgrey); c.setFillColor(colors.white)
-            c.roundRect(x, y - ch, cw, ch, 4, fill=1)
+            c.roundRect(x, y - ch, cw, ch, 4 * s, fill=1)
             data = photo_bytes(sess, r["img"]) if r["img"] else None
-            px, py, pw, phh = x + 4, y - 4 - PH, cw - 8, PH
+            px, py, pw, phh = x + 4 * s, y - 4 * s - PH, cw - 8 * s, PH
             if data:
                 ph = ImageReader(io.BytesIO(data)); iw, ih = ph.getSize()
                 sc = max(pw / iw, phh / ih); dw, dh = iw * sc, ih * sc
@@ -200,26 +207,28 @@ def build(rows, path, cond):
                 c.restoreState()
             else:
                 c.setFillColor(colors.HexColor("#e9eef4")); c.rect(px, py, pw, phh, stroke=0, fill=1)
-                c.setFillColor(colors.grey); c.setFont("Helvetica", 7); c.drawCentredString(x + cw / 2, py + phh / 2 - 3, "NO PHOTO")
-            c.setFillColor(colors.black); c.setFont("Helvetica-Bold", 8)
+                c.setFillColor(colors.grey); c.setFont("Helvetica", 7 * s); c.drawCentredString(x + cw / 2, py + phh / 2 - 3 * s, "NO PHOTO")
+            base_y = y - 4 * s - PH
+            c.setFillColor(colors.black); c.setFont("Helvetica-Bold", 8 * s)
             t = r["title"]
-            while stringWidth(t, "Helvetica-Bold", 8) > cw - 8 and len(t) > 4: t = t[:-2]
+            while stringWidth(t, "Helvetica-Bold", 8 * s) > cw - 8 * s and len(t) > 4: t = t[:-2]
             if t != r["title"]: t = t.rstrip() + "..."
-            c.drawString(x + 4, y - 4 - PH - 14, t)
+            c.drawString(x + 4 * s, base_y - 14 * s, t)
             c.setFillColor(RED if r["price"] != "Call for Price" else colors.black)
-            c.setFont("Helvetica-Bold", 10); c.drawString(x + 4, y - 4 - PH - 27, r["price"])
+            c.setFont("Helvetica-Bold", 10 * s); c.drawString(x + 4 * s, base_y - 27 * s, r["price"])
             if r["msrp"]:
                 txt = f"MSRP {r['msrp']}"
-                c.setFillColor(colors.grey); c.setFont("Helvetica", 7.5)
-                tw = stringWidth(txt, "Helvetica", 7.5); xr = x + cw - 4
-                c.drawRightString(xr, y - 4 - PH - 27, txt)
+                c.setFillColor(colors.grey); c.setFont("Helvetica", 7.5 * s)
+                tw = stringWidth(txt, "Helvetica", 7.5 * s); xr = x + cw - 4 * s
+                c.drawRightString(xr, base_y - 27 * s, txt)
                 if r["price"] != "Call for Price":
-                    c.setStrokeColor(colors.grey); c.line(xr - tw, y - 4 - PH - 24.5, xr, y - 4 - PH - 24.5)
-            c.setFillColor(colors.grey); c.setFont("Helvetica", 6.5)
-            c.drawString(x + 4, y - 4 - PH - 38, f"Stock # {r['stock']}  |  {r['loc']}" if r["stock"] else r["loc"])
-        c.showPage()
-    c.save()
-    return len(pages)
+                    c.setStrokeColor(colors.grey); c.setLineWidth(1.2)
+                    c.line(xr - tw, base_y - 24.5 * s, xr, base_y - 24.5 * s)
+            c.setFillColor(colors.grey); c.setFont("Helvetica", 6.5 * s)
+            c.drawString(x + 4 * s, base_y - 38 * s, f"Stock # {r['stock']}  |  {r['loc']}" if r["stock"] else r["loc"])
+        c.showPage(); c.save()
+        files.append(name)
+    return files
 
 if __name__ == "__main__":
     items = fetch_all()
@@ -234,6 +243,7 @@ if __name__ == "__main__":
                     "n_images": r["n_images"], "first_file": r["first_file"]} for r in rows], fh, separators=(",", ":"))
     for old in glob.glob(os.path.join(OUTDIR, "*.pdf")) + glob.glob(os.path.join(OUTDIR, "debug_images.json")):
         os.remove(old)
-    for cond, name in (("New", "BTM_NEW_Inventory.pdf"), ("Pre-owned", "BTM_PRE-OWNED_Inventory.pdf")):
-        n = build(rows, os.path.join(OUTDIR, name), cond)
-        print(f"wrote {name}: {n} pages")
+    sess = requests.Session()
+    for cond, base in (("New", "BTM_NEW"), ("Pre-owned", "BTM_PRE-OWNED")):
+        out = build(rows, base, cond, sess)
+        print(f"{cond}: {len([r for r in rows if r['cond'] == cond])} boats -> {len(out)} board(s): {', '.join(out)}")
