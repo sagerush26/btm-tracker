@@ -8,17 +8,15 @@ Output (boards/), each file is one 24 in wide x 72 in tall board:
   BTM_PRE-OWNED_Board_1_of_N.pdf ...  pre-owned boats
   photo_check.json                    which photo each boat uses
 
-Layout: 4 cards across. Boats flow in one continuous grid grouped by category, each category starting
-with a blue header tile inside the grid. If a condition needs more than one board, the rows are split
-evenly and the cards are stretched so every board is filled top to bottom (no blank areas).
+Layout: 4 cards across. Boats flow in one continuous grid, ordered by category and then price (high to low).
+If a condition needs more than one board, the rows are split evenly and the cards are stretched so every
+board is filled top to bottom (no blank areas).
 Photo rule: the listing's own `display_image`; else the first entry of its own `images` list.
 Photos are scaled to COVER the whole photo box (centered crop).
 Price rule: shows MSRP (struck through) when the feed lists one, next to the current price.
 """
 from __future__ import annotations
 import glob, io, json, math, os, re, sys, time
-from datetime import datetime
-from zoneinfo import ZoneInfo
 import requests
 from PIL import Image
 from reportlab.lib import colors
@@ -146,7 +144,6 @@ def build(rows, base, cond, sess):
     label = "NEW INVENTORY" if cond == "New" else "PRE-OWNED INVENTORY"
     logo = ImageReader(LOGO); lw0, lh0 = logo.getSize()
     lh = min((W - 2 * M) * lh0 / lw0, 330); lw = lh * lw0 / lh0
-    stamp = datetime.now(ZoneInfo("America/Chicago")).strftime("%m/%d/%Y %I:%M %p CT")
     y_title = H - M - lh - 50
     y0 = y_title - 40
     avail = y0 - M
@@ -155,9 +152,7 @@ def build(rows, base, cond, sess):
     items = []
     for cat in CATS:
         g = sorted([r for r in sub if r["cat"] == cat], key=lambda r: -float(r["sort"] or 0))
-        if not g: continue
-        items.append(("hdr", cat, len(g)))
-        items.extend(("card", r) for r in g)
+        items.extend(g)
 
     rows_total = math.ceil(len(items) / cols)
     max_rows = max(1, int((avail + gap) // (360 + gap)))
@@ -176,24 +171,10 @@ def build(rows, base, cond, sess):
         c.drawImage(logo, (W - lw) / 2, H - M - lh, lw, lh, mask="auto")
         c.setFillColor(BLUE); c.setFont("Helvetica-Bold", 44)
         c.drawString(M, y_title, f"{label}  -  {total} BOATS")
-        c.setFont("Helvetica", 20); c.setFillColor(colors.grey)
-        c.drawRightString(W - M, y_title, f"Updated {stamp}   |   Board {b + 1} of {n_boards}")
-        nrows_here = math.ceil(len(chunk) / cols)
-        for idx, it in enumerate(chunk):
+        for idx, r in enumerate(chunk):
             rr, cc = divmod(idx, cols)
             x = M + cc * (cw + gap); y = y0 - rr * (ch + gap)
             c.setLineWidth(1.5)
-            if it[0] == "hdr":
-                c.setFillColor(BLUE); c.setStrokeColor(BLUE); c.roundRect(x, y - ch, cw, ch, 4 * s, fill=1)
-                c.setFillColor(colors.white); c.setFont("Helvetica-Bold", 15 * s)
-                t = it[1].upper()
-                while stringWidth(t, "Helvetica-Bold", 15 * s) > cw - 14 * s and len(t) > 4: t = t[:-1]
-                c.drawCentredString(x + cw / 2, y - ch / 2 + 2 * s, t)
-                c.setFont("Helvetica", 10 * s)
-                c.drawCentredString(x + cw / 2, y - ch / 2 - 14 * s, f"{it[2]} boat" + ("s" if it[2] != 1 else ""))
-                c.setFillColor(RED); c.rect(x + cw / 2 - 18 * s, y - ch / 2 - 24 * s, 36 * s, 2 * s, stroke=0, fill=1)
-                continue
-            r = it[1]
             c.setStrokeColor(colors.lightgrey); c.setFillColor(colors.white)
             c.roundRect(x, y - ch, cw, ch, 4 * s, fill=1)
             data = photo_bytes(sess, r["img"]) if r["img"] else None
