@@ -2,7 +2,10 @@
 
 Uses the same WARP10 / coasttechnology.org JSON feed as scanner/dealers/big_thunder_marine.py,
 but keeps ALL three locations (Lake of the Ozarks, Key Harbor, Haulover Marine Center).
-Output: boards/BTM_Inventory_Boards.pdf  (+ boards/debug_images.json for verification)
+Output: boards/BTM_Inventory_Boards.pdf  (+ boards/photo_check.json for verification)
+
+Photo rule: use the listing's own `display_image` (the photo the website shows for that unit).
+If missing, use the first entry of the listing's own `images` list. Nothing else is used.
 """
 from __future__ import annotations
 import io, json, os, re, sys, time
@@ -22,7 +25,7 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/
 HERE = os.path.dirname(__file__)
 LOGO = os.path.join(HERE, "..", "email-assets", "btm-logo-email.png")
 OUT = os.path.join(HERE, "..", "boards", "BTM_Inventory_Boards.pdf")
-DEBUG = os.path.join(HERE, "..", "boards", "debug_images.json")
+DEBUG = os.path.join(HERE, "..", "boards", "photo_check.json")
 LOCATIONS = ["Lake of the Ozarks", "Key Harbor", "Haulover Marine Center"]
 CATS = ["Center Console", "Bowrider", "Ski and Wakeboard", "Pontoon", "High Performance", "Cruiser",
         "Motor Yachts", "Catamaran", "Dual Console", "Cuddy Cabin", "PWC", "Other"]
@@ -30,9 +33,6 @@ CAT_ALIAS = {"express cruiser": "Cruiser", "deck boats": "Bowrider", "deck boat"
 SKIP_CLASS = {"boat trailer", "trailer", "suv", "convertible"}
 SKIP_STATUS = {"sold", "production slot"}
 BLUE, RED = colors.HexColor("#004A87"), colors.HexColor("#E2211C")
-IMG_RE = re.compile(r"^https?://\S+\.(?:jpe?g|png|webp)(?:\?\S*)?$", re.I)
-# image URLs that belong to the dealer / location / make (logos), not to the boat itself
-BAD_RE = re.compile(r"company|location|make|logo|dealer|brand|icon|placeholder|no-?image|coming|avatar|banner", re.I)
 
 def fetch_all():
     items, page, seen = [], 1, set()
@@ -53,28 +53,18 @@ def fetch_all():
             page += 1; time.sleep(0.2)
     return items
 
+def fname(u):
+    return (u or "").rsplit("/", 1)[-1]
+
 def find_image(it):
-    """Return (url, json_path) of the listing's OWN primary photo, ignoring logos/dealer/make images."""
-    cands = []
-    def walk(n, path):
-        if isinstance(n, dict):
-            for k, v in n.items(): walk(v, f"{path}.{k}")
-        elif isinstance(n, list):
-            for i, v in enumerate(n): walk(v, f"{path}[{i}]")
-        elif isinstance(n, str) and IMG_RE.match(n):
-            fname = n.rsplit("/", 1)[-1]
-            if BAD_RE.search(path) or BAD_RE.search(fname): return
-            p = path.lower(); score = 0
-            if re.search(r"primary|main|featured|cover|hero|first", p): score -= 3
-            if re.search(r"image|photo|media|picture", p): score -= 1
-            if re.search(r"large|original|full|medium", p): score -= 1
-            if re.search(r"thumb|small|icon|tiny", p): score += 2
-            if re.search(r"\[0\]", p): score -= 1
-            cands.append((score, len(cands), n, path))
-    walk(it, "")
-    if not cands: return None, None
-    best = sorted(cands)[0]
-    return best[2], best[3]
+    """Return (url, source) for the listing's OWN photo: display_image, else images[0].url."""
+    disp = it.get("display_image")
+    if isinstance(disp, str) and disp.startswith("http"):
+        return disp, "display_image"
+    for im in (it.get("images") or []):
+        if isinstance(im, dict) and isinstance(im.get("url"), str) and im["url"].startswith("http"):
+            return im["url"], "images[0].url"
+    return None, None
 
 def get_photo(session, url):
     try:
@@ -111,10 +101,11 @@ def prep(items):
         if cat not in CATS: cat = "Other"
         title = re.sub(r"\s+", " ", (it.get("title") or "").strip())
         if re.search(r"dock|trailer", title, re.I): continue
-        stock = str(it.get("stock_number") or it.get("stock") or it.get("stock_no") or "")
-        img, img_path = find_image(it)
+        stock = str(it.get("stock_number") or "")
+        img, src = find_image(it)
+        imgs = [i.get("url") for i in (it.get("images") or []) if isinstance(i, dict)]
         rows.append(dict(loc=loc, cond=cond, cat=cat, title=title, stock=stock, price=price_of(it),
-                         img=img, img_path=img_path,
+                         img=img, src=src, n_images=len(imgs), first_file=fname(imgs[0]) if imgs else None,
                          sort=it.get("price_lowest") or it.get("price_current") or 0))
     return rows
 
@@ -174,13 +165,12 @@ def build(rows):
 
 if __name__ == "__main__":
     items = fetch_all()
-    if items: print("sample keys:", sorted(items[0].keys()))
     rows = prep(items)
     urls = [r["img"] for r in rows if r["img"]]
     print(f"{len(items)} raw / {len(rows)} on boards; {len(urls)} with photo URL; {len(set(urls))} distinct photo URLs")
     os.makedirs(os.path.dirname(DEBUG), exist_ok=True)
     with open(DEBUG, "w") as fh:
-        json.dump({"first_listing_sample": json.loads(json.dumps(items[0], default=str)) if items else None,
-                   "images": [{k: r[k] for k in ("stock", "title", "img", "img_path")} for r in rows]}, fh, indent=1)
+        json.dump([{"stock": r["stock"], "title": r["title"], "src": r["src"], "file": fname(r["img"]),
+                    "n_images": r["n_images"], "first_file": r["first_file"]} for r in rows], fh, separators=(",", ":"))
     if not rows: sys.exit("No rows - not overwriting existing boards")
     build(rows); print("wrote", OUT)
