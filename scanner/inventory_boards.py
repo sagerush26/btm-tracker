@@ -28,7 +28,9 @@ API = "https://inventory.coasttechnology.org/api/v3/inventory/"
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36",
            "Referer": "https://bigthundermarine.com/", "Accept": "application/json"}
 HERE = os.path.dirname(__file__)
-LOGO = os.path.join(HERE, "..", "email-assets", "btm-logo-email.png")
+_LOGO_MAIN = os.path.join(HERE, "..", "email-assets", "Big Thunder Marine logo Revised.png")
+_LOGO_FALLBACK = os.path.join(HERE, "..", "email-assets", "btm-logo-email.png")
+LOGO = _LOGO_MAIN if os.path.exists(_LOGO_MAIN) else _LOGO_FALLBACK
 OUTDIR = os.path.join(HERE, "..", "boards")
 DEBUG = os.path.join(OUTDIR, "photo_check.json")
 LOCATIONS = ["Lake of the Ozarks", "Key Harbor", "Haulover Marine Center"]
@@ -208,7 +210,7 @@ if __name__ == "__main__":
     rows = prep(items)
     urls = [r["img"] for r in rows if r["img"]]
     print(f"{len(items)} raw / {len(rows)} on boards; {len(urls)} with photo URL; {len(set(urls))} distinct photo URLs; "
-          f"{sum(1 for r in rows if r['msrp'])} with MSRP")
+          f"{sum(1 for r in rows if r['msrp'])} with MSRP; logo={os.path.basename(LOGO)}")
     os.makedirs(OUTDIR, exist_ok=True)
     with open(DEBUG, "w") as fh:
         json.dump([{"stock": r["stock"], "title": r["title"], "src": r["src"], "file": fname(r["img"]),
