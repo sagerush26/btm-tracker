@@ -2,10 +2,10 @@
 
 Uses the same WARP10 / coasttechnology.org JSON feed as scanner/dealers/big_thunder_marine.py,
 but keeps ALL three locations (Lake of the Ozarks, Key Harbor, Haulover Marine Center).
-Output: boards/BTM_Inventory_Boards.pdf
+Output: boards/BTM_Inventory_Boards.pdf  (+ boards/debug_images.json for verification)
 """
 from __future__ import annotations
-import io, os, re, sys, time
+import io, json, os, re, sys, time
 from datetime import datetime
 from zoneinfo import ZoneInfo
 import requests
@@ -19,8 +19,10 @@ from reportlab.pdfgen import canvas
 API = "https://inventory.coasttechnology.org/api/v3/inventory/"
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36",
            "Referer": "https://bigthundermarine.com/", "Accept": "application/json"}
-LOGO = os.path.join(os.path.dirname(__file__), "..", "email-assets", "btm-logo-email.png")
-OUT = os.path.join(os.path.dirname(__file__), "..", "boards", "BTM_Inventory_Boards.pdf")
+HERE = os.path.dirname(__file__)
+LOGO = os.path.join(HERE, "..", "email-assets", "btm-logo-email.png")
+OUT = os.path.join(HERE, "..", "boards", "BTM_Inventory_Boards.pdf")
+DEBUG = os.path.join(HERE, "..", "boards", "debug_images.json")
 LOCATIONS = ["Lake of the Ozarks", "Key Harbor", "Haulover Marine Center"]
 CATS = ["Center Console", "Bowrider", "Ski and Wakeboard", "Pontoon", "High Performance", "Cruiser",
         "Motor Yachts", "Catamaran", "Dual Console", "Cuddy Cabin", "PWC", "Other"]
@@ -29,6 +31,8 @@ SKIP_CLASS = {"boat trailer", "trailer", "suv", "convertible"}
 SKIP_STATUS = {"sold", "production slot"}
 BLUE, RED = colors.HexColor("#004A87"), colors.HexColor("#E2211C")
 IMG_RE = re.compile(r"^https?://\S+\.(?:jpe?g|png|webp)(?:\?\S*)?$", re.I)
+# image URLs that belong to the dealer / location / make (logos), not to the boat itself
+BAD_RE = re.compile(r"company|location|make|logo|dealer|brand|icon|placeholder|no-?image|coming|avatar|banner", re.I)
 
 def fetch_all():
     items, page, seen = [], 1, set()
@@ -49,21 +53,28 @@ def fetch_all():
             page += 1; time.sleep(0.2)
     return items
 
-def find_image(node, hint=""):
-    """Return the best image URL found anywhere in the listing JSON."""
+def find_image(it):
+    """Return (url, json_path) of the listing's OWN primary photo, ignoring logos/dealer/make images."""
     cands = []
-    def walk(n, key):
+    def walk(n, path):
         if isinstance(n, dict):
-            for k, v in n.items(): walk(v, f"{key}.{k}".lower())
+            for k, v in n.items(): walk(v, f"{path}.{k}")
         elif isinstance(n, list):
-            for v in n: walk(v, key)
+            for i, v in enumerate(n): walk(v, f"{path}[{i}]")
         elif isinstance(n, str) and IMG_RE.match(n):
-            score = 0
-            if re.search(r"primary|main|featured|cover|hero", key): score -= 2
-            if re.search(r"thumb|small", key): score += 1
-            cands.append((score, len(cands), n))
-    walk(node, hint)
-    return sorted(cands)[0][2] if cands else None
+            fname = n.rsplit("/", 1)[-1]
+            if BAD_RE.search(path) or BAD_RE.search(fname): return
+            p = path.lower(); score = 0
+            if re.search(r"primary|main|featured|cover|hero|first", p): score -= 3
+            if re.search(r"image|photo|media|picture", p): score -= 1
+            if re.search(r"large|original|full|medium", p): score -= 1
+            if re.search(r"thumb|small|icon|tiny", p): score += 2
+            if re.search(r"\[0\]", p): score -= 1
+            cands.append((score, len(cands), n, path))
+    walk(it, "")
+    if not cands: return None, None
+    best = sorted(cands)[0]
+    return best[2], best[3]
 
 def get_photo(session, url):
     try:
@@ -90,8 +101,9 @@ def prep(items):
     rows = []
     for it in items:
         status = (it.get("lot_status") or "").strip()
+        sl = status.lower()
         cls = nm(it, "unit_classification", "name")
-        if status.lower() in SKIP_STATUS or cls.lower() in SKIP_CLASS: continue
+        if sl in SKIP_STATUS or "pending" in sl or cls.lower() in SKIP_CLASS: continue
         loc = nm(it, "company_location", "name")
         if loc not in LOCATIONS: continue
         cond = "New" if "new" in nm(it, "condition", "name").lower() else "Pre-owned"
@@ -100,8 +112,9 @@ def prep(items):
         title = re.sub(r"\s+", " ", (it.get("title") or "").strip())
         if re.search(r"dock|trailer", title, re.I): continue
         stock = str(it.get("stock_number") or it.get("stock") or it.get("stock_no") or "")
+        img, img_path = find_image(it)
         rows.append(dict(loc=loc, cond=cond, cat=cat, title=title, stock=stock, price=price_of(it),
-                         pend="pending" in status.lower(), img=find_image(it),
+                         img=img, img_path=img_path,
                          sort=it.get("price_lowest") or it.get("price_current") or 0))
     return rows
 
@@ -153,7 +166,7 @@ def build(rows):
                         c.setFillColor(RED if r["price"] != "Call for Price" else colors.black)
                         c.setFont("Helvetica-Bold", 10); c.drawString(x + 4, y - 99, r["price"])
                         c.setFillColor(colors.grey); c.setFont("Helvetica", 6.5)
-                        c.drawString(x + 4, y - 110, (f"Stock # {r['stock']}" if r["stock"] else "") + ("  |  SALE PENDING" if r["pend"] else ""))
+                        c.drawString(x + 4, y - 110, f"Stock # {r['stock']}" if r["stock"] else "")
                     y -= ch + 6
                 y -= 4
             c.showPage()
@@ -163,6 +176,11 @@ if __name__ == "__main__":
     items = fetch_all()
     if items: print("sample keys:", sorted(items[0].keys()))
     rows = prep(items)
-    print(f"{len(items)} raw / {len(rows)} on boards; {sum(1 for r in rows if r['img'])} with photo URL")
+    urls = [r["img"] for r in rows if r["img"]]
+    print(f"{len(items)} raw / {len(rows)} on boards; {len(urls)} with photo URL; {len(set(urls))} distinct photo URLs")
+    os.makedirs(os.path.dirname(DEBUG), exist_ok=True)
+    with open(DEBUG, "w") as fh:
+        json.dump({"first_listing_sample": json.loads(json.dumps(items[0], default=str)) if items else None,
+                   "images": [{k: r[k] for k in ("stock", "title", "img", "img_path")} for r in rows]}, fh, indent=1)
     if not rows: sys.exit("No rows - not overwriting existing boards")
     build(rows); print("wrote", OUT)
