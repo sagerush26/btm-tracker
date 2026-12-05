@@ -9,6 +9,7 @@ Output (boards/):
   photo_check.json                                           (which photo each boat uses)
 
 Photo rule: the listing's own `display_image`; else the first entry of its own `images` list.
+Photos are scaled to COVER the whole photo box (centered crop), so there are no grey bars.
 Price rule: shows MSRP (struck through) when the feed lists one, next to the current price.
 """
 from __future__ import annotations
@@ -78,8 +79,8 @@ def photo_bytes(session, url):
     try:
         r = session.get(url, headers={"User-Agent": HEADERS["User-Agent"], "Referer": HEADERS["Referer"]}, timeout=30)
         r.raise_for_status()
-        im = Image.open(io.BytesIO(r.content)).convert("RGB"); im.thumbnail((520, 360))
-        buf = io.BytesIO(); im.save(buf, "JPEG", quality=80); data = buf.getvalue()
+        im = Image.open(io.BytesIO(r.content)).convert("RGB"); im.thumbnail((700, 500))
+        buf = io.BytesIO(); im.save(buf, "JPEG", quality=82); data = buf.getvalue()
     except Exception as e:
         print("photo failed", url, e, file=sys.stderr)
     _PHOTO_CACHE[url] = data
@@ -133,7 +134,7 @@ def prep(items):
 def build(rows, path, locs, conds):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     W, H = letter; M = 30; cols = 3; gap = 10
-    cw = (W - 2 * M - gap * (cols - 1)) / cols; ch = 118
+    cw = (W - 2 * M - gap * (cols - 1)) / cols; ch = 150; PH = 100
     logo = ImageReader(LOGO); lw0, lh0 = logo.getSize(); lw = W - 2 * M; lh = min(lw * lh0 / lw0, 70)
     lw = lh * lw0 / lh0
     stamp = datetime.now(ZoneInfo("America/Chicago")).strftime("%m/%d/%Y %I:%M %p CT")
@@ -165,29 +166,34 @@ def build(rows, path, locs, conds):
                         c.setStrokeColor(colors.lightgrey); c.setFillColor(colors.white)
                         c.roundRect(x, y - ch, cw, ch, 4, fill=1)
                         data = photo_bytes(sess, r["img"]) if r["img"] else None
-                        px, py, pw, phh = x + 4, y - 4 - 70, cw - 8, 70
+                        px, py, pw, phh = x + 4, y - 4 - PH, cw - 8, PH
                         if data:
-                            ph = ImageReader(io.BytesIO(data)); iw, ih = ph.getSize(); sc = min(pw / iw, phh / ih)
-                            c.drawImage(ph, px + (pw - iw * sc) / 2, py + (phh - ih * sc) / 2, iw * sc, ih * sc)
+                            ph = ImageReader(io.BytesIO(data)); iw, ih = ph.getSize()
+                            sc = max(pw / iw, phh / ih)
+                            dw, dh = iw * sc, ih * sc
+                            c.saveState()
+                            p = c.beginPath(); p.rect(px, py, pw, phh); c.clipPath(p, stroke=0, fill=0)
+                            c.drawImage(ph, px + (pw - dw) / 2, py + (phh - dh) / 2, dw, dh)
+                            c.restoreState()
                         else:
                             c.setFillColor(colors.HexColor("#e9eef4")); c.rect(px, py, pw, phh, stroke=0, fill=1)
-                            c.setFillColor(colors.grey); c.setFont("Helvetica", 7); c.drawCentredString(x + cw / 2, py + 33, "NO PHOTO")
+                            c.setFillColor(colors.grey); c.setFont("Helvetica", 7); c.drawCentredString(x + cw / 2, py + phh / 2 - 3, "NO PHOTO")
                         c.setFillColor(colors.black); c.setFont("Helvetica-Bold", 8)
                         t = r["title"]
                         while stringWidth(t, "Helvetica-Bold", 8) > cw - 8 and len(t) > 4: t = t[:-2]
                         if t != r["title"]: t = t.rstrip() + "..."
-                        c.drawString(x + 4, y - 86, t)
+                        c.drawString(x + 4, y - 4 - PH - 14, t)
                         c.setFillColor(RED if r["price"] != "Call for Price" else colors.black)
-                        c.setFont("Helvetica-Bold", 10); c.drawString(x + 4, y - 99, r["price"])
+                        c.setFont("Helvetica-Bold", 10); c.drawString(x + 4, y - 4 - PH - 27, r["price"])
                         if r["msrp"]:
                             txt = f"MSRP {r['msrp']}"
                             c.setFillColor(colors.grey); c.setFont("Helvetica", 7.5)
                             tw = stringWidth(txt, "Helvetica", 7.5); xr = x + cw - 4
-                            c.drawRightString(xr, y - 99, txt)
+                            c.drawRightString(xr, y - 4 - PH - 27, txt)
                             if r["price"] != "Call for Price":
-                                c.setStrokeColor(colors.grey); c.line(xr - tw, y - 96.5, xr, y - 96.5)
+                                c.setStrokeColor(colors.grey); c.line(xr - tw, y - 4 - PH - 24.5, xr, y - 4 - PH - 24.5)
                         c.setFillColor(colors.grey); c.setFont("Helvetica", 6.5)
-                        c.drawString(x + 4, y - 110, f"Stock # {r['stock']}" if r["stock"] else "")
+                        c.drawString(x + 4, y - 4 - PH - 38, f"Stock # {r['stock']}" if r["stock"] else "")
                     y -= ch + 6
                 y -= 4
             c.showPage()
