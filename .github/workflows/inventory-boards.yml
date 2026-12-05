@@ -1,0 +1,50 @@
+name: Inventory Boards
+
+on:
+  workflow_dispatch: {}
+  schedule:
+    # 07:30 UTC, after the nightly competitor scan (06:00 UTC)
+    - cron: "30 7 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: inventory-boards
+  cancel-in-progress: false
+
+jobs:
+  boards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests pillow reportlab
+
+      - name: Build inventory boards
+        run: python scanner/inventory_boards.py
+
+      - name: Upload PDF artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: BTM_Inventory_Boards
+          path: boards/BTM_Inventory_Boards.pdf
+
+      - name: Commit boards
+        run: |
+          git config user.name "BTM Competitor Tracker Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add boards/BTM_Inventory_Boards.pdf
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git commit -m "Inventory boards update $(date -u +%Y-%m-%d)"
+          git pull --rebase origin main
+          git push origin HEAD:main
