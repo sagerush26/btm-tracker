@@ -1,0 +1,2426 @@
+{
+ "first_listing_sample": {
+  "id": 113838,
+  "title": "2024 Dutch American Iconic DA 50",
+  "stock_number": "8462",
+  "vin": "SEYB5007A424",
+  "odometer": null,
+  "hours": 0,
+  "received_date": null,
+  "lot": null,
+  "lot_status": "For Sale",
+  "price_msrp": 2960580,
+  "price_current": 2697900,
+  "price_hidden": null,
+  "price_monthly": null,
+  "price_biweekly": null,
+  "price_lowest": 2697900,
+  "on_special": 0,
+  "created_at": "2025-10-28T15:17:52.000000Z",
+  "year": 2024,
+  "unit_make": {
+   "name": "Dutch American"
+  },
+  "unit_model": {
+   "name": "Iconic DA 50"
+  },
+  "unit_trim": {
+   "name": null
+  },
+  "unit_classification": {
+   "name": "Cruiser",
+   "vehicle_type": {
+    "name": "Powerboats",
+    "vehicle_category": {
+     "name": "Marine"
+    }
+   }
+  },
+  "condition": {
+   "name": "New"
+  },
+  "company_location": {
+   "company_id": 72,
+   "company": {
+    "name": "Big Thunder Marine"
+   },
+   "name": "Lake of the Ozarks",
+   "email": null,
+   "phone": null,
+   "address": "147 Glencove Blvd.",
+   "city": "Lake Ozark",
+   "state": "MO",
+   "zip": "65049",
+   "id": 11879932
+  },
+  "vehicle": {
+   "vehicle_model": {
+    "name": null,
+    "vehicle_make": {
+     "name": null
+    }
+   },
+   "vehicle_trim": {
+    "name": null
+   },
+   "vehicle_classification": {
+    "name": null,
+    "vehicle_type": {
+     "name": null,
+     "vehicle_category": {
+      "name": null
+     }
+    }
+   },
+   "images": [],
+   "options": []
+  },
+  "exterior_colors": [],
+  "inventory_unit_descriptions": [
+   {
+    "heading": "Primary",
+    "sub_heading": null,
+    "description": "<p>2024 Dutch American Iconic DA50 Collaboration of award winning Dutch shipbuilder Steeler Yachts and Iconic Yacht Group, designed to deliver the ultimate yachting experience, seamlessly blending comfort with cutting edge technology. Crafted in aluminum for superior wave handling and unmatched stability, the 50DA promises a smooth and exhilarating ride in any conditions. Loaded with premium options and features that include:</p><p>Twin Volvo-Penta D8 IPS-800 Pod Drives (600 HP Ea.). Humphree Active Interceptor &amp; Trim Systems. Seakeeper 6. Dynamic Positioning. Generator. 26,000 BTU Heating &amp; Cooling System. Electric Hard Top w/ Sunroof. Underwater Lighting. Electric Glass Ceiling (Opens to Dining Room/Atrium Area). Hydraulic Swim Platform. Flexiteak Floors. Garmin 17&quot; Multi-Function Displays (3). Upgraded Maestro Audio System. VHF Radio. TV. Multiple Refrigerators. Corean Countertops. Stove. Owners Cabin w/ Seperate Head &amp; Shower.</p><p>Financing and nationwide delivery available, all 2005 and newer model year trades considered. Call for more info and demo scheduling.</p><p><strong>Disclaimer</strong></p><p>The Company offers the details of this vessel in good faith but cannot guarantee or warrant the accuracy of this information nor warrant the condition of the vessel. A buyer should instruct his agents, or his surveyors, to investigate such details as the buyer desires validated. This vessel is offered subject to prior sale, price change, or withdrawal without notice.</p>",
+    "is_primary": 0,
+    "category": "Dealer Provided"
+   }
+  ],
+  "dry_weight": 0,
+  "gvwr": 0,
+  "number_of_slideouts": 0,
+  "max_sleeping_count": 0,
+  "vehicle_body_length": 50,
+  "fuel_type": "Diesel",
+  "vehicle_body_height": 0,
+  "vehicle_body_width": 0,
+  "hitch_weight": 0,
+  "total_fresh_water_tank_capacity": 0,
+  "total_gray_water_tank_capacity": 0,
+  "total_black_water_tank_capacity": 0,
+  "awning_length": 0,
+  "water_heater_tank_capacity": 0,
+  "air_conditioning_btu": 0,
+  "heater_btu": 0,
+  "standard_payload": 0,
+  "engine": null,
+  "horsepower": 0,
+  "torque": 0,
+  "chassis_brand": null,
+  "driveline_type": null,
+  "fuel_tank_capacity": 0,
+  "floorplan_style": [],
+  "chassis_year": 0,
+  "cargo_area_length": 0,
+  "towing_capacity": 0,
+  "display_image": "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/1fd4f9797d290f5d5f3d1d3bc1487713/DA-50-Sunrise-16.png",
+  "_geo": {
+   "lat": 38.215644,
+   "lng": -92.629403
+  },
+  "specifications": {
+   "exterior_specs": {
+    "exterior_measurements": {
+     "vehicle_body_length": {
+      "display_name": "Vehicle Body Length",
+      "value": "600",
+      "measure_unit": "in"
+     }
+    }
+   },
+   "exterior": {
+    "hull": {
+     "hull_material": {
+      "display_name": "Hull Material",
+      "value": "Aluminum",
+      "measure_unit": null
+     }
+    }
+   }
+  },
+  "features": {
+   "powertrain_and_mechanical": {
+    "fuel": {
+     "fuel_type": {
+      "display_name": "Fuel Type",
+      "value": "Diesel",
+      "measure_unit": null
+     }
+    }
+   }
+  },
+  "inventory_collections": [],
+  "0": "Big Thunder Marine - All Locations",
+  "vehicle_id": null,
+  "is_certified": 0,
+  "inventory_unit_attributes": [
+   {
+    "name": "Vehicle Body Length",
+    "value": "50",
+    "brand_value": null,
+    "measure_unit": "ft"
+   },
+   {
+    "name": "Vehicle Body Length",
+    "value": "600",
+    "brand_value": null,
+    "measure_unit": "in"
+   },
+   {
+    "name": "Fuel Type",
+    "value": "Diesel",
+    "brand_value": null,
+    "measure_unit": null
+   },
+   {
+    "name": "Hull Material",
+    "value": "Aluminum",
+    "brand_value": null,
+    "measure_unit": null
+   }
+  ],
+  "inventory_unit_options": [],
+  "website_inventory_collections": {
+   "name": []
+  },
+  "web_settings": {
+   "seo": {
+    "schema": []
+   },
+   "lock_lot": null,
+   "lock_vin": null,
+   "lock_year": null,
+   "lock_hours": null,
+   "lock_title": false,
+   "lock_engine": null,
+   "external_urls": {
+    "bdv": [],
+    "other": [],
+    "vimeo": [],
+    "youtube": [
+     {
+      "url": "https://www.youtube.com/watch?v=YwhCoRtzsV4"
+     }
+    ],
+    "matterport": []
+   },
+   "lock_lien_fee": null,
+   "lock_odometer": null,
+   "lock_condition": null,
+   "lock_financing": null,
+   "lock_lot_status": null,
+   "lock_price_msrp": false,
+   "lock_freight_fee": null,
+   "lock_document_fee": null,
+   "lock_invoice_date": null,
+   "lock_price_hidden": false,
+   "lock_transmission": null,
+   "lock_accessory_fee": null,
+   "lock_price_current": false,
+   "lock_received_date": null,
+   "lock_invoice_amount": null,
+   "lock_website_status": null,
+   "lock_dealer_prep_fee": null,
+   "lock_dealer_admin_fee": null,
+   "lock_category_type_class": null,
+   "lock_manufacturer_rebate": null,
+   "lock_price_min_advertised": null,
+   "lock_electronic_filing_fee": null,
+   "lock_make_model_trim_style": false
+  },
+  "inventory_website_taglines": [],
+  "exterior_color_name": [],
+  "images": [
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/1fd4f9797d290f5d5f3d1d3bc1487713/DA-50-Sunrise-16.png",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/1fd4f9797d290f5d5f3d1d3bc1487713/conversions/DA-50-Sunrise-16-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/1fd4f9797d290f5d5f3d1d3bc1487713/responsive-images/DA-50-Sunrise-16___responsive_image_2400_1797.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/1fd4f9797d290f5d5f3d1d3bc1487713/responsive-images/DA-50-Sunrise-16___responsive_image_2007_1503.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/1fd4f9797d290f5d5f3d1d3bc1487713/responsive-images/DA-50-Sunrise-16___responsive_image_1680_1258.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/1fd4f9797d290f5d5f3d1d3bc1487713/responsive-images/DA-50-Sunrise-16___responsive_image_1405_1052.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/1fd4f9797d290f5d5f3d1d3bc1487713/responsive-images/DA-50-Sunrise-16___responsive_image_1176_881.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/1fd4f9797d290f5d5f3d1d3bc1487713/responsive-images/DA-50-Sunrise-16___responsive_image_983_736.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/1fd4f9797d290f5d5f3d1d3bc1487713/responsive-images/DA-50-Sunrise-16___responsive_image_823_616.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/1fd4f9797d290f5d5f3d1d3bc1487713/responsive-images/DA-50-Sunrise-16___responsive_image_688_515.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/1fd4f9797d290f5d5f3d1d3bc1487713/responsive-images/DA-50-Sunrise-16___responsive_image_576_431.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/1fd4f9797d290f5d5f3d1d3bc1487713/responsive-images/DA-50-Sunrise-16___responsive_image_482_361.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/1fd4f9797d290f5d5f3d1d3bc1487713/responsive-images/DA-50-Sunrise-16___responsive_image_403_302.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/1fd4f9797d290f5d5f3d1d3bc1487713/responsive-images/DA-50-Sunrise-16___responsive_image_337_252.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/474c392145a06cff0df4d6e7ae03f40e/DA-50-Sunrise-10.png",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/474c392145a06cff0df4d6e7ae03f40e/conversions/DA-50-Sunrise-10-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/474c392145a06cff0df4d6e7ae03f40e/responsive-images/DA-50-Sunrise-10___responsive_image_2400_1797.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/474c392145a06cff0df4d6e7ae03f40e/responsive-images/DA-50-Sunrise-10___responsive_image_2007_1503.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/474c392145a06cff0df4d6e7ae03f40e/responsive-images/DA-50-Sunrise-10___responsive_image_1680_1258.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/474c392145a06cff0df4d6e7ae03f40e/responsive-images/DA-50-Sunrise-10___responsive_image_1405_1052.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/474c392145a06cff0df4d6e7ae03f40e/responsive-images/DA-50-Sunrise-10___responsive_image_1176_881.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/474c392145a06cff0df4d6e7ae03f40e/responsive-images/DA-50-Sunrise-10___responsive_image_983_736.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/474c392145a06cff0df4d6e7ae03f40e/responsive-images/DA-50-Sunrise-10___responsive_image_823_616.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/474c392145a06cff0df4d6e7ae03f40e/responsive-images/DA-50-Sunrise-10___responsive_image_688_515.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/474c392145a06cff0df4d6e7ae03f40e/responsive-images/DA-50-Sunrise-10___responsive_image_576_431.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/474c392145a06cff0df4d6e7ae03f40e/responsive-images/DA-50-Sunrise-10___responsive_image_482_361.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/70d00f95948547313fb84d6fb0424f51/DA-50-Sunrise-15.png",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/70d00f95948547313fb84d6fb0424f51/conversions/DA-50-Sunrise-15-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/70d00f95948547313fb84d6fb0424f51/responsive-images/DA-50-Sunrise-15___responsive_image_2400_1797.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/70d00f95948547313fb84d6fb0424f51/responsive-images/DA-50-Sunrise-15___responsive_image_2007_1503.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/70d00f95948547313fb84d6fb0424f51/responsive-images/DA-50-Sunrise-15___responsive_image_1679_1257.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/70d00f95948547313fb84d6fb0424f51/responsive-images/DA-50-Sunrise-15___responsive_image_1405_1052.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/70d00f95948547313fb84d6fb0424f51/responsive-images/DA-50-Sunrise-15___responsive_image_1176_881.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/70d00f95948547313fb84d6fb0424f51/responsive-images/DA-50-Sunrise-15___responsive_image_983_736.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/70d00f95948547313fb84d6fb0424f51/responsive-images/DA-50-Sunrise-15___responsive_image_823_616.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/70d00f95948547313fb84d6fb0424f51/responsive-images/DA-50-Sunrise-15___responsive_image_688_515.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/70d00f95948547313fb84d6fb0424f51/responsive-images/DA-50-Sunrise-15___responsive_image_576_431.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/70d00f95948547313fb84d6fb0424f51/responsive-images/DA-50-Sunrise-15___responsive_image_482_361.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/70d00f95948547313fb84d6fb0424f51/responsive-images/DA-50-Sunrise-15___responsive_image_403_302.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/70d00f95948547313fb84d6fb0424f51/responsive-images/DA-50-Sunrise-15___responsive_image_337_252.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/70d00f95948547313fb84d6fb0424f51/responsive-images/DA-50-Sunrise-15___responsive_image_282_211.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/afdcdedb740f4ab085a394415f79a1a6/DA-50-Sunrise-18.png",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/afdcdedb740f4ab085a394415f79a1a6/conversions/DA-50-Sunrise-18-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/afdcdedb740f4ab085a394415f79a1a6/responsive-images/DA-50-Sunrise-18___responsive_image_2400_1797.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/afdcdedb740f4ab085a394415f79a1a6/responsive-images/DA-50-Sunrise-18___responsive_image_2007_1503.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/afdcdedb740f4ab085a394415f79a1a6/responsive-images/DA-50-Sunrise-18___responsive_image_1680_1258.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/afdcdedb740f4ab085a394415f79a1a6/responsive-images/DA-50-Sunrise-18___responsive_image_1405_1052.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/afdcdedb740f4ab085a394415f79a1a6/responsive-images/DA-50-Sunrise-18___responsive_image_1175_880.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/afdcdedb740f4ab085a394415f79a1a6/responsive-images/DA-50-Sunrise-18___responsive_image_983_736.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/afdcdedb740f4ab085a394415f79a1a6/responsive-images/DA-50-Sunrise-18___responsive_image_823_616.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/afdcdedb740f4ab085a394415f79a1a6/responsive-images/DA-50-Sunrise-18___responsive_image_688_515.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/afdcdedb740f4ab085a394415f79a1a6/responsive-images/DA-50-Sunrise-18___responsive_image_576_431.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/afdcdedb740f4ab085a394415f79a1a6/responsive-images/DA-50-Sunrise-18___responsive_image_482_361.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/afdcdedb740f4ab085a394415f79a1a6/responsive-images/DA-50-Sunrise-18___responsive_image_403_302.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/afdcdedb740f4ab085a394415f79a1a6/responsive-images/DA-50-Sunrise-18___responsive_image_337_252.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/afdcdedb740f4ab085a394415f79a1a6/responsive-images/DA-50-Sunrise-18___responsive_image_282_211.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/63f7e9bf2cf8508ce5fc38decc15b449/DA-50-Sunrise-4.png",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/63f7e9bf2cf8508ce5fc38decc15b449/conversions/DA-50-Sunrise-4-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/63f7e9bf2cf8508ce5fc38decc15b449/responsive-images/DA-50-Sunrise-4___responsive_image_2400_1797.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/63f7e9bf2cf8508ce5fc38decc15b449/responsive-images/DA-50-Sunrise-4___responsive_image_2007_1503.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/63f7e9bf2cf8508ce5fc38decc15b449/responsive-images/DA-50-Sunrise-4___responsive_image_1679_1257.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/63f7e9bf2cf8508ce5fc38decc15b449/responsive-images/DA-50-Sunrise-4___responsive_image_1405_1052.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/63f7e9bf2cf8508ce5fc38decc15b449/responsive-images/DA-50-Sunrise-4___responsive_image_1176_881.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/63f7e9bf2cf8508ce5fc38decc15b449/responsive-images/DA-50-Sunrise-4___responsive_image_983_736.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/63f7e9bf2cf8508ce5fc38decc15b449/responsive-images/DA-50-Sunrise-4___responsive_image_823_616.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/63f7e9bf2cf8508ce5fc38decc15b449/responsive-images/DA-50-Sunrise-4___responsive_image_688_515.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/63f7e9bf2cf8508ce5fc38decc15b449/responsive-images/DA-50-Sunrise-4___responsive_image_576_431.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/63f7e9bf2cf8508ce5fc38decc15b449/responsive-images/DA-50-Sunrise-4___responsive_image_482_361.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/3b3b7f1a57ca3cd9d8b5eba0e45217c8/DA-50-Sunrise-5.png",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/3b3b7f1a57ca3cd9d8b5eba0e45217c8/conversions/DA-50-Sunrise-5-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3b3b7f1a57ca3cd9d8b5eba0e45217c8/responsive-images/DA-50-Sunrise-5___responsive_image_2400_1799.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3b3b7f1a57ca3cd9d8b5eba0e45217c8/responsive-images/DA-50-Sunrise-5___responsive_image_2007_1504.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3b3b7f1a57ca3cd9d8b5eba0e45217c8/responsive-images/DA-50-Sunrise-5___responsive_image_1679_1259.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3b3b7f1a57ca3cd9d8b5eba0e45217c8/responsive-images/DA-50-Sunrise-5___responsive_image_1405_1053.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3b3b7f1a57ca3cd9d8b5eba0e45217c8/responsive-images/DA-50-Sunrise-5___responsive_image_1175_881.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3b3b7f1a57ca3cd9d8b5eba0e45217c8/responsive-images/DA-50-Sunrise-5___responsive_image_983_737.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3b3b7f1a57ca3cd9d8b5eba0e45217c8/responsive-images/DA-50-Sunrise-5___responsive_image_823_617.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3b3b7f1a57ca3cd9d8b5eba0e45217c8/responsive-images/DA-50-Sunrise-5___responsive_image_688_516.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3b3b7f1a57ca3cd9d8b5eba0e45217c8/responsive-images/DA-50-Sunrise-5___responsive_image_576_432.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3b3b7f1a57ca3cd9d8b5eba0e45217c8/responsive-images/DA-50-Sunrise-5___responsive_image_482_361.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/dd5dd56c1145f9601d47c3c6301ceddf/DA-50-Sunrise-11.png",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/dd5dd56c1145f9601d47c3c6301ceddf/conversions/DA-50-Sunrise-11-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/dd5dd56c1145f9601d47c3c6301ceddf/responsive-images/DA-50-Sunrise-11___responsive_image_2400_1799.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/dd5dd56c1145f9601d47c3c6301ceddf/responsive-images/DA-50-Sunrise-11___responsive_image_2007_1504.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/dd5dd56c1145f9601d47c3c6301ceddf/responsive-images/DA-50-Sunrise-11___responsive_image_1679_1259.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/dd5dd56c1145f9601d47c3c6301ceddf/responsive-images/DA-50-Sunrise-11___responsive_image_1405_1053.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/dd5dd56c1145f9601d47c3c6301ceddf/responsive-images/DA-50-Sunrise-11___responsive_image_1175_881.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/dd5dd56c1145f9601d47c3c6301ceddf/responsive-images/DA-50-Sunrise-11___responsive_image_983_737.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/dd5dd56c1145f9601d47c3c6301ceddf/responsive-images/DA-50-Sunrise-11___responsive_image_823_617.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/dd5dd56c1145f9601d47c3c6301ceddf/responsive-images/DA-50-Sunrise-11___responsive_image_688_516.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/dd5dd56c1145f9601d47c3c6301ceddf/responsive-images/DA-50-Sunrise-11___responsive_image_576_432.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/dd5dd56c1145f9601d47c3c6301ceddf/responsive-images/DA-50-Sunrise-11___responsive_image_482_361.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/dd5dd56c1145f9601d47c3c6301ceddf/responsive-images/DA-50-Sunrise-11___responsive_image_403_302.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/dd5dd56c1145f9601d47c3c6301ceddf/responsive-images/DA-50-Sunrise-11___responsive_image_337_253.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/d5c071c4c9922abdc0152cbd1ce67772/DA-50-Sunrise-12.png",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/d5c071c4c9922abdc0152cbd1ce67772/conversions/DA-50-Sunrise-12-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d5c071c4c9922abdc0152cbd1ce67772/responsive-images/DA-50-Sunrise-12___responsive_image_2400_1797.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d5c071c4c9922abdc0152cbd1ce67772/responsive-images/DA-50-Sunrise-12___responsive_image_2007_1503.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d5c071c4c9922abdc0152cbd1ce67772/responsive-images/DA-50-Sunrise-12___responsive_image_1680_1258.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d5c071c4c9922abdc0152cbd1ce67772/responsive-images/DA-50-Sunrise-12___responsive_image_1405_1052.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d5c071c4c9922abdc0152cbd1ce67772/responsive-images/DA-50-Sunrise-12___responsive_image_1176_881.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d5c071c4c9922abdc0152cbd1ce67772/responsive-images/DA-50-Sunrise-12___responsive_image_983_736.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d5c071c4c9922abdc0152cbd1ce67772/responsive-images/DA-50-Sunrise-12___responsive_image_823_616.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d5c071c4c9922abdc0152cbd1ce67772/responsive-images/DA-50-Sunrise-12___responsive_image_688_515.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d5c071c4c9922abdc0152cbd1ce67772/responsive-images/DA-50-Sunrise-12___responsive_image_576_431.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d5c071c4c9922abdc0152cbd1ce67772/responsive-images/DA-50-Sunrise-12___responsive_image_482_361.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/c4b2765611c136af0c6c66ca54d60517/DA-50-Sunrise-13.png",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/c4b2765611c136af0c6c66ca54d60517/conversions/DA-50-Sunrise-13-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/c4b2765611c136af0c6c66ca54d60517/responsive-images/DA-50-Sunrise-13___responsive_image_2400_1799.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/c4b2765611c136af0c6c66ca54d60517/responsive-images/DA-50-Sunrise-13___responsive_image_2007_1504.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/c4b2765611c136af0c6c66ca54d60517/responsive-images/DA-50-Sunrise-13___responsive_image_1679_1259.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/c4b2765611c136af0c6c66ca54d60517/responsive-images/DA-50-Sunrise-13___responsive_image_1405_1053.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/c4b2765611c136af0c6c66ca54d60517/responsive-images/DA-50-Sunrise-13___responsive_image_1175_881.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/c4b2765611c136af0c6c66ca54d60517/responsive-images/DA-50-Sunrise-13___responsive_image_983_737.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/c4b2765611c136af0c6c66ca54d60517/responsive-images/DA-50-Sunrise-13___responsive_image_823_617.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/c4b2765611c136af0c6c66ca54d60517/responsive-images/DA-50-Sunrise-13___responsive_image_688_516.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/c4b2765611c136af0c6c66ca54d60517/responsive-images/DA-50-Sunrise-13___responsive_image_576_432.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/c4b2765611c136af0c6c66ca54d60517/responsive-images/DA-50-Sunrise-13___responsive_image_482_361.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/c4b2765611c136af0c6c66ca54d60517/responsive-images/DA-50-Sunrise-13___responsive_image_403_302.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/2e7f33d89dc4d033a0b117ba26d45b43/DA-50-Sunrise-6.png",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/2e7f33d89dc4d033a0b117ba26d45b43/conversions/DA-50-Sunrise-6-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/2e7f33d89dc4d033a0b117ba26d45b43/responsive-images/DA-50-Sunrise-6___responsive_image_2400_1797.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/2e7f33d89dc4d033a0b117ba26d45b43/responsive-images/DA-50-Sunrise-6___responsive_image_2007_1503.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/2e7f33d89dc4d033a0b117ba26d45b43/responsive-images/DA-50-Sunrise-6___responsive_image_1680_1258.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/2e7f33d89dc4d033a0b117ba26d45b43/responsive-images/DA-50-Sunrise-6___responsive_image_1405_1052.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/2e7f33d89dc4d033a0b117ba26d45b43/responsive-images/DA-50-Sunrise-6___responsive_image_1175_880.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/2e7f33d89dc4d033a0b117ba26d45b43/responsive-images/DA-50-Sunrise-6___responsive_image_983_736.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/2e7f33d89dc4d033a0b117ba26d45b43/responsive-images/DA-50-Sunrise-6___responsive_image_823_616.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/2e7f33d89dc4d033a0b117ba26d45b43/responsive-images/DA-50-Sunrise-6___responsive_image_688_515.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/2e7f33d89dc4d033a0b117ba26d45b43/responsive-images/DA-50-Sunrise-6___responsive_image_576_431.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/2e7f33d89dc4d033a0b117ba26d45b43/responsive-images/DA-50-Sunrise-6___responsive_image_482_361.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/2e7f33d89dc4d033a0b117ba26d45b43/responsive-images/DA-50-Sunrise-6___responsive_image_403_302.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/2e7f33d89dc4d033a0b117ba26d45b43/responsive-images/DA-50-Sunrise-6___responsive_image_337_252.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/2e7f33d89dc4d033a0b117ba26d45b43/responsive-images/DA-50-Sunrise-6___responsive_image_282_211.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/3559afddb210ab98c3b348d6d41d1011/Copy-of-DSC07921.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/3559afddb210ab98c3b348d6d41d1011/conversions/Copy-of-DSC07921-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3559afddb210ab98c3b348d6d41d1011/responsive-images/Copy-of-DSC07921___responsive_image_2400_1600.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3559afddb210ab98c3b348d6d41d1011/responsive-images/Copy-of-DSC07921___responsive_image_2007_1338.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3559afddb210ab98c3b348d6d41d1011/responsive-images/Copy-of-DSC07921___responsive_image_1679_1119.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3559afddb210ab98c3b348d6d41d1011/responsive-images/Copy-of-DSC07921___responsive_image_1405_937.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3559afddb210ab98c3b348d6d41d1011/responsive-images/Copy-of-DSC07921___responsive_image_1175_783.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3559afddb210ab98c3b348d6d41d1011/responsive-images/Copy-of-DSC07921___responsive_image_983_655.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3559afddb210ab98c3b348d6d41d1011/responsive-images/Copy-of-DSC07921___responsive_image_823_549.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3559afddb210ab98c3b348d6d41d1011/responsive-images/Copy-of-DSC07921___responsive_image_688_459.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3559afddb210ab98c3b348d6d41d1011/responsive-images/Copy-of-DSC07921___responsive_image_576_384.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3559afddb210ab98c3b348d6d41d1011/responsive-images/Copy-of-DSC07921___responsive_image_482_321.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3559afddb210ab98c3b348d6d41d1011/responsive-images/Copy-of-DSC07921___responsive_image_403_269.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/d92511ec31127b9d86f374a509b403b3/Copy-of-DSC07932.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/d92511ec31127b9d86f374a509b403b3/conversions/Copy-of-DSC07932-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d92511ec31127b9d86f374a509b403b3/responsive-images/Copy-of-DSC07932___responsive_image_2400_1600.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d92511ec31127b9d86f374a509b403b3/responsive-images/Copy-of-DSC07932___responsive_image_2007_1338.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d92511ec31127b9d86f374a509b403b3/responsive-images/Copy-of-DSC07932___responsive_image_1680_1120.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d92511ec31127b9d86f374a509b403b3/responsive-images/Copy-of-DSC07932___responsive_image_1405_937.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d92511ec31127b9d86f374a509b403b3/responsive-images/Copy-of-DSC07932___responsive_image_1176_784.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d92511ec31127b9d86f374a509b403b3/responsive-images/Copy-of-DSC07932___responsive_image_983_655.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d92511ec31127b9d86f374a509b403b3/responsive-images/Copy-of-DSC07932___responsive_image_823_549.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d92511ec31127b9d86f374a509b403b3/responsive-images/Copy-of-DSC07932___responsive_image_688_459.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d92511ec31127b9d86f374a509b403b3/responsive-images/Copy-of-DSC07932___responsive_image_576_384.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d92511ec31127b9d86f374a509b403b3/responsive-images/Copy-of-DSC07932___responsive_image_482_321.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d92511ec31127b9d86f374a509b403b3/responsive-images/Copy-of-DSC07932___responsive_image_403_269.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d92511ec31127b9d86f374a509b403b3/responsive-images/Copy-of-DSC07932___responsive_image_337_225.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/503adf3ded854c48e4335d20718ba263/Copy-of-DSC07926.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/503adf3ded854c48e4335d20718ba263/conversions/Copy-of-DSC07926-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/503adf3ded854c48e4335d20718ba263/responsive-images/Copy-of-DSC07926___responsive_image_2400_1600.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/503adf3ded854c48e4335d20718ba263/responsive-images/Copy-of-DSC07926___responsive_image_2007_1338.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/503adf3ded854c48e4335d20718ba263/responsive-images/Copy-of-DSC07926___responsive_image_1679_1119.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/503adf3ded854c48e4335d20718ba263/responsive-images/Copy-of-DSC07926___responsive_image_1405_937.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/503adf3ded854c48e4335d20718ba263/responsive-images/Copy-of-DSC07926___responsive_image_1175_783.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/503adf3ded854c48e4335d20718ba263/responsive-images/Copy-of-DSC07926___responsive_image_983_655.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/503adf3ded854c48e4335d20718ba263/responsive-images/Copy-of-DSC07926___responsive_image_823_549.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/503adf3ded854c48e4335d20718ba263/responsive-images/Copy-of-DSC07926___responsive_image_688_459.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/503adf3ded854c48e4335d20718ba263/responsive-images/Copy-of-DSC07926___responsive_image_576_384.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/503adf3ded854c48e4335d20718ba263/responsive-images/Copy-of-DSC07926___responsive_image_482_321.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/503adf3ded854c48e4335d20718ba263/responsive-images/Copy-of-DSC07926___responsive_image_403_269.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/dd561810b8dba2cd5a837d2c509cf73d/Copy-of-DSC08183.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/dd561810b8dba2cd5a837d2c509cf73d/conversions/Copy-of-DSC08183-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/dd561810b8dba2cd5a837d2c509cf73d/responsive-images/Copy-of-DSC08183___responsive_image_2400_1600.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/dd561810b8dba2cd5a837d2c509cf73d/responsive-images/Copy-of-DSC08183___responsive_image_2007_1338.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/dd561810b8dba2cd5a837d2c509cf73d/responsive-images/Copy-of-DSC08183___responsive_image_1680_1120.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/dd561810b8dba2cd5a837d2c509cf73d/responsive-images/Copy-of-DSC08183___responsive_image_1405_937.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/dd561810b8dba2cd5a837d2c509cf73d/responsive-images/Copy-of-DSC08183___responsive_image_1176_784.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/dd561810b8dba2cd5a837d2c509cf73d/responsive-images/Copy-of-DSC08183___responsive_image_983_655.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/dd561810b8dba2cd5a837d2c509cf73d/responsive-images/Copy-of-DSC08183___responsive_image_823_549.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/dd561810b8dba2cd5a837d2c509cf73d/responsive-images/Copy-of-DSC08183___responsive_image_688_459.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/dd561810b8dba2cd5a837d2c509cf73d/responsive-images/Copy-of-DSC08183___responsive_image_576_384.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/dd561810b8dba2cd5a837d2c509cf73d/responsive-images/Copy-of-DSC08183___responsive_image_482_321.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/dd561810b8dba2cd5a837d2c509cf73d/responsive-images/Copy-of-DSC08183___responsive_image_403_269.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/dd561810b8dba2cd5a837d2c509cf73d/responsive-images/Copy-of-DSC08183___responsive_image_337_225.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/df2e90ed05e941d85a7e4ee073ce0f57/Copy-of-DSC07906.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/df2e90ed05e941d85a7e4ee073ce0f57/conversions/Copy-of-DSC07906-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/df2e90ed05e941d85a7e4ee073ce0f57/responsive-images/Copy-of-DSC07906___responsive_image_2400_1455.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/df2e90ed05e941d85a7e4ee073ce0f57/responsive-images/Copy-of-DSC07906___responsive_image_2007_1217.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/df2e90ed05e941d85a7e4ee073ce0f57/responsive-images/Copy-of-DSC07906___responsive_image_1680_1019.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/df2e90ed05e941d85a7e4ee073ce0f57/responsive-images/Copy-of-DSC07906___responsive_image_1405_852.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/df2e90ed05e941d85a7e4ee073ce0f57/responsive-images/Copy-of-DSC07906___responsive_image_1176_713.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/df2e90ed05e941d85a7e4ee073ce0f57/responsive-images/Copy-of-DSC07906___responsive_image_983_596.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/df2e90ed05e941d85a7e4ee073ce0f57/responsive-images/Copy-of-DSC07906___responsive_image_823_499.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/df2e90ed05e941d85a7e4ee073ce0f57/responsive-images/Copy-of-DSC07906___responsive_image_688_417.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/df2e90ed05e941d85a7e4ee073ce0f57/responsive-images/Copy-of-DSC07906___responsive_image_576_349.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/df2e90ed05e941d85a7e4ee073ce0f57/responsive-images/Copy-of-DSC07906___responsive_image_482_292.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/654cf54c2922cf00c9a4d4e804ae4c3f/Copy-of-DSC07911.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/654cf54c2922cf00c9a4d4e804ae4c3f/conversions/Copy-of-DSC07911-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/654cf54c2922cf00c9a4d4e804ae4c3f/responsive-images/Copy-of-DSC07911___responsive_image_2400_1600.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/654cf54c2922cf00c9a4d4e804ae4c3f/responsive-images/Copy-of-DSC07911___responsive_image_2007_1338.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/654cf54c2922cf00c9a4d4e804ae4c3f/responsive-images/Copy-of-DSC07911___responsive_image_1680_1120.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/654cf54c2922cf00c9a4d4e804ae4c3f/responsive-images/Copy-of-DSC07911___responsive_image_1405_937.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/654cf54c2922cf00c9a4d4e804ae4c3f/responsive-images/Copy-of-DSC07911___responsive_image_1176_784.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/654cf54c2922cf00c9a4d4e804ae4c3f/responsive-images/Copy-of-DSC07911___responsive_image_983_655.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/654cf54c2922cf00c9a4d4e804ae4c3f/responsive-images/Copy-of-DSC07911___responsive_image_823_549.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/654cf54c2922cf00c9a4d4e804ae4c3f/responsive-images/Copy-of-DSC07911___responsive_image_688_459.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/654cf54c2922cf00c9a4d4e804ae4c3f/responsive-images/Copy-of-DSC07911___responsive_image_576_384.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/654cf54c2922cf00c9a4d4e804ae4c3f/responsive-images/Copy-of-DSC07911___responsive_image_482_321.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/654cf54c2922cf00c9a4d4e804ae4c3f/responsive-images/Copy-of-DSC07911___responsive_image_403_269.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/17a65aed9c51860e60a4f466634bc431/Copy-of-DSC07927.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/17a65aed9c51860e60a4f466634bc431/conversions/Copy-of-DSC07927-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/17a65aed9c51860e60a4f466634bc431/responsive-images/Copy-of-DSC07927___responsive_image_2400_1600.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/17a65aed9c51860e60a4f466634bc431/responsive-images/Copy-of-DSC07927___responsive_image_2007_1338.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/17a65aed9c51860e60a4f466634bc431/responsive-images/Copy-of-DSC07927___responsive_image_1680_1120.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/17a65aed9c51860e60a4f466634bc431/responsive-images/Copy-of-DSC07927___responsive_image_1405_937.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/17a65aed9c51860e60a4f466634bc431/responsive-images/Copy-of-DSC07927___responsive_image_1175_783.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/17a65aed9c51860e60a4f466634bc431/responsive-images/Copy-of-DSC07927___responsive_image_983_655.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/17a65aed9c51860e60a4f466634bc431/responsive-images/Copy-of-DSC07927___responsive_image_823_549.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/17a65aed9c51860e60a4f466634bc431/responsive-images/Copy-of-DSC07927___responsive_image_688_459.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/17a65aed9c51860e60a4f466634bc431/responsive-images/Copy-of-DSC07927___responsive_image_576_384.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/17a65aed9c51860e60a4f466634bc431/responsive-images/Copy-of-DSC07927___responsive_image_482_321.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/17a65aed9c51860e60a4f466634bc431/responsive-images/Copy-of-DSC07927___responsive_image_403_269.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/5ccdda3f886ec082a48faafab4e61e32/Copy-of-DSC07935.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/5ccdda3f886ec082a48faafab4e61e32/conversions/Copy-of-DSC07935-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/5ccdda3f886ec082a48faafab4e61e32/responsive-images/Copy-of-DSC07935___responsive_image_2400_1600.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/5ccdda3f886ec082a48faafab4e61e32/responsive-images/Copy-of-DSC07935___responsive_image_2007_1338.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/5ccdda3f886ec082a48faafab4e61e32/responsive-images/Copy-of-DSC07935___responsive_image_1679_1119.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/5ccdda3f886ec082a48faafab4e61e32/responsive-images/Copy-of-DSC07935___responsive_image_1405_937.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/5ccdda3f886ec082a48faafab4e61e32/responsive-images/Copy-of-DSC07935___responsive_image_1175_783.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/5ccdda3f886ec082a48faafab4e61e32/responsive-images/Copy-of-DSC07935___responsive_image_983_655.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/5ccdda3f886ec082a48faafab4e61e32/responsive-images/Copy-of-DSC07935___responsive_image_823_549.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/5ccdda3f886ec082a48faafab4e61e32/responsive-images/Copy-of-DSC07935___responsive_image_688_459.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/5ccdda3f886ec082a48faafab4e61e32/responsive-images/Copy-of-DSC07935___responsive_image_576_384.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/5ccdda3f886ec082a48faafab4e61e32/responsive-images/Copy-of-DSC07935___responsive_image_482_321.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/5ccdda3f886ec082a48faafab4e61e32/responsive-images/Copy-of-DSC07935___responsive_image_403_269.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/5ccdda3f886ec082a48faafab4e61e32/responsive-images/Copy-of-DSC07935___responsive_image_337_225.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/38b7470e05789f8167b06554e8656a56/Copy-of-DSC07947.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/38b7470e05789f8167b06554e8656a56/conversions/Copy-of-DSC07947-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/38b7470e05789f8167b06554e8656a56/responsive-images/Copy-of-DSC07947___responsive_image_2400_1600.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/38b7470e05789f8167b06554e8656a56/responsive-images/Copy-of-DSC07947___responsive_image_2007_1338.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/38b7470e05789f8167b06554e8656a56/responsive-images/Copy-of-DSC07947___responsive_image_1679_1119.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/38b7470e05789f8167b06554e8656a56/responsive-images/Copy-of-DSC07947___responsive_image_1405_937.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/38b7470e05789f8167b06554e8656a56/responsive-images/Copy-of-DSC07947___responsive_image_1176_784.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/38b7470e05789f8167b06554e8656a56/responsive-images/Copy-of-DSC07947___responsive_image_983_655.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/38b7470e05789f8167b06554e8656a56/responsive-images/Copy-of-DSC07947___responsive_image_823_549.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/38b7470e05789f8167b06554e8656a56/responsive-images/Copy-of-DSC07947___responsive_image_688_459.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/38b7470e05789f8167b06554e8656a56/responsive-images/Copy-of-DSC07947___responsive_image_576_384.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/38b7470e05789f8167b06554e8656a56/responsive-images/Copy-of-DSC07947___responsive_image_482_321.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/38b7470e05789f8167b06554e8656a56/responsive-images/Copy-of-DSC07947___responsive_image_403_269.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/262781baecd815ccfa88089d889c0612/Copy-of-DSC07985.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/262781baecd815ccfa88089d889c0612/conversions/Copy-of-DSC07985-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/262781baecd815ccfa88089d889c0612/responsive-images/Copy-of-DSC07985___responsive_image_2400_1600.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/262781baecd815ccfa88089d889c0612/responsive-images/Copy-of-DSC07985___responsive_image_2007_1338.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/262781baecd815ccfa88089d889c0612/responsive-images/Copy-of-DSC07985___responsive_image_1679_1119.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/262781baecd815ccfa88089d889c0612/responsive-images/Copy-of-DSC07985___responsive_image_1405_937.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/262781baecd815ccfa88089d889c0612/responsive-images/Copy-of-DSC07985___responsive_image_1175_783.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/262781baecd815ccfa88089d889c0612/responsive-images/Copy-of-DSC07985___responsive_image_983_655.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/262781baecd815ccfa88089d889c0612/responsive-images/Copy-of-DSC07985___responsive_image_823_549.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/262781baecd815ccfa88089d889c0612/responsive-images/Copy-of-DSC07985___responsive_image_688_459.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/262781baecd815ccfa88089d889c0612/responsive-images/Copy-of-DSC07985___responsive_image_576_384.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/262781baecd815ccfa88089d889c0612/responsive-images/Copy-of-DSC07985___responsive_image_482_321.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/cbabfb2fddd47273a58eb61776c8a7db/Copy-of-DSC08007.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/cbabfb2fddd47273a58eb61776c8a7db/conversions/Copy-of-DSC08007-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/cbabfb2fddd47273a58eb61776c8a7db/responsive-images/Copy-of-DSC08007___responsive_image_2400_1600.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/cbabfb2fddd47273a58eb61776c8a7db/responsive-images/Copy-of-DSC08007___responsive_image_2007_1338.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/cbabfb2fddd47273a58eb61776c8a7db/responsive-images/Copy-of-DSC08007___responsive_image_1680_1120.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/cbabfb2fddd47273a58eb61776c8a7db/responsive-images/Copy-of-DSC08007___responsive_image_1405_937.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/cbabfb2fddd47273a58eb61776c8a7db/responsive-images/Copy-of-DSC08007___responsive_image_1176_784.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/cbabfb2fddd47273a58eb61776c8a7db/responsive-images/Copy-of-DSC08007___responsive_image_983_655.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/cbabfb2fddd47273a58eb61776c8a7db/responsive-images/Copy-of-DSC08007___responsive_image_823_549.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/cbabfb2fddd47273a58eb61776c8a7db/responsive-images/Copy-of-DSC08007___responsive_image_688_459.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/cbabfb2fddd47273a58eb61776c8a7db/responsive-images/Copy-of-DSC08007___responsive_image_576_384.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/cbabfb2fddd47273a58eb61776c8a7db/responsive-images/Copy-of-DSC08007___responsive_image_482_321.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/cbabfb2fddd47273a58eb61776c8a7db/responsive-images/Copy-of-DSC08007___responsive_image_403_269.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/d639bbfca0cf025633c0b69d456c69c3/Copy-of-DSC08020.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/d639bbfca0cf025633c0b69d456c69c3/conversions/Copy-of-DSC08020-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d639bbfca0cf025633c0b69d456c69c3/responsive-images/Copy-of-DSC08020___responsive_image_2400_1600.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d639bbfca0cf025633c0b69d456c69c3/responsive-images/Copy-of-DSC08020___responsive_image_2007_1338.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d639bbfca0cf025633c0b69d456c69c3/responsive-images/Copy-of-DSC08020___responsive_image_1680_1120.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d639bbfca0cf025633c0b69d456c69c3/responsive-images/Copy-of-DSC08020___responsive_image_1405_937.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d639bbfca0cf025633c0b69d456c69c3/responsive-images/Copy-of-DSC08020___responsive_image_1176_784.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d639bbfca0cf025633c0b69d456c69c3/responsive-images/Copy-of-DSC08020___responsive_image_983_655.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d639bbfca0cf025633c0b69d456c69c3/responsive-images/Copy-of-DSC08020___responsive_image_823_549.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d639bbfca0cf025633c0b69d456c69c3/responsive-images/Copy-of-DSC08020___responsive_image_688_459.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d639bbfca0cf025633c0b69d456c69c3/responsive-images/Copy-of-DSC08020___responsive_image_576_384.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d639bbfca0cf025633c0b69d456c69c3/responsive-images/Copy-of-DSC08020___responsive_image_482_321.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d639bbfca0cf025633c0b69d456c69c3/responsive-images/Copy-of-DSC08020___responsive_image_403_269.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/4eecc74e3a52534f8f205159e637f542/Copy-of-DSC08033.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/4eecc74e3a52534f8f205159e637f542/conversions/Copy-of-DSC08033-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/4eecc74e3a52534f8f205159e637f542/responsive-images/Copy-of-DSC08033___responsive_image_2400_1600.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/4eecc74e3a52534f8f205159e637f542/responsive-images/Copy-of-DSC08033___responsive_image_2007_1338.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/4eecc74e3a52534f8f205159e637f542/responsive-images/Copy-of-DSC08033___responsive_image_1680_1120.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/4eecc74e3a52534f8f205159e637f542/responsive-images/Copy-of-DSC08033___responsive_image_1405_937.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/4eecc74e3a52534f8f205159e637f542/responsive-images/Copy-of-DSC08033___responsive_image_1176_784.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/4eecc74e3a52534f8f205159e637f542/responsive-images/Copy-of-DSC08033___responsive_image_983_655.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/4eecc74e3a52534f8f205159e637f542/responsive-images/Copy-of-DSC08033___responsive_image_823_549.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/4eecc74e3a52534f8f205159e637f542/responsive-images/Copy-of-DSC08033___responsive_image_688_459.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/4eecc74e3a52534f8f205159e637f542/responsive-images/Copy-of-DSC08033___responsive_image_576_384.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/4eecc74e3a52534f8f205159e637f542/responsive-images/Copy-of-DSC08033___responsive_image_482_321.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/bd3f1dc0a0f2929c1facb5638932613f/Copy-of-DSC08038-copy.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/bd3f1dc0a0f2929c1facb5638932613f/conversions/Copy-of-DSC08038-copy-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/bd3f1dc0a0f2929c1facb5638932613f/responsive-images/Copy-of-DSC08038-copy___responsive_image_2400_1600.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/bd3f1dc0a0f2929c1facb5638932613f/responsive-images/Copy-of-DSC08038-copy___responsive_image_2007_1338.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/bd3f1dc0a0f2929c1facb5638932613f/responsive-images/Copy-of-DSC08038-copy___responsive_image_1680_1120.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/bd3f1dc0a0f2929c1facb5638932613f/responsive-images/Copy-of-DSC08038-copy___responsive_image_1405_937.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/bd3f1dc0a0f2929c1facb5638932613f/responsive-images/Copy-of-DSC08038-copy___responsive_image_1176_784.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/bd3f1dc0a0f2929c1facb5638932613f/responsive-images/Copy-of-DSC08038-copy___responsive_image_983_655.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/bd3f1dc0a0f2929c1facb5638932613f/responsive-images/Copy-of-DSC08038-copy___responsive_image_823_549.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/bd3f1dc0a0f2929c1facb5638932613f/responsive-images/Copy-of-DSC08038-copy___responsive_image_688_459.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/bd3f1dc0a0f2929c1facb5638932613f/responsive-images/Copy-of-DSC08038-copy___responsive_image_576_384.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/bd3f1dc0a0f2929c1facb5638932613f/responsive-images/Copy-of-DSC08038-copy___responsive_image_482_321.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/51a164cb8fcc2c72153653cc93f6fd15/Copy-of-DSC08136.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/51a164cb8fcc2c72153653cc93f6fd15/conversions/Copy-of-DSC08136-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/51a164cb8fcc2c72153653cc93f6fd15/responsive-images/Copy-of-DSC08136___responsive_image_2400_1600.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/51a164cb8fcc2c72153653cc93f6fd15/responsive-images/Copy-of-DSC08136___responsive_image_2007_1338.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/51a164cb8fcc2c72153653cc93f6fd15/responsive-images/Copy-of-DSC08136___responsive_image_1680_1120.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/51a164cb8fcc2c72153653cc93f6fd15/responsive-images/Copy-of-DSC08136___responsive_image_1405_937.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/51a164cb8fcc2c72153653cc93f6fd15/responsive-images/Copy-of-DSC08136___responsive_image_1176_784.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/51a164cb8fcc2c72153653cc93f6fd15/responsive-images/Copy-of-DSC08136___responsive_image_983_655.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/51a164cb8fcc2c72153653cc93f6fd15/responsive-images/Copy-of-DSC08136___responsive_image_823_549.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/51a164cb8fcc2c72153653cc93f6fd15/responsive-images/Copy-of-DSC08136___responsive_image_688_459.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/51a164cb8fcc2c72153653cc93f6fd15/responsive-images/Copy-of-DSC08136___responsive_image_576_384.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/51a164cb8fcc2c72153653cc93f6fd15/responsive-images/Copy-of-DSC08136___responsive_image_482_321.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/51a164cb8fcc2c72153653cc93f6fd15/responsive-images/Copy-of-DSC08136___responsive_image_403_269.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/51a164cb8fcc2c72153653cc93f6fd15/responsive-images/Copy-of-DSC08136___responsive_image_337_225.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/d60b43acd3dac05a98549c3a76d21015/Copy-of-DSC08341-copy.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/d60b43acd3dac05a98549c3a76d21015/conversions/Copy-of-DSC08341-copy-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d60b43acd3dac05a98549c3a76d21015/responsive-images/Copy-of-DSC08341-copy___responsive_image_2400_1291.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d60b43acd3dac05a98549c3a76d21015/responsive-images/Copy-of-DSC08341-copy___responsive_image_2007_1080.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d60b43acd3dac05a98549c3a76d21015/responsive-images/Copy-of-DSC08341-copy___responsive_image_1679_903.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d60b43acd3dac05a98549c3a76d21015/responsive-images/Copy-of-DSC08341-copy___responsive_image_1405_756.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d60b43acd3dac05a98549c3a76d21015/responsive-images/Copy-of-DSC08341-copy___responsive_image_1175_632.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d60b43acd3dac05a98549c3a76d21015/responsive-images/Copy-of-DSC08341-copy___responsive_image_983_529.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d60b43acd3dac05a98549c3a76d21015/responsive-images/Copy-of-DSC08341-copy___responsive_image_823_443.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d60b43acd3dac05a98549c3a76d21015/responsive-images/Copy-of-DSC08341-copy___responsive_image_688_370.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d60b43acd3dac05a98549c3a76d21015/responsive-images/Copy-of-DSC08341-copy___responsive_image_576_310.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d60b43acd3dac05a98549c3a76d21015/responsive-images/Copy-of-DSC08341-copy___responsive_image_482_259.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/27208f49f2dfac6279999e2cbd3f5161/Copy-of-DSC08009.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/27208f49f2dfac6279999e2cbd3f5161/conversions/Copy-of-DSC08009-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/27208f49f2dfac6279999e2cbd3f5161/responsive-images/Copy-of-DSC08009___responsive_image_2400_1351.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/27208f49f2dfac6279999e2cbd3f5161/responsive-images/Copy-of-DSC08009___responsive_image_2007_1130.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/27208f49f2dfac6279999e2cbd3f5161/responsive-images/Copy-of-DSC08009___responsive_image_1680_946.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/27208f49f2dfac6279999e2cbd3f5161/responsive-images/Copy-of-DSC08009___responsive_image_1405_791.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/27208f49f2dfac6279999e2cbd3f5161/responsive-images/Copy-of-DSC08009___responsive_image_1175_661.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/27208f49f2dfac6279999e2cbd3f5161/responsive-images/Copy-of-DSC08009___responsive_image_983_553.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/27208f49f2dfac6279999e2cbd3f5161/responsive-images/Copy-of-DSC08009___responsive_image_823_463.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/27208f49f2dfac6279999e2cbd3f5161/responsive-images/Copy-of-DSC08009___responsive_image_688_387.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/27208f49f2dfac6279999e2cbd3f5161/responsive-images/Copy-of-DSC08009___responsive_image_576_324.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/27208f49f2dfac6279999e2cbd3f5161/responsive-images/Copy-of-DSC08009___responsive_image_482_271.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/893ce1aaebac59c70a9e051fba1bb98c/Copy-of-DSC08013.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/893ce1aaebac59c70a9e051fba1bb98c/conversions/Copy-of-DSC08013-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/893ce1aaebac59c70a9e051fba1bb98c/responsive-images/Copy-of-DSC08013___responsive_image_2400_1421.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/893ce1aaebac59c70a9e051fba1bb98c/responsive-images/Copy-of-DSC08013___responsive_image_2007_1188.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/893ce1aaebac59c70a9e051fba1bb98c/responsive-images/Copy-of-DSC08013___responsive_image_1680_995.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/893ce1aaebac59c70a9e051fba1bb98c/responsive-images/Copy-of-DSC08013___responsive_image_1405_832.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/893ce1aaebac59c70a9e051fba1bb98c/responsive-images/Copy-of-DSC08013___responsive_image_1176_696.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/893ce1aaebac59c70a9e051fba1bb98c/responsive-images/Copy-of-DSC08013___responsive_image_983_582.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/893ce1aaebac59c70a9e051fba1bb98c/responsive-images/Copy-of-DSC08013___responsive_image_823_487.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/893ce1aaebac59c70a9e051fba1bb98c/responsive-images/Copy-of-DSC08013___responsive_image_688_407.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/893ce1aaebac59c70a9e051fba1bb98c/responsive-images/Copy-of-DSC08013___responsive_image_576_341.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/893ce1aaebac59c70a9e051fba1bb98c/responsive-images/Copy-of-DSC08013___responsive_image_482_285.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/893ce1aaebac59c70a9e051fba1bb98c/responsive-images/Copy-of-DSC08013___responsive_image_403_239.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/e5785364e1ee6deaf79741776f90060b/Copy-of-DSC08036.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/e5785364e1ee6deaf79741776f90060b/conversions/Copy-of-DSC08036-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/e5785364e1ee6deaf79741776f90060b/responsive-images/Copy-of-DSC08036___responsive_image_2400_1600.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/e5785364e1ee6deaf79741776f90060b/responsive-images/Copy-of-DSC08036___responsive_image_2007_1338.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/e5785364e1ee6deaf79741776f90060b/responsive-images/Copy-of-DSC08036___responsive_image_1680_1120.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/e5785364e1ee6deaf79741776f90060b/responsive-images/Copy-of-DSC08036___responsive_image_1405_937.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/e5785364e1ee6deaf79741776f90060b/responsive-images/Copy-of-DSC08036___responsive_image_1176_784.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/e5785364e1ee6deaf79741776f90060b/responsive-images/Copy-of-DSC08036___responsive_image_983_655.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/e5785364e1ee6deaf79741776f90060b/responsive-images/Copy-of-DSC08036___responsive_image_823_549.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/e5785364e1ee6deaf79741776f90060b/responsive-images/Copy-of-DSC08036___responsive_image_688_459.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/e5785364e1ee6deaf79741776f90060b/responsive-images/Copy-of-DSC08036___responsive_image_576_384.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/e5785364e1ee6deaf79741776f90060b/responsive-images/Copy-of-DSC08036___responsive_image_482_321.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/b488ca16f28dcd2a283b60b65aadc01e/Copy-of-DSC08045.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/b488ca16f28dcd2a283b60b65aadc01e/conversions/Copy-of-DSC08045-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/b488ca16f28dcd2a283b60b65aadc01e/responsive-images/Copy-of-DSC08045___responsive_image_2400_1600.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/b488ca16f28dcd2a283b60b65aadc01e/responsive-images/Copy-of-DSC08045___responsive_image_2007_1338.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/b488ca16f28dcd2a283b60b65aadc01e/responsive-images/Copy-of-DSC08045___responsive_image_1680_1120.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/b488ca16f28dcd2a283b60b65aadc01e/responsive-images/Copy-of-DSC08045___responsive_image_1405_937.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/b488ca16f28dcd2a283b60b65aadc01e/responsive-images/Copy-of-DSC08045___responsive_image_1176_784.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/b488ca16f28dcd2a283b60b65aadc01e/responsive-images/Copy-of-DSC08045___responsive_image_983_655.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/b488ca16f28dcd2a283b60b65aadc01e/responsive-images/Copy-of-DSC08045___responsive_image_823_549.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/b488ca16f28dcd2a283b60b65aadc01e/responsive-images/Copy-of-DSC08045___responsive_image_688_459.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/b488ca16f28dcd2a283b60b65aadc01e/responsive-images/Copy-of-DSC08045___responsive_image_576_384.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/d275cffd97e3dbc4d585c4fa5d0b59e5/Copy-of-DSC07947.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/d275cffd97e3dbc4d585c4fa5d0b59e5/conversions/Copy-of-DSC07947-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d275cffd97e3dbc4d585c4fa5d0b59e5/responsive-images/Copy-of-DSC07947___responsive_image_2400_1600.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d275cffd97e3dbc4d585c4fa5d0b59e5/responsive-images/Copy-of-DSC07947___responsive_image_2007_1338.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d275cffd97e3dbc4d585c4fa5d0b59e5/responsive-images/Copy-of-DSC07947___responsive_image_1679_1119.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d275cffd97e3dbc4d585c4fa5d0b59e5/responsive-images/Copy-of-DSC07947___responsive_image_1405_937.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d275cffd97e3dbc4d585c4fa5d0b59e5/responsive-images/Copy-of-DSC07947___responsive_image_1176_784.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d275cffd97e3dbc4d585c4fa5d0b59e5/responsive-images/Copy-of-DSC07947___responsive_image_983_655.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d275cffd97e3dbc4d585c4fa5d0b59e5/responsive-images/Copy-of-DSC07947___responsive_image_823_549.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d275cffd97e3dbc4d585c4fa5d0b59e5/responsive-images/Copy-of-DSC07947___responsive_image_688_459.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d275cffd97e3dbc4d585c4fa5d0b59e5/responsive-images/Copy-of-DSC07947___responsive_image_576_384.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d275cffd97e3dbc4d585c4fa5d0b59e5/responsive-images/Copy-of-DSC07947___responsive_image_482_321.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d275cffd97e3dbc4d585c4fa5d0b59e5/responsive-images/Copy-of-DSC07947___responsive_image_403_269.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/663eb3b3eb77ec8a223deb2873723385/Copy-of-DSC07985.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/663eb3b3eb77ec8a223deb2873723385/conversions/Copy-of-DSC07985-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/663eb3b3eb77ec8a223deb2873723385/responsive-images/Copy-of-DSC07985___responsive_image_2400_1600.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/663eb3b3eb77ec8a223deb2873723385/responsive-images/Copy-of-DSC07985___responsive_image_2007_1338.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/663eb3b3eb77ec8a223deb2873723385/responsive-images/Copy-of-DSC07985___responsive_image_1679_1119.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/663eb3b3eb77ec8a223deb2873723385/responsive-images/Copy-of-DSC07985___responsive_image_1405_937.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/663eb3b3eb77ec8a223deb2873723385/responsive-images/Copy-of-DSC07985___responsive_image_1175_783.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/663eb3b3eb77ec8a223deb2873723385/responsive-images/Copy-of-DSC07985___responsive_image_983_655.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/663eb3b3eb77ec8a223deb2873723385/responsive-images/Copy-of-DSC07985___responsive_image_823_549.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/663eb3b3eb77ec8a223deb2873723385/responsive-images/Copy-of-DSC07985___responsive_image_688_459.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/663eb3b3eb77ec8a223deb2873723385/responsive-images/Copy-of-DSC07985___responsive_image_576_384.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/663eb3b3eb77ec8a223deb2873723385/responsive-images/Copy-of-DSC07985___responsive_image_482_321.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/891bc957f5ff3100ad1f1dc6f3907b1f/Copy-of-DSC08007.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/891bc957f5ff3100ad1f1dc6f3907b1f/conversions/Copy-of-DSC08007-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/891bc957f5ff3100ad1f1dc6f3907b1f/responsive-images/Copy-of-DSC08007___responsive_image_2400_1600.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/891bc957f5ff3100ad1f1dc6f3907b1f/responsive-images/Copy-of-DSC08007___responsive_image_2007_1338.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/891bc957f5ff3100ad1f1dc6f3907b1f/responsive-images/Copy-of-DSC08007___responsive_image_1680_1120.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/891bc957f5ff3100ad1f1dc6f3907b1f/responsive-images/Copy-of-DSC08007___responsive_image_1405_937.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/891bc957f5ff3100ad1f1dc6f3907b1f/responsive-images/Copy-of-DSC08007___responsive_image_1176_784.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/891bc957f5ff3100ad1f1dc6f3907b1f/responsive-images/Copy-of-DSC08007___responsive_image_983_655.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/891bc957f5ff3100ad1f1dc6f3907b1f/responsive-images/Copy-of-DSC08007___responsive_image_823_549.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/891bc957f5ff3100ad1f1dc6f3907b1f/responsive-images/Copy-of-DSC08007___responsive_image_688_459.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/891bc957f5ff3100ad1f1dc6f3907b1f/responsive-images/Copy-of-DSC08007___responsive_image_576_384.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/891bc957f5ff3100ad1f1dc6f3907b1f/responsive-images/Copy-of-DSC08007___responsive_image_482_321.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/891bc957f5ff3100ad1f1dc6f3907b1f/responsive-images/Copy-of-DSC08007___responsive_image_403_269.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/d8d04655fe30aeb3b301611f91bd55ae/Copy-of-DSC08020.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/d8d04655fe30aeb3b301611f91bd55ae/conversions/Copy-of-DSC08020-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d8d04655fe30aeb3b301611f91bd55ae/responsive-images/Copy-of-DSC08020___responsive_image_2400_1600.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d8d04655fe30aeb3b301611f91bd55ae/responsive-images/Copy-of-DSC08020___responsive_image_2007_1338.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d8d04655fe30aeb3b301611f91bd55ae/responsive-images/Copy-of-DSC08020___responsive_image_1680_1120.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d8d04655fe30aeb3b301611f91bd55ae/responsive-images/Copy-of-DSC08020___responsive_image_1405_937.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d8d04655fe30aeb3b301611f91bd55ae/responsive-images/Copy-of-DSC08020___responsive_image_1176_784.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d8d04655fe30aeb3b301611f91bd55ae/responsive-images/Copy-of-DSC08020___responsive_image_983_655.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d8d04655fe30aeb3b301611f91bd55ae/responsive-images/Copy-of-DSC08020___responsive_image_823_549.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d8d04655fe30aeb3b301611f91bd55ae/responsive-images/Copy-of-DSC08020___responsive_image_688_459.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d8d04655fe30aeb3b301611f91bd55ae/responsive-images/Copy-of-DSC08020___responsive_image_576_384.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d8d04655fe30aeb3b301611f91bd55ae/responsive-images/Copy-of-DSC08020___responsive_image_482_321.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/d8d04655fe30aeb3b301611f91bd55ae/responsive-images/Copy-of-DSC08020___responsive_image_403_269.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/b18ea50970cf25d0e73fb1935f2804d9/Copy-of-DSC08033.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/b18ea50970cf25d0e73fb1935f2804d9/conversions/Copy-of-DSC08033-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/b18ea50970cf25d0e73fb1935f2804d9/responsive-images/Copy-of-DSC08033___responsive_image_2400_1600.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/b18ea50970cf25d0e73fb1935f2804d9/responsive-images/Copy-of-DSC08033___responsive_image_2007_1338.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/b18ea50970cf25d0e73fb1935f2804d9/responsive-images/Copy-of-DSC08033___responsive_image_1680_1120.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/b18ea50970cf25d0e73fb1935f2804d9/responsive-images/Copy-of-DSC08033___responsive_image_1405_937.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/b18ea50970cf25d0e73fb1935f2804d9/responsive-images/Copy-of-DSC08033___responsive_image_1176_784.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/b18ea50970cf25d0e73fb1935f2804d9/responsive-images/Copy-of-DSC08033___responsive_image_983_655.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/b18ea50970cf25d0e73fb1935f2804d9/responsive-images/Copy-of-DSC08033___responsive_image_823_549.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/b18ea50970cf25d0e73fb1935f2804d9/responsive-images/Copy-of-DSC08033___responsive_image_688_459.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/b18ea50970cf25d0e73fb1935f2804d9/responsive-images/Copy-of-DSC08033___responsive_image_576_384.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/b18ea50970cf25d0e73fb1935f2804d9/responsive-images/Copy-of-DSC08033___responsive_image_482_321.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/240dfd4d9840e4cb51d84d973358486d/Copy-of-DSC08038-copy.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/240dfd4d9840e4cb51d84d973358486d/conversions/Copy-of-DSC08038-copy-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/240dfd4d9840e4cb51d84d973358486d/responsive-images/Copy-of-DSC08038-copy___responsive_image_2400_1600.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/240dfd4d9840e4cb51d84d973358486d/responsive-images/Copy-of-DSC08038-copy___responsive_image_2007_1338.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/240dfd4d9840e4cb51d84d973358486d/responsive-images/Copy-of-DSC08038-copy___responsive_image_1680_1120.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/240dfd4d9840e4cb51d84d973358486d/responsive-images/Copy-of-DSC08038-copy___responsive_image_1405_937.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/240dfd4d9840e4cb51d84d973358486d/responsive-images/Copy-of-DSC08038-copy___responsive_image_1176_784.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/240dfd4d9840e4cb51d84d973358486d/responsive-images/Copy-of-DSC08038-copy___responsive_image_983_655.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/240dfd4d9840e4cb51d84d973358486d/responsive-images/Copy-of-DSC08038-copy___responsive_image_823_549.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/240dfd4d9840e4cb51d84d973358486d/responsive-images/Copy-of-DSC08038-copy___responsive_image_688_459.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/240dfd4d9840e4cb51d84d973358486d/responsive-images/Copy-of-DSC08038-copy___responsive_image_576_384.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/240dfd4d9840e4cb51d84d973358486d/responsive-images/Copy-of-DSC08038-copy___responsive_image_482_321.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/63df50f1bea76954a3f8f512deae6d21/Copy-of-DSC08073.jpg",
+    "collection_name": "exterior_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/63df50f1bea76954a3f8f512deae6d21/conversions/Copy-of-DSC08073-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/63df50f1bea76954a3f8f512deae6d21/responsive-images/Copy-of-DSC08073___responsive_image_2400_3600.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/63df50f1bea76954a3f8f512deae6d21/responsive-images/Copy-of-DSC08073___responsive_image_2007_3011.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/63df50f1bea76954a3f8f512deae6d21/responsive-images/Copy-of-DSC08073___responsive_image_1679_2519.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/63df50f1bea76954a3f8f512deae6d21/responsive-images/Copy-of-DSC08073___responsive_image_1405_2108.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/63df50f1bea76954a3f8f512deae6d21/responsive-images/Copy-of-DSC08073___responsive_image_1175_1763.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/63df50f1bea76954a3f8f512deae6d21/responsive-images/Copy-of-DSC08073___responsive_image_983_1475.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/63df50f1bea76954a3f8f512deae6d21/responsive-images/Copy-of-DSC08073___responsive_image_823_1235.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/63df50f1bea76954a3f8f512deae6d21/responsive-images/Copy-of-DSC08073___responsive_image_688_1032.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/63df50f1bea76954a3f8f512deae6d21/responsive-images/Copy-of-DSC08073___responsive_image_576_864.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/63df50f1bea76954a3f8f512deae6d21/responsive-images/Copy-of-DSC08073___responsive_image_482_723.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/63df50f1bea76954a3f8f512deae6d21/responsive-images/Copy-of-DSC08073___responsive_image_403_605.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/63df50f1bea76954a3f8f512deae6d21/responsive-images/Copy-of-DSC08073___responsive_image_337_506.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/63df50f1bea76954a3f8f512deae6d21/responsive-images/Copy-of-DSC08073___responsive_image_282_423.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/63df50f1bea76954a3f8f512deae6d21/responsive-images/Copy-of-DSC08073___responsive_image_236_354.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/3c20f074d9264d3e800eb7ff7af3217e/ICONIC-DA50-16.png",
+    "collection_name": "exterior_action_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/3c20f074d9264d3e800eb7ff7af3217e/conversions/ICONIC-DA50-16-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3c20f074d9264d3e800eb7ff7af3217e/responsive-images/ICONIC-DA50-16___responsive_image_2400_1797.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3c20f074d9264d3e800eb7ff7af3217e/responsive-images/ICONIC-DA50-16___responsive_image_2007_1503.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3c20f074d9264d3e800eb7ff7af3217e/responsive-images/ICONIC-DA50-16___responsive_image_1680_1258.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3c20f074d9264d3e800eb7ff7af3217e/responsive-images/ICONIC-DA50-16___responsive_image_1405_1052.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3c20f074d9264d3e800eb7ff7af3217e/responsive-images/ICONIC-DA50-16___responsive_image_1176_881.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3c20f074d9264d3e800eb7ff7af3217e/responsive-images/ICONIC-DA50-16___responsive_image_983_736.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3c20f074d9264d3e800eb7ff7af3217e/responsive-images/ICONIC-DA50-16___responsive_image_823_616.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3c20f074d9264d3e800eb7ff7af3217e/responsive-images/ICONIC-DA50-16___responsive_image_688_515.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3c20f074d9264d3e800eb7ff7af3217e/responsive-images/ICONIC-DA50-16___responsive_image_576_431.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3c20f074d9264d3e800eb7ff7af3217e/responsive-images/ICONIC-DA50-16___responsive_image_482_361.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3c20f074d9264d3e800eb7ff7af3217e/responsive-images/ICONIC-DA50-16___responsive_image_403_302.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/3c20f074d9264d3e800eb7ff7af3217e/responsive-images/ICONIC-DA50-16___responsive_image_337_252.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/132162873b149bcd5d670f4026dbdab5/ICONIC-DA50-9.png",
+    "collection_name": "exterior_action_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/132162873b149bcd5d670f4026dbdab5/conversions/ICONIC-DA50-9-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/132162873b149bcd5d670f4026dbdab5/responsive-images/ICONIC-DA50-9___responsive_image_2400_1799.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/132162873b149bcd5d670f4026dbdab5/responsive-images/ICONIC-DA50-9___responsive_image_2007_1504.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/132162873b149bcd5d670f4026dbdab5/responsive-images/ICONIC-DA50-9___responsive_image_1679_1259.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/132162873b149bcd5d670f4026dbdab5/responsive-images/ICONIC-DA50-9___responsive_image_1405_1053.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/132162873b149bcd5d670f4026dbdab5/responsive-images/ICONIC-DA50-9___responsive_image_1175_881.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/132162873b149bcd5d670f4026dbdab5/responsive-images/ICONIC-DA50-9___responsive_image_983_737.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/132162873b149bcd5d670f4026dbdab5/responsive-images/ICONIC-DA50-9___responsive_image_823_617.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/132162873b149bcd5d670f4026dbdab5/responsive-images/ICONIC-DA50-9___responsive_image_688_516.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/132162873b149bcd5d670f4026dbdab5/responsive-images/ICONIC-DA50-9___responsive_image_576_432.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/132162873b149bcd5d670f4026dbdab5/responsive-images/ICONIC-DA50-9___responsive_image_482_361.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/132162873b149bcd5d670f4026dbdab5/responsive-images/ICONIC-DA50-9___responsive_image_403_302.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/132162873b149bcd5d670f4026dbdab5/responsive-images/ICONIC-DA50-9___responsive_image_337_253.webp"
+    ]
+   },
+   {
+    "color": null,
+    "url": "https://cdn.coasttechnology.org/inventory_images/6b72af26226d124b4de594b7c33dcd8f/ICONIC-DA50-5.png",
+    "collection_name": "exterior_action_images",
+    "placeholder_url": "https://cdn.coasttechnology.org/inventory_images/6b72af26226d124b4de594b7c33dcd8f/conversions/ICONIC-DA50-5-placeholder.webp",
+    "responsive_image_url": [
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/6b72af26226d124b4de594b7c33dcd8f/responsive-images/ICONIC-DA50-5___responsive_image_2400_1797.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/6b72af26226d124b4de594b7c33dcd8f/responsive-images/ICONIC-DA50-5___responsive_image_2007_1503.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/6b72af26226d124b4de594b7c33dcd8f/responsive-images/ICONIC-DA50-5___responsive_image_1680_1258.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/6b72af26226d124b4de594b7c33dcd8f/responsive-images/ICONIC-DA50-5___responsive_image_1405_1052.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/6b72af26226d124b4de594b7c33dcd8f/responsive-images/ICONIC-DA50-5___responsive_image_1176_881.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/6b72af26226d124b4de594b7c33dcd8f/responsive-images/ICONIC-DA50-5___responsive_image_983_736.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/6b72af26226d124b4de594b7c33dcd8f/responsive-images/ICONIC-DA50-5___responsive_image_823_616.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/6b72af26226d124b4de594b7c33dcd8f/responsive-images/ICONIC-DA50-5___responsive_image_688_515.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/6b72af26226d124b4de594b7c33dcd8f/responsive-images/ICONIC-DA50-5___responsive_image_576_431.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/6b72af26226d124b4de594b7c33dcd8f/responsive-images/ICONIC-DA50-5___responsive_image_482_361.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/6b72af26226d124b4de594b7c33dcd8f/responsive-images/ICONIC-DA50-5___responsive_image_403_302.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/6b72af26226d124b4de594b7c33dcd8f/responsive-images/ICONIC-DA50-5___responsive_image_337_252.webp",
+     "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/6b72af26226d124b4de594b7c33dcd8f/responsive-images/ICONIC-DA50-5___responsive_image_282_211.webp"
+    ]
+   }
+  ],
+  "inventory_units": {
+   "year": 2024
+  },
+  "display_on_website": true,
+  "__soft_deleted": 0,
+  "deleted_at": null,
+  "floorplan_feature": [],
+  "floorplan_lifestyle": [],
+  "custom_fields": {
+   "cf_engine_type": "Twin inboard",
+   "cf_engine_model": "Volvo-Penta D8 IPS-800",
+   "cf_engine_power": "600 HP"
+  },
+  "freight_cost": null,
+  "urls": [
+   "https://bigthundermarine.com/inventory/2024-dutch-american-iconic-da-50-8462-lake-ozark-mo-113838",
+   "https://wavebaffle.com/inventory/2024-dutch-american-iconic-da-50-8462-lake-ozark-mo-113838",
+   "https://btwake.com/inventory/2024-dutch-american-iconic-da-50-8462-lake-ozark-mo-113838",
+   "https://iconic-yachtcharters.com/inventory/2024-dutch-american-iconic-da-50-8462-lake-ozark-mo-113838",
+   "https://bigthunderboatrentals.com/inventory/2024-dutch-american-iconic-da-50-8462-lake-ozark-mo-113838",
+   "https://bajamarine.com/inventory/2024-dutch-american-iconic-da-50-8462-lake-ozark-mo-113838",
+   "https://donzimarine.com/inventory/2024-dutch-american-iconic-da-50-8462-lake-ozark-mo-113838",
+   "https://fountainpowerboats.com/inventory/2024-dutch-american-iconic-da-50-8462-lake-ozark-mo-113838",
+   "https://dutchamericanyachts.com/inventory/2024-dutch-american-iconic-da-50-8462-lake-ozark-mo-113838",
+   "https://www.bigthunderparts.com/inventory/2024-dutch-american-iconic-da-50-8462-lake-ozark-mo-113838"
+  ],
+  "price_min_advertised": null,
+  "price_current_savings": null,
+  "manufacturer_rebate": null,
+  "document_fee": null,
+  "freight_fee": null,
+  "dealer_prep_fee": null,
+  "dealer_admin_fee": null,
+  "electronic_filing_fee": null,
+  "dealer_fees": [],
+  "events": {
+   "name": []
+  },
+  "package_price": null,
+  "lien_fee": null,
+  "accessory_fee": null,
+  "price_current_incl_fees": 2697900,
+  "inventory_unit_faqs": [],
+  "price_current_incl_rebates": 2697900,
+  "price_current_incl_fees_and_rebates": 2697900,
+  "oem_incentives": [],
+  "vdp_path": "/inventory/2024-dutch-american-iconic-da-50-8462-lake-ozark-mo-113838",
+  "oem_incentive_summary": null,
+  "data_source_ids": [
+   240
+  ],
+  "has_photos": true,
+  "vehicle_feature": [],
+  "body_style": null,
+  "dealer_discount": null,
+  "location_spread": 1,
+  "promotions": {
+   "slug": [],
+   "name": []
+  },
+  "_ranking_score_details": {
+   "lot_status:asc": {
+    "order": 0,
+    "value": "for sale"
+   },
+   "price_lowest:desc": {
+    "order": 1,
+    "value": 2697900
+   }
+  }
+ },
+ "images": [
+  {
+   "stock": "8462",
+   "title": "2024 Dutch American Iconic DA 50",
+   "img": "https://cdn.coasttechnology.org/inventory_images/1fd4f9797d290f5d5f3d1d3bc1487713/DA-50-Sunrise-16.png",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "9859",
+   "title": "2026 Dutch American DA 53",
+   "img": "https://cdn.coasttechnology.org/inventory_images/0d75d41dee456f5f5bedc0021e742ea8/DA-53-SILVER-ON-WATER.png",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "9498",
+   "title": "2025 Cigarette Auroris",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/70f68f18ed5d7eb6d0d1fbfcf38f698d/2-1.jpg",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10023",
+   "title": "2026 Fountain 43 SCX",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/e025161b6ec710c58b44b7f7917a4fd5/01KAH65T1BV212HA8E28QS38RP.webp",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "9438",
+   "title": "2025 Invictus TT430S",
+   "img": "https://cdn.coasttechnology.org/inventory_images/23ff07839e0488aaeef6eb6ddbf1d6f3/STK_9438-74.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "9378",
+   "title": "2025 Pirelli TecnoRib 42 OB",
+   "img": "https://cdn.coasttechnology.org/inventory_images/75bf7d0ed9aab017f97aca200730d8f6/attachment-172477664972665068266ce00c91c099.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11206",
+   "title": "2027 Chris Craft Launch GT 35 ME",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/2c674433f0265e940fa581bc0ef16adf/launch-35-gt-gallery-exterior-01-the-sporty-silhouette-of-the-launch-35-gt-sterndrive.jpg",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10814",
+   "title": "2027 Monterey 385SS",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/b06732fc38960bb96b0b65a8854372b8/385header-copy302111-copy-copy1111.jpg",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10238",
+   "title": "2024 Fountain 38 SCX",
+   "img": "https://cdn.coasttechnology.org/inventory_images/37dbe458710591fc91d63e31190b567a/attachment-1760735387114930356568f2b09b0e503.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10989",
+   "title": "2025 Fountain 38 SCX",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/7051e98fb10d6923f927a3386ce484e0/38SCX_starboard_r02.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "11284",
+   "title": "2024 Fountain 38 SCX",
+   "img": "https://cdn.coasttechnology.org/inventory_images/74648cb9b3c34a0ba9cabb6885d2d3dc/STK_11284-76.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11031",
+   "title": "2027 Monterey Elite 34",
+   "img": "https://cdn.coasttechnology.org/inventory_images/5bb2ea4e4a01a16e8bcdc373e0e788b3/STK_11031-2.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "7880",
+   "title": "2023 Fountain 38 TE",
+   "img": "https://cdn.coasttechnology.org/inventory_images/2655fe0fce5253c060b505d2ed599119/Photo-May-08-2023,-12-16-45-AM.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11097",
+   "title": "2013 Sea Ray 540 Sundancer",
+   "img": "https://cdn.coasttechnology.org/inventory_images/795009c4b0e8b6f7baa289e9e02b0ace/STK_11097-4.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "8757",
+   "title": "2024 Jeanneau DB37 OB",
+   "img": "https://cdn.coasttechnology.org/inventory_images/e5c31863e7c0288413eba5ddd40dc99b/STK_8757-52.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11098",
+   "title": "2010 Sea Ray Sundancer 540",
+   "img": "https://cdn.coasttechnology.org/inventory_images/23ab336129e8aec00ea33bcc2c0b17a7/2010-sea-ray-540-sundancer-used-cabin-cruisers-for-sale-lake-ozark-missouri_stk-8545-2.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "9254",
+   "title": "2024 Chris Craft Calypso 32 CT",
+   "img": "https://cdn.coasttechnology.org/inventory_images/9ce216945d0b7d4a88854cabc4cb35f4/STK_9254-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "haulover8",
+   "title": "2021 Mystic Powerboats M3800",
+   "img": "https://cdn.coasttechnology.org/inventory_images/8dacb901d08ffeb401ba1f70647a85f5/MYSTIC2021-43.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "9688",
+   "title": "2025 YOT 36",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/98b72f3cc1635a0134c7c55994e87597/01K9AVQ1SK7GJVEBMW98PFAXQZ.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "9362",
+   "title": "2025 Catamaran YOT 36",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/2a096761982bb3616070c6422c187d94/FILE-IS6NH3XCFT-EG8KRII51B.jpeg",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "9286",
+   "title": "2024 Opus OPUS 12",
+   "img": "https://cdn.coasttechnology.org/inventory_images/7249be25aee793430878a11f1b4ff8a7/Opus-12-36.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "8798",
+   "title": "2024 Invictus GT320S",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/5d6de952def8b56180a665e51c4861ae/320GTS-YACHT-OFF.jpg",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "8964",
+   "title": "2024 Opus 12",
+   "img": "https://cdn.coasttechnology.org/inventory_images/35d955b283a2ca89dd230df64a1a3c34/Copy-of-DSC00213.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10444",
+   "title": "2020 Fountain 43 NX",
+   "img": "https://cdn.coasttechnology.org/inventory_images/4ca86dec7705e9300927dd5e715e7f9c/attachment-17635654161736586433691ddf68c47f9.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "7014",
+   "title": "2023 Fountain 38 TE",
+   "img": "https://cdn.coasttechnology.org/inventory_images/fba4bad6cd58b1e641dae4055ccb7204/Photo-Jan-16-2023,-4-28-30-PM.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "7764",
+   "title": "2023 Fountain 34 CC",
+   "img": "https://cdn.coasttechnology.org/inventory_images/5ebe8b34ecdd972a9d9354391e89a033/2023-fountain-34-cc-new-center-console-boats-for-sale-lake-of-the-ozarks-missouri_stk-7764-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11111",
+   "title": "2024 Schaefer 375",
+   "img": "https://cdn.coasttechnology.org/inventory_images/6e6aecfca9bcddcfb8897db1757fdb48/375-43.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11232",
+   "title": "2027 Tig\u00e9 Ultr\u00e9 25ZX",
+   "img": "https://cdn.coasttechnology.org/inventory_images/0a1226a5e2524ea153f5c0f138102fe8/STK_11232-3.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10107",
+   "title": "2026 Chris Craft CALYPSO 28",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/47558f488b1b470b44dcbd8e1e015cc4/calypso-28-header-carousel-1.webp",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "8655",
+   "title": "2024 Invictus GT 370S",
+   "img": "https://cdn.coasttechnology.org/inventory_images/5dfb8ab7bb538c64f614530e2e967c01/2024-invictus-gt-370s-new-center-console-boats-for-sale-lake-of-the-ozarks-missouri_stk-8655-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "8472",
+   "title": "2023 Fountain 34 Thunder Cat",
+   "img": "https://cdn.coasttechnology.org/inventory_images/ec9671bdb33de60b2933eba0c5335c5b/attachment-1689702270191587537564b6cf7e2c126.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11356",
+   "title": "2025 AMP 333 CC",
+   "img": "https://cdn.coasttechnology.org/inventory_images/820e33453e6339a88cbd5b611770a669/STK_11356-78.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11095",
+   "title": "2027 Tig\u00e9 Ultr\u00e9 25ZX",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/5d2e2c9dc29ba67691a5cfe823cae090/tigeboats-surf-boat-25zx-bradleerutledge-reflection-web.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "3586",
+   "title": "2019 Donzi 41 GT",
+   "img": "https://cdn.coasttechnology.org/inventory_images/a9730a22fb4df2eea63d16376f82f0c0/STK_3586-9.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11164",
+   "title": "2027 Tig\u00e9 Ultr\u00e9 23ZX",
+   "img": "https://cdn.coasttechnology.org/inventory_images/fb77de29584e0fbfca48cfef214d0d95/STK_11164-2.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "2671",
+   "title": "2019 Donzi 41 GT",
+   "img": "https://cdn.coasttechnology.org/inventory_images/c02d8f3e0c2a1c850a0964d2573ea1b9/attachment-1691590836178421906464d3a0b460730.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11363",
+   "title": "2022 Fountain 34 SC",
+   "img": "https://cdn.coasttechnology.org/inventory_images/adea46bedbc7ea329963ba7e1466e42a/STK_11363-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11386",
+   "title": "2009 Fountain 47 Lightning",
+   "img": "https://cdn.coasttechnology.org/inventory_images/dbf3c9f2c2039d16ee1944242fcc49cc/IMG_9453.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10904",
+   "title": "2027 Monterey Elite 30 OB",
+   "img": "https://cdn.coasttechnology.org/inventory_images/14b01c66d84e891b90e96b96fb12afd8/STK_10904-6.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11027",
+   "title": "2027 Monterey Elite 30",
+   "img": "https://cdn.coasttechnology.org/inventory_images/29ea0a0040ab254a5ffb89e7f3a824a0/STK_11027-6.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "8656",
+   "title": "2024 Invictus GT320S",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/5d6de952def8b56180a665e51c4861ae/320GTS-YACHT-OFF.jpg",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "8654",
+   "title": "2024 Invictus GT320",
+   "img": "https://cdn.coasttechnology.org/inventory_images/9ba8d7cb2937b75104e90825c92119eb/attachment-170673063390024750965baa48955fe0.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11355",
+   "title": "2012 Sea Ray 450 Sundancer",
+   "img": "https://cdn.coasttechnology.org/inventory_images/7a41855575de4fc369b492388124dc31/450_SD-60.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11364",
+   "title": "",
+   "img": "https://cdn.coasttechnology.org/inventory_images/7803ce1bf64ffc25b33f37178cc786df/STK_11364-2.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "9049",
+   "title": "2022 Monterey 378SS",
+   "img": "https://cdn.coasttechnology.org/inventory_images/6e2da2503a87e89b9ea09cf0cadae3cf/STK_9049-2.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11028",
+   "title": "2027 Monterey Elite 30",
+   "img": "https://cdn.coasttechnology.org/inventory_images/e6b5a1265432b5ac82ca68a9e722f755/STK_11028-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11081",
+   "title": "2027 Tig\u00e9 24RZX",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/33bff7e47978487c487a7d6fb23e1e16/tige-24rzx-surf-boat-1678-v2.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "11264",
+   "title": "2026 Tig\u00e9 Ultr\u00e9 25ZX",
+   "img": "https://cdn.coasttechnology.org/inventory_images/43b09e85c339489f03e27db88011810b/STK_11264-updated-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11354",
+   "title": "2017 Formula 37 PC",
+   "img": "https://cdn.coasttechnology.org/inventory_images/63dbcf945c78d519f278549bb4ed2f33/STK_11354-5.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10772",
+   "title": "2026 Chris Craft Sportster 28",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/6b59e3332ae0819e939619f2db5498c8/Sportster-28-Header-Carousel---Desktop-1.webp",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10939",
+   "title": "2026 Tig\u00e9 Ultr\u00e9 23ZX",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/47ab55a46304ee5c0b7aab69b9483217/2025-Ultre-23ZX-Spotlight-Reflection-V1.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "9897",
+   "title": "2012 Regal 42 Sport Coupe",
+   "img": "https://cdn.coasttechnology.org/inventory_images/65398cf93013dbb76f6cf2130239b30b/STK_9897-64.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10659",
+   "title": "2022 Cobalt R35",
+   "img": "https://cdn.coasttechnology.org/inventory_images/95ad166d967a5213ca07e53685e8acbf/attachment-17622932291464780467690a75ed1daed.JPG",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10106",
+   "title": "2026 Chris Craft SPORTSTER 28 Sterndrive",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/6b59e3332ae0819e939619f2db5498c8/Sportster-28-Header-Carousel---Desktop-1.webp",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "11207",
+   "title": "2018 Fountain 38 CC",
+   "img": "https://cdn.coasttechnology.org/inventory_images/7f5900f046d3c649f1270a11d3cef491/38-Fountain-CC-Ron-58.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11177",
+   "title": "2027 Chris Craft Sportster 28 MS",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/6de405461a8e401195169e7881014ebc/EXT-Elevated-Side-Profile.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10318",
+   "title": "2027 Monterey Elite 27 OB",
+   "img": "https://cdn.coasttechnology.org/inventory_images/0ba944633448541abfda670fbc7edf7d/STK_10318-79.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10359",
+   "title": "2017 Midnight Express 39 Cuddy",
+   "img": "https://cdn.coasttechnology.org/inventory_images/60565bd5a72e97e14d40571cebfc7d98/STK_10359-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11362",
+   "title": "2026 Monterey ELITE 30 OB",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/2c0dd0dad500c8ae462fa07f415d25d8/profile-image12111-copy11.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10667",
+   "title": "2026 Anthem Assault ST23",
+   "img": "https://cdn.coasttechnology.org/inventory_images/1d9dde793e9955880215db8dd4ebdbf6/attachment-17659215327909111036941d2fc3d7f6.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11345",
+   "title": "2026 Monterey Elite 30 OB",
+   "img": "https://cdn.coasttechnology.org/inventory_images/1d8d89acb954262fd0fbe56702804ce1/STK_11345-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10595",
+   "title": "2013 Sunsation 36 XRT",
+   "img": "https://cdn.coasttechnology.org/inventory_images/6e4e69830a6eb722d05ac02520ed707d/attachment-1760976852190391651068f65fd481191.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10825",
+   "title": "2026 Tig\u00e9 24RZX",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/d35a53d60b905051b5172b733bc89585/2025-24RZX-Spotlight-Reflection-V1.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "11239",
+   "title": "2019 Concept 36 CC",
+   "img": "https://cdn.coasttechnology.org/inventory_images/1df50c90d4d8caed09df99192d55a2d4/STK_11239-9.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "Haulover5",
+   "title": "2006 Hustler 44 HPX",
+   "img": "https://cdn.coasttechnology.org/inventory_images/1318d137273ed3d7fabf8692050c06db/image-3-(1).jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10797",
+   "title": "2003 Cigarette Racing 38 Top Gun",
+   "img": "https://cdn.coasttechnology.org/inventory_images/f34785aa84457c514a13ccb63c87d7a7/STK10797-15.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10899",
+   "title": "2025 Navan S30",
+   "img": "https://cdn.coasttechnology.org/inventory_images/2137c8d038c91b89b56cb683ba4c790e/STK_10899-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11181",
+   "title": "2009 Regal 4460 Express Cruiser",
+   "img": "https://cdn.coasttechnology.org/inventory_images/6c34ef2af6f279df609a5d79ff7e8bea/STK_11181-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10451",
+   "title": "2026 Tige 24RZX",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/d35a53d60b905051b5172b733bc89585/2025-24RZX-Spotlight-Reflection-V1.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10922",
+   "title": "2018 Jersey Cape Little Devil",
+   "img": "https://cdn.coasttechnology.org/inventory_images/0d9c77edb9a697cacd452b5e64a55650/1.webp",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10557",
+   "title": "2026 Tige 24RZX",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/c243254c9aa013c508c507bb1e460005/2025-24RZX-Spotlight-Reflection-V1.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "8258",
+   "title": "2024 Invictus TT280S",
+   "img": "https://cdn.coasttechnology.org/inventory_images/be15bedec5f76ab17f00a4bbfb788647/STK_8258-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10822",
+   "title": "2026 Tig\u00e9 Z3",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/da818a22e9f336b5729ddf131cce4a34/2025-Z3-Spotlight-Reflection-V2.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10938",
+   "title": "2026 Tige Z3",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/da818a22e9f336b5729ddf131cce4a34/2025-Z3-Spotlight-Reflection-V2.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10450",
+   "title": "2026 Tig\u00e9 Z3",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/da818a22e9f336b5729ddf131cce4a34/2025-Z3-Spotlight-Reflection-V2.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "11248",
+   "title": "NauticStar 292 Legacy",
+   "img": "https://cdn.coasttechnology.org/inventory_images/a44bb925bf0f12bd1905394b197714c5/1.webp",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "8797",
+   "title": "2024 Capoforte FX270",
+   "img": "https://cdn.coasttechnology.org/inventory_images/7b37fed2d5e79632993cea07ccfd9a69/IMG_1284.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "8796",
+   "title": "2024 Capoforte FX270",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/d4f1288c4459ac8301aecfd291dee14c/FX270-V07-PROFILO-Personal-White-01.jpg",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10553",
+   "title": "2026 Tig\u00e9 Z3",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/df77813ab6c49f9fe8bf2cc6191ea44e/2025-Z3-Spotlight-Reflection-V2.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "8378",
+   "title": "2009 Donzi 38 ZRC",
+   "img": "https://cdn.coasttechnology.org/inventory_images/fc08f60f7638b2e2d0efbc6ab44a8464/STK_8378_LOT-6.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11195",
+   "title": "2007 Deep Impact 36CC",
+   "img": "https://cdn.coasttechnology.org/inventory_images/c882a885fb289e302b9fabdd200e2a2e/STK_11195-5.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11268",
+   "title": "2024 Glasstream 328 PRO-XS",
+   "img": "https://cdn.coasttechnology.org/inventory_images/4e5fd51033cf3fc70540d7dbedd0f013/STK_11268-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10633",
+   "title": "2026 JC Tritoon Sporttoon 26TT",
+   "img": "https://cdn.coasttechnology.org/inventory_images/246581200735180934d9f797527f72ae/STK_10633-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "22CL116",
+   "title": "2027 Donzi 22 Classic",
+   "img": "https://cdn.coasttechnology.org/inventory_images/3e9d7c970b6594f925ea546b731d1a4e/22CL116_Viper-502-Rendering.pdf.png",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10287",
+   "title": "2026 Tige Z5",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/830cbb19af67f75c65f1b1052adaa346/2025-Z5-Spotlight-Reflection-V2.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "haulover6",
+   "title": "2007 Fountain 38 CC Tournament Edition",
+   "img": "https://cdn.coasttechnology.org/inventory_images/ae496eff031234562359c42ffe8d6c91/EB15.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10591",
+   "title": "2025 Montara 2.0 25 CW",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/201eebc302d0e9a8428218c627f15a18/01K9DENPZSDW4SDV8FWDZNVQJJ.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10184",
+   "title": "2025 MB Sports B52 23 Alpha",
+   "img": "https://cdn.coasttechnology.org/inventory_images/48dea0513b07d23b34c738bc68f183b5/attachment-17539860471689649520688bb3ffec9f2.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10643",
+   "title": "2022 MasterCraft X26",
+   "img": "https://cdn.coasttechnology.org/inventory_images/17719ec51ba1dbb5f3ad653c525544a8/attachment-17650569906179870246934a1de14724.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10916",
+   "title": "2004 Outerlimits 42 Legacy",
+   "img": "https://cdn.coasttechnology.org/inventory_images/7613b3636eb173efbd42d4e0f084e5ff/STK_10916-90.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10988",
+   "title": "2007 Sea Ray 40 Sundancer",
+   "img": "https://cdn.coasttechnology.org/inventory_images/7d367be22d97851267d9ad0e0cecd777/IMG_7831.JPG",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "haulover7",
+   "title": "2009 Fountain 38 LX",
+   "img": "https://storage.googleapis.com/stealth_inventory_public_images/inventory_images/744b30eadc6c1516542fddc746d07494/responsive-images/FFTP3738___responsive_image_2400_1800.webp",
+   "img_path": ".images[0].responsive_image_url[0]"
+  },
+  {
+   "stock": "10185",
+   "title": "2025 MB Sports B52 25 Alpha",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/df0d3c5891f492ce4cd3da038d09f006/2024-B52-25-alpha-Profile.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10881",
+   "title": "2021 MasterCraft X26",
+   "img": "https://cdn.coasttechnology.org/inventory_images/2d8468c6f926e12dff74f95a7c4c50be/IMG_5911.JPG",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11157",
+   "title": "2020 MasterCraft X26",
+   "img": "https://cdn.coasttechnology.org/inventory_images/6d711133663793ffc1c94a3b59f1d98c/STK_11157-12.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10997",
+   "title": "2007 Formula 400 SS",
+   "img": "https://cdn.coasttechnology.org/inventory_images/a7d3aaefb91a2f488e6ba7d81e1e3f88/STK_10997-49.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "haulover2",
+   "title": "2007 Fountain 38 Express Cruiser",
+   "img": "https://cdn.coasttechnology.org/inventory_images/bede243ae4e7b04e157f3b0a3e3e92d9/boat11.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "8646",
+   "title": "2024 Capoforte CX280i",
+   "img": "https://cdn.coasttechnology.org/inventory_images/3947f241d88b61d96dc9049a0df69d54/attachment-171701484717226534856657913f0a122.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "8647",
+   "title": "2024 Capoforte SX280i",
+   "img": "https://cdn.coasttechnology.org/inventory_images/f420d978da80945cd23a380022f6269c/STK_8647-49.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11252",
+   "title": "2025 Montara Surf Boss",
+   "img": "https://cdn.coasttechnology.org/inventory_images/7a749fb2d7d8ce3817d56be735639234/STK_11252-16.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10181",
+   "title": "2025 Tige Z5",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/830cbb19af67f75c65f1b1052adaa346/2025-Z5-Spotlight-Reflection-V2.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10440",
+   "title": "2026 MB Sports B52 23 Alpha",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/855a74cc067b895964051e99f170f49c/2024-B52-23-alpha-Profile.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10666",
+   "title": "2026 JC Sporttoon 26TT",
+   "img": "https://cdn.coasttechnology.org/inventory_images/a464d2b643783a2270dd8f95f20ae204/attachment-176600383616420538956943147c717d1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10968",
+   "title": "2024 MasterCraft XT25",
+   "img": "https://cdn.coasttechnology.org/inventory_images/2ecb0dd8b89b8ae5dac24ed08d501336/STK_10968-8.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11153",
+   "title": "2015 Cobalt 336",
+   "img": "https://cdn.coasttechnology.org/inventory_images/26f6a852aa0e4df1ca43c4c4ef06657f/IMG_8558.JPG",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "Haulover10",
+   "title": "2004 Fountain 38 Lightning",
+   "img": "https://cdn.coasttechnology.org/inventory_images/7b50c15571b79b6065d4e1b66903a58e/9629-copy.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10183",
+   "title": "2025 MB Sports B52 23 Classic",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/27273df86c665e436d44a2a7c292af44/B5223.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10816",
+   "title": "2026 ATX Surf Boats 24 Type-S",
+   "img": "https://cdn.coasttechnology.org/inventory_images/0866ae21b50e3c4ad28dd389ebed3b23/IMG_3242.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11314",
+   "title": "2021 MasterCraft X24",
+   "img": "https://cdn.coasttechnology.org/inventory_images/f8120787cf6ae3000a310242de46def1/STK_11314-5.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "Haulover9",
+   "title": "2004 Fountain 42 Lightning",
+   "img": "https://cdn.coasttechnology.org/inventory_images/79b7194dd8726d7a4938c2ae89fd1f18/jv-15.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10052",
+   "title": "2000 Cigarette 38 Top Gun",
+   "img": "https://cdn.coasttechnology.org/inventory_images/1d23e31f8e2567bf8eb50be7dc9cdd20/image-(4).png",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11205",
+   "title": "2021 MasterCraft X24",
+   "img": "https://cdn.coasttechnology.org/inventory_images/a57d08ad098ce05348fc36fe6be972a6/STK_11205-14.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10186",
+   "title": "2025 MB Sports B52 23 Alpha",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/855a74cc067b895964051e99f170f49c/2024-B52-23-alpha-Profile.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10575",
+   "title": "2026 MB Sports B52 23 Classic",
+   "img": "https://cdn.coasttechnology.org/inventory_images/857921c48b7b46ff2cf07b758a7f5e11/attachment-17659231448074656556941d9489f75f.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10576",
+   "title": "2026 MB Sports B52 23 Classic",
+   "img": "https://cdn.coasttechnology.org/inventory_images/c600f4235ab5766c6965a33422b63e25/attachment-1767828156649430082695eeabc3e013.jpeg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11247",
+   "title": "NauticStar 252 Legacy",
+   "img": "https://cdn.coasttechnology.org/inventory_images/0527fe71e933b43fdc6791fb9faeb0b0/1.webp",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10753",
+   "title": "2026 MB Sports B52 23 Classic",
+   "img": "https://cdn.coasttechnology.org/inventory_images/a62bf06002df9abcdbcf06dd8d283b06/IMG_0109.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10754",
+   "title": "2026 MB Sports B52 23 Classic",
+   "img": "https://cdn.coasttechnology.org/inventory_images/cacc7017f07eff0eab6d2b13c08ea73a/IMG_0057.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10434",
+   "title": "2026 ATX 24 Type-S",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/341320991053e42cf1870ec8cf7d589a/ATX_Boats_24_Type_S_BradleeRutledge_hero.jpg",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10301",
+   "title": "2026 JC Tritoon NepToon 27TT Sport",
+   "img": "https://cdn.coasttechnology.org/inventory_images/306088a80f258f475f80fa26173f1f3d/attachment-175926349896460888468dc3b0a5457b.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10227",
+   "title": "2026 ATX 24 Type-S",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/341320991053e42cf1870ec8cf7d589a/ATX_Boats_24_Type_S_BradleeRutledge_hero.jpg",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "11350",
+   "title": "2020 MasterCraft X24",
+   "img": "https://cdn.coasttechnology.org/inventory_images/4b440ff0ca5ed54853a70c7a5c4d0dc6/STK_11350-38.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11006",
+   "title": "2026 Evotti 725 QL 700 SERIES",
+   "img": "https://cdn.coasttechnology.org/inventory_images/dc9dd661bc16844746ef7d73cd860d4f/Thumbnail.png",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10350",
+   "title": "2026 JC Tritoon SportToon 26TT",
+   "img": "https://cdn.coasttechnology.org/inventory_images/b425d3d5e60518ee04090d2fe0395683/IMG_9092.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11313",
+   "title": "2006 Sea Ray 38 Sundancer",
+   "img": "https://cdn.coasttechnology.org/inventory_images/55a7974120bef20dffca3d7bb9867798/STK_11313-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10449",
+   "title": "2026 ATX 24 TYPE-S",
+   "img": "https://cdn.coasttechnology.org/inventory_images/2b0d08096684ea96ef752bd0098f10c2/IMG_9578.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10764",
+   "title": "2026 Viaggio Diamante U26",
+   "img": "https://cdn.coasttechnology.org/inventory_images/b5dcdf0a933937ad05999f9271a8a08d/STK_10764-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10509",
+   "title": "2023 MasterCraft NXT24",
+   "img": "https://cdn.coasttechnology.org/inventory_images/1b08bf69e78bc418f3cda278776f39d7/attachment-175891297368047858868d6e1cd89dc6.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11196",
+   "title": "2023 MasterCraft XT24",
+   "img": "https://cdn.coasttechnology.org/inventory_images/bb305142fe97f59e59b2ea74e78c436f/XT24-11.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10767",
+   "title": "2026 Viaggio D26U",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/ac157d9719119f8bc0b1b65d4eac98e1/Diamante-2025_Menu.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10750",
+   "title": "2026 Viaggio D26U",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/ac157d9719119f8bc0b1b65d4eac98e1/Diamante-2025_Menu.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10330",
+   "title": "2026 JC Pontoon NepToon 25TT Sport DSL",
+   "img": "https://cdn.coasttechnology.org/inventory_images/41171d1c0f0a788edacd2fc826ff6a48/attachment-1759591529172786344468e13c69a2140.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10453",
+   "title": "2026 ATX 22 Type-S",
+   "img": "https://cdn.coasttechnology.org/inventory_images/4a951ca4ad7c9df06f66d89e8646e641/STK_10453-11.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10765",
+   "title": "2026 Viaggio D26U",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/ac157d9719119f8bc0b1b65d4eac98e1/Diamante-2025_Menu.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10137",
+   "title": "2025 Nauticstar 243DC Deck",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/b330e7bedcb7cc7279e64b67d3209c34/243DCDeck.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "11249",
+   "title": "Nautic Star 251 Hybrid",
+   "img": "https://cdn.coasttechnology.org/inventory_images/e2b220afd2854b929d9f07167c70c03a/18.webp",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10384",
+   "title": "2026 JC Tritoon NepToon 25TT Sport",
+   "img": "https://cdn.coasttechnology.org/inventory_images/d44bb919f194a3631534908096b65487/attachment-176202787513782291516906696360b0f.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11242",
+   "title": "2000 Formula 400 Super Sport",
+   "img": "https://cdn.coasttechnology.org/inventory_images/0a7e2e966b35a247da1faeea994b4d3d/IMG_1558.jpeg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10755",
+   "title": "2026 MB Sports F21 Classic",
+   "img": "https://cdn.coasttechnology.org/inventory_images/4b31bd676d64c058d6fc9c1ae2f3fe3a/IMG_9685.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10221",
+   "title": "2025 JC Tritoon NepToon 25TT Sport DSL, Bow Chaise Arms",
+   "img": "https://cdn.coasttechnology.org/inventory_images/213f4f5dc7e754ba8c0d4a6300bb3f6a/STK_10221-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10735",
+   "title": "2005 Formula F31PC",
+   "img": "https://cdn.coasttechnology.org/inventory_images/de5ad4dbe8a0c130c3f094a269d2f9cf/IMG_8078.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10915",
+   "title": "2026 Evotti 525 Quad Lounge",
+   "img": "https://cdn.coasttechnology.org/inventory_images/1ed7e27079ae8dfb8c6ad44098ce9483/STK_10915-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10914",
+   "title": "2026 Evotti 525 Quad Lounge",
+   "img": "https://cdn.coasttechnology.org/inventory_images/81d14095b3485be51ec70500718d2d34/IMG_2759.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11270",
+   "title": "2018 Sea Ray 270 SLX",
+   "img": "https://cdn.coasttechnology.org/inventory_images/08bf4261ff77a65907c6dec710a69c4b/7.webp",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11168",
+   "title": "2023 Yamaha 275SE",
+   "img": "https://cdn.coasttechnology.org/inventory_images/d6beac025d394c3dd193e3cd3565d671/STK_11168-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "Haulover3",
+   "title": "2005 Donzi 35 ZR",
+   "img": "https://cdn.coasttechnology.org/inventory_images/6227b9ba05a2ad7eae11e88b35a4488a/LOTO-Profile-Pic-Edit.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11283",
+   "title": "2024 Barletta Corsa 25U",
+   "img": "https://cdn.coasttechnology.org/inventory_images/067f676f10a29b1e8e7e542ff1eb380f/IMG_9760.JPG",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10139",
+   "title": "2026 Viaggio Diamante D22U",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/0c366327248788df60f23fe325d395f2/Diamante-2025_Menu.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "11194",
+   "title": "2010 Cobalt 302",
+   "img": "https://cdn.coasttechnology.org/inventory_images/45715db5e4ec05db4d94ea2b922095fa/STK_11194-6.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11004",
+   "title": "2014 Cruisers Sport Series 328 Black Diamond Edition",
+   "img": "https://cdn.coasttechnology.org/inventory_images/a997fb9544e6085e6b98fe20c11967d0/IMG_7557.JPG",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10762",
+   "title": "2026 Viaggio Z24U",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/9eff43b2c67779debcb1f13917ed5e28/LagoZ-2025_Menu.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10761",
+   "title": "2026 Viaggio Z24S",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/71f7dfc391955a6057a5adbc3d352ed2/LagoZ-2025_Menu.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10327",
+   "title": "2026 viaggio Z24U",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/9eff43b2c67779debcb1f13917ed5e28/LagoZ-2025_Menu.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "11152",
+   "title": "2018 Tig\u00e9 RZX3",
+   "img": "https://cdn.coasttechnology.org/inventory_images/2c00b01f89d0f9f0b11e88a288951e79/STK_11152-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10760",
+   "title": "2026 Viaggio Z24U",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/9eff43b2c67779debcb1f13917ed5e28/LagoZ-2025_Menu.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10759",
+   "title": "2026 Viaggio Z24U",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/9eff43b2c67779debcb1f13917ed5e28/LagoZ-2025_Menu.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "11312",
+   "title": "2001 Formula 370 Super Sport",
+   "img": "https://cdn.coasttechnology.org/inventory_images/738b2d0946022779edce006ff672c9c4/11312-new.png",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11274",
+   "title": "2012 Nautical Racing Group NRG 30",
+   "img": "https://cdn.coasttechnology.org/inventory_images/973853cc1f3e3f166aa13433890f1ee8/STK_11274-57.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "9109",
+   "title": "2021 Monterey 278SS",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/f9e121358aaaed2bf50147d9254a418e/profile22111-copy11.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10795",
+   "title": "2004 Sea Ray Sundancer 320",
+   "img": "https://cdn.coasttechnology.org/inventory_images/c7f036155919c549842720c55a70b118/2004-sea-ray-320-sundancer_stk-7899-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10462",
+   "title": "2026 Viaggio Z24U",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/9eff43b2c67779debcb1f13917ed5e28/LagoZ-2025_Menu.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10273",
+   "title": "2026 Viaggio Z24U",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/9eff43b2c67779debcb1f13917ed5e28/LagoZ-2025_Menu.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "9832",
+   "title": "2023 NauticStar 243 DC Deck",
+   "img": "https://cdn.coasttechnology.org/inventory_images/778602f089ecd9753820fc9512336847/attachment-1765473252914764912693afbe41705a.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11326",
+   "title": "2017 Tig\u00e9 RZX3",
+   "img": "https://cdn.coasttechnology.org/inventory_images/99317459622f5a720a1954019647cf8a/STK_11326-4.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10579",
+   "title": "2026 Viaggio Lago X24U",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/afba64f38541f83c21c6ff15dcd615ec/LagoX_2025_Menu.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10577",
+   "title": "2026 Viaggio Lago X24U",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/afba64f38541f83c21c6ff15dcd615ec/LagoX_2025_Menu.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "11063",
+   "title": "2014 Nautique G21",
+   "img": "https://cdn.coasttechnology.org/inventory_images/2991a647c83cc9f77af13b3dfc62b5fb/Photo-Jun-25-2026,-1-22-26-PM.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "8516",
+   "title": "2019 Spectre Screaming Eagle 22 Talon",
+   "img": "https://cdn.coasttechnology.org/inventory_images/a79a71d326a42a6c3737d37312cf3b29/attachment-17164044521087664528664e40e439846.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "9925",
+   "title": "2015 Monterey 288SS Super Sport",
+   "img": "https://cdn.coasttechnology.org/inventory_images/8430f0eda0421a1785d124e95ef9c8cc/1.webp",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11113",
+   "title": "2019 Moomba Makai 24",
+   "img": "https://cdn.coasttechnology.org/inventory_images/9e9fca421c77cd1ff153847226923c7f/STK_11113-5.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11254",
+   "title": "2023 Crest Caribbean LX 250",
+   "img": "https://cdn.coasttechnology.org/inventory_images/d6d49dfd1a01a17fafdbb8cd709297b6/STK_11254-14.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11282",
+   "title": "2026 Viaggio X24U",
+   "img": "https://cdn.coasttechnology.org/inventory_images/a1d990c9805f1b75e70464910d159e23/STK_10668-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11281",
+   "title": "2026 Viaggio X24U",
+   "img": "https://cdn.coasttechnology.org/inventory_images/90dd1cc4721f51bd01ac414659de9cac/STK_10671-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11280",
+   "title": "2026 Viaggio X24U",
+   "img": "https://cdn.coasttechnology.org/inventory_images/3575788a8bda547067328389f8030925/STK_10676-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11279",
+   "title": "2026 Viaggio X24U",
+   "img": "https://cdn.coasttechnology.org/inventory_images/c070a9399cb46e9fcfecc7eba4993c85/STK_10670-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11278",
+   "title": "2026 Viaggio X24U",
+   "img": "https://cdn.coasttechnology.org/inventory_images/33a8a694def3e0875f75a6495f051edc/STK_10677-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11277",
+   "title": "2026 Viaggio X24U",
+   "img": "https://cdn.coasttechnology.org/inventory_images/6d91f0a16fd8ebaf8ef9277df35d1168/STK_10669-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11276",
+   "title": "2026 Viaggio X24U",
+   "img": "https://cdn.coasttechnology.org/inventory_images/d100d0217281cd213d213153e0076695/STK_10674-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10701",
+   "title": "2026 Viaggio X24U",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/afba64f38541f83c21c6ff15dcd615ec/LagoX_2025_Menu.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "9809",
+   "title": "2024 NauticStar 193 SC",
+   "img": "https://cdn.coasttechnology.org/inventory_images/881d168fca7b5852a63a88710abefec1/attachment-176590344778863203369418c572d1c8.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11034",
+   "title": "2003 Sea Ray 320 Sundancer",
+   "img": "https://cdn.coasttechnology.org/inventory_images/a6a9d5235af5386b0dfcfd38014124b9/IMG_7639.JPG",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "8683",
+   "title": "2024 Capoforte SX200",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/4066ee9054fd22862b96f7deaa139103/SX200-V05-PROFILO-Personal-White-01-1.jpg",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "8589",
+   "title": "2024 Capoforte SX200",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/4066ee9054fd22862b96f7deaa139103/SX200-V05-PROFILO-Personal-White-01-1.jpg",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "11226",
+   "title": "2017 Princecraft 25 XT",
+   "img": "https://cdn.coasttechnology.org/inventory_images/227dd93e574d29359cfecb1740332027/STK_11226-12.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10902",
+   "title": "2021 Chaparral 23 SSi",
+   "img": "https://cdn.coasttechnology.org/inventory_images/76ce2dcdfe14af9c96fd16e87aec9505/IMG_2925.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10955",
+   "title": "2007 Sea Ray 260 Sundeck",
+   "img": "https://cdn.coasttechnology.org/inventory_images/2f1f434786433cd5d782287a60ace6ea/20260521_094102.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11222",
+   "title": "2008 Tig\u00e9 24Ve",
+   "img": "https://cdn.coasttechnology.org/inventory_images/6875f78d547a2ca2d8e24ecc03812141/STK_11222-2.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11104",
+   "title": "2024 Monterey M4",
+   "img": "https://cdn.coasttechnology.org/inventory_images/11043e5ccd1028f1416a9ee7eb92b4ad/IMG_6185.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11106",
+   "title": "2023 Monterey 238 Super Sport",
+   "img": "https://cdn.coasttechnology.org/inventory_images/00a59eef72d496f62b2fe9be2111c610/IMG_6235.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11105",
+   "title": "2022 Monterey M4",
+   "img": "https://cdn.coasttechnology.org/inventory_images/175cd847d631045ee8e0c23c0b32ea6a/IMG_5593.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10999",
+   "title": "Pursuit 2470",
+   "img": "https://cdn.coasttechnology.org/inventory_images/6aec003e17480bbf97a8fce9aab2963b/1.webp",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10987",
+   "title": "2001 Formula 330 Sun Sport",
+   "img": "https://cdn.coasttechnology.org/inventory_images/569dc3fe9369e15cd23ff66825453dc9/IMG_7477.JPG",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10349",
+   "title": "2016 Sea Ray SPX 210",
+   "img": "https://cdn.coasttechnology.org/inventory_images/457207797fd31f51fe472bab973e478c/IMG_7684.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10136",
+   "title": "2021 NauticStar 203 DC",
+   "img": "https://cdn.coasttechnology.org/inventory_images/ed53a3cc578d6a18cd446ec30ec7a39f/001.jpeg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10710",
+   "title": "2006 Nautique 206",
+   "img": "https://cdn.coasttechnology.org/inventory_images/0578b5fca0520090409757fa2af49f9c/IMG_7006.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "9224",
+   "title": "2005 Correct Craft SV211 Nautique Air",
+   "img": "https://cdn.coasttechnology.org/inventory_images/f5e206685c137a6219760977ac20b9b3/attachment-17286642721637050625670952d05ab11.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10348",
+   "title": "2004 Four Winns 200 Horizon",
+   "img": "https://cdn.coasttechnology.org/inventory_images/d2d67ba475419df393504e2cfb0a381c/Four-winns.PNG",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11269",
+   "title": "Sea Ray 240 Sundeck",
+   "img": "https://cdn.coasttechnology.org/inventory_images/4493ab246a743424fdba292f6e5682ca/20260930_084836.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11183",
+   "title": "NauticStar 1900 XS",
+   "img": "https://cdn.coasttechnology.org/inventory_images/c5940c950f53ed86b4e28df84578c409/20261020_141342.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10854",
+   "title": "2023 Sea Doo GTX PRO 130",
+   "img": "https://cdn.coasttechnology.org/inventory_images/c83ce93e345b394b448a5ebcc7f8f213/STK_10854-5.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10853",
+   "title": "2023 Sea-Doo GTX PRO 130",
+   "img": "https://cdn.coasttechnology.org/inventory_images/642679eec9f4d2666c4516583b54e683/STK_10853-7.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11286",
+   "title": "2023 Sea-Doo GTX PRO 130",
+   "img": "https://cdn.coasttechnology.org/inventory_images/7899162aefc230d015ae0ff86605024c/STK_21255-6.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11288",
+   "title": "2023 Sea-Doo GTX PRO 130",
+   "img": "https://cdn.coasttechnology.org/inventory_images/c5034ad476d81fae5d2d389a8703fb96/STK_21256-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10474",
+   "title": "2026 Donzi 22 Classic",
+   "img": "https://cdn.coasttechnology.org/inventory_images/81296718a070783012ae8212cda595db/IMG_0644.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "8650",
+   "title": "2024 Capoforte CX270",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/6ad34200a5bb73646c08ee8b1adaf4e1/CX270-V03-PROFILO-Blue-Whale-01.jpg",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "11234",
+   "title": "2026 Fountain 39 DX",
+   "img": "https://cdn.coasttechnology.org/inventory_images/7a6a9f03ef9aa82d66637ff14f04df1c/STK_11234-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11165",
+   "title": "2022 Cypress Cay Sea Breeze 252",
+   "img": "https://cdn.coasttechnology.org/inventory_images/e4098cc10757bb5797b83b27baa58079/STK_11165-8.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "2CLTBD",
+   "title": "2028 Donzi 22 Classic",
+   "img": "https://cdn.coasttechnology.org/inventory_images/0532200699dbdad76448bc375c15e15f/22CLTBD_White_Blue.pdf.png",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10326",
+   "title": "2026 Viaggio Lago Z24U",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/9eff43b2c67779debcb1f13917ed5e28/LagoZ-2025_Menu.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10324",
+   "title": "2026 Monterey 385 SS",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/d1f7606684cce82a9e5ad498762188c4/385se3211--1--copy1111111.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "9383",
+   "title": "2021 Streamline 35C",
+   "img": "https://cdn.coasttechnology.org/inventory_images/f08efae8460464c1c89a47ffdbb7c813/IMG_2674.png",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "8653",
+   "title": "2024 Invictus TT280S",
+   "img": "https://cdn.coasttechnology.org/inventory_images/2bfe5384966817a22452eb4119d824b0/2024-invictus-tt280s-new-center-console-boats-for-sale-lake-ozark-missouri_stk-8653-2.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "8591",
+   "title": "2024 Invictus TT280S",
+   "img": "https://cdn.coasttechnology.org/inventory_images/a75a977801523158204403ca1ccfd04a/2024-invictus-tt280s-new-center-console-boats-for-sale-lake-of-the-ozarks-missouri_stk-8591-1.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "8645",
+   "title": "2024 Capoforte FX270",
+   "img": "https://cdn.coasttechnology.org/inventory_images/031003fb34ee87ec43d01cc1eacf04c2/2024-capoforte-fx270-new-center-console-boats-for-sale-lake-of-the-ozarks-missouri_stk-8645-2.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10721",
+   "title": "2026 Anthem Assault VF23",
+   "img": "https://cdn.coasttechnology.org/inventory_images/f90d1189b74d484d2cec2eff83bb8d5e/IMG_5911.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10819",
+   "title": "2026 MB B52 23 Alpha",
+   "img": "https://cdn.coasttechnology.org/inventory_images/46609954846a2fc59ca6ae78ae55aaaf/IMG_1727.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10818",
+   "title": "2026 MB Sorts B52 23 Alpha",
+   "img": "https://cdn.coasttechnology.org/inventory_images/ee6f4b339af57a90be43eee9bec72232/IMG_1708.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10752",
+   "title": "2026 Viaggio D26U",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/ac157d9719119f8bc0b1b65d4eac98e1/Diamante-2025_Menu.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10466",
+   "title": "2019 Sailfish 270 CC",
+   "img": "https://cdn.coasttechnology.org/inventory_images/9d2ec275aa9c64be76d594a5f42f54c5/IMG_8379.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "Haulover4",
+   "title": "2005 Fountain 38 Lightning",
+   "img": "https://cdn.coasttechnology.org/inventory_images/518d63e2fc1b35741fd0398cd2807f5f/N23-2.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10751",
+   "title": "2026 Viaggio D26U",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/ac157d9719119f8bc0b1b65d4eac98e1/Diamante-2025_Menu.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "10775",
+   "title": "2026 Viaggio D26U",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/ac157d9719119f8bc0b1b65d4eac98e1/Diamante-2025_Menu.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "11259",
+   "title": "2021 Tig\u00e9 21ZX",
+   "img": "https://cdn.coasttechnology.org/inventory_images/753c291d3c7cd00b1aa68a2164509322/STK_11259-12.jpg",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "11323",
+   "title": "1999 Sea Ray 380 Sundancer",
+   "img": "https://cdn.coasttechnology.org/inventory_images/e4afe92bba477f8907935e49384757bb/IMG_0424.JPG",
+   "img_path": ".images[0].url"
+  },
+  {
+   "stock": "10581",
+   "title": "2026 Viaggio Lago X24U",
+   "img": "https://cdn.coasttechnology.org/vehicle_images/afba64f38541f83c21c6ff15dcd615ec/LagoX_2025_Menu.png",
+   "img_path": ".vehicle.images[0].url"
+  },
+  {
+   "stock": "haulover1",
+   "title": "2014 Offshore Racing Bad Boy 32 Mod-V",
+   "img": "https://cdn.coasttechnology.org/inventory_images/65583c24ce53ac08f0555d819fe5a4b4/660262966_1697008037929549_9056315179815614586_n.jpg",
+   "img_path": ".images[0].url"
+  }
+ ]
+}
