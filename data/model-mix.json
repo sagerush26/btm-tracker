@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T14:49:33.629651+00:00",
+  "lastUpdated": "2026-12-06T14:48:33.271074+00:00",
   "dealers": [
     {
       "id": "big-thunder-marine",
@@ -190,17 +190,17 @@
       "id": "kellys-port",
       "name": "Kelly's Port",
       "isOwn": false,
-      "totalBoats": 104,
+      "totalBoats": 103,
       "newBoats": 60,
-      "usedBoats": 44,
+      "usedBoats": 43,
       "avgPriceNew": 307675.28,
-      "avgPriceUsed": 303565.0,
+      "avgPriceUsed": 303057.02,
       "byCondition": {
         "New": 60,
-        "Used": 44
+        "Used": 43
       },
       "byCategory": {
-        "Bowrider": 32,
+        "Bowrider": 31,
         "Pontoon / Tritoon": 48,
         "Cruiser / Cabin": 11,
         "Wakeboard / Ski": 13
@@ -210,7 +210,7 @@
         "Bennington": 48,
         "Grady-White": 6,
         "Nautique": 12,
-        "Cobalt": 4,
+        "Cobalt": 3,
         "Cruisers Yachts": 2,
         "MasterCraft": 1,
         "Tiara Yachts": 2,
@@ -235,13 +235,13 @@
         "Used": 37
       },
       "byCategory": {
+        "Pontoon / Tritoon": 3,
         "Wakeboard / Ski": 7,
+        "Yacht": 1,
+        "Bowrider": 39,
         "Performance": 1,
         "Cruiser / Cabin": 2,
-        "Yacht": 1,
-        "Fishing": 1,
-        "Bowrider": 39,
-        "Pontoon / Tritoon": 3
+        "Fishing": 1
       },
       "byBrand": {
         "Carver": 1,
@@ -326,17 +326,17 @@
       "id": "premier-advantage",
       "name": "Premier Advantage Marine",
       "isOwn": false,
-      "totalBoats": 74,
+      "totalBoats": 73,
       "newBoats": 11,
-      "usedBoats": 63,
+      "usedBoats": 62,
       "avgPriceNew": 99813.18,
-      "avgPriceUsed": 46665.96,
+      "avgPriceUsed": 46536.6,
       "byCondition": {
         "New": 11,
-        "Used": 63
+        "Used": 62
       },
       "byCategory": {
-        "Pontoon / Tritoon": 5,
+        "Pontoon / Tritoon": 4,
         "Wakeboard / Ski": 5,
         "Center Console": 3,
         "Cruiser / Cabin": 6,
@@ -367,25 +367,25 @@
       "id": "formula-boats-mo",
       "name": "Formula Boats of Missouri",
       "isOwn": false,
-      "totalBoats": 30,
-      "newBoats": 16,
-      "usedBoats": 14,
+      "totalBoats": 32,
+      "newBoats": 17,
+      "usedBoats": 15,
       "avgPriceNew": 914454.0,
-      "avgPriceUsed": 273182.86,
+      "avgPriceUsed": 269970.33,
       "byCondition": {
-        "New": 16,
-        "Used": 14
+        "New": 17,
+        "Used": 15
       },
       "byCategory": {
         "Center Console": 1,
         "Cruiser / Cabin": 2,
-        "Bowrider": 25,
+        "Bowrider": 27,
         "Other": 2
       },
       "byBrand": {
-        "Formula": 27,
+        "Formula": 28,
+        "Regal": 2,
         "Cobalt": 1,
-        "Regal": 1,
         "Chaparral": 1
       },
       "byLength": {},
@@ -399,7 +399,7 @@
       "newBoats": 23,
       "usedBoats": 24,
       "avgPriceNew": 202170.3,
-      "avgPriceUsed": 167545.56,
+      "avgPriceUsed": 168656.67,
       "byCondition": {
         "New": 23,
         "Used": 24
@@ -410,10 +410,10 @@
         "Other": 2
       },
       "byBrand": {
-        "MasterCraft": 30,
+        "MasterCraft": 29,
         "Crest": 3,
         "Balise": 3,
-        "Supra": 6,
+        "Supra": 7,
         "Cobalt": 2,
         "Moomba": 1,
         "Nautique": 1,
@@ -460,8 +460,8 @@
         "MasterCraft": 1,
         "JC": 1,
         "Crest": 1,
-        "Ebbtide": 1,
         "Four Winns": 3,
+        "Ebbtide": 1,
         "Lowe": 2,
         "Misty Harbor": 1,
         "Rinker": 1,
@@ -566,21 +566,21 @@
       "id": "martys-marine",
       "name": "Marty's Marine",
       "isOwn": false,
-      "totalBoats": 45,
-      "newBoats": 42,
-      "usedBoats": 3,
-      "avgPriceNew": 154963.02,
-      "avgPriceUsed": 124475.0,
+      "totalBoats": 42,
+      "newBoats": 41,
+      "usedBoats": 1,
+      "avgPriceNew": 154919.34,
+      "avgPriceUsed": 68500.0,
       "byCondition": {
-        "New": 42,
-        "Used": 3
+        "New": 41,
+        "Used": 1
       },
       "byCategory": {
-        "Pontoon / Tritoon": 44,
+        "Pontoon / Tritoon": 41,
         "Bowrider": 1
       },
       "byBrand": {
-        "Barletta": 43,
+        "Barletta": 40,
         "PlayCraft": 1,
         "Chaparral": 1
       },
@@ -681,19 +681,19 @@
     }
   ],
   "marketTotals": {
-    "totalBoats": 1196,
+    "totalBoats": 1193,
     "newBoats": 602,
-    "usedBoats": 591,
+    "usedBoats": 588,
     "byCondition": {
       "New": 602,
-      "Used": 591
+      "Used": 588
     },
     "byCategory": {
-      "Pontoon / Tritoon": 302,
+      "Pontoon / Tritoon": 298,
       "Wakeboard / Ski": 167,
       "Center Console": 94,
       "Cruiser / Cabin": 87,
-      "Bowrider": 250,
+      "Bowrider": 251,
       "Performance": 94,
       "Yacht": 29,
       "Fishing": 68,
@@ -705,12 +705,12 @@
       "Bennington": 58,
       "Four Winns": 54,
       "Godfrey": 52,
-      "Formula": 49,
-      "Cobalt": 47,
-      "MasterCraft": 47,
+      "Formula": 50,
       "Sea Ray": 46,
-      "Regal": 44,
-      "Barletta": 44,
+      "Cobalt": 46,
+      "MasterCraft": 46,
+      "Regal": 45,
+      "Barletta": 41,
       "Yamaha": 30,
       "Crownline": 30,
       "Viaggio": 27,
@@ -736,9 +736,9 @@
       "Starcraft": 10,
       "Cruisers Yachts": 9,
       "iKon": 9,
+      "Supra": 9,
       "Invictus": 8,
       "Scarab": 8,
-      "Supra": 8,
       "Chris-Craft": 7,
       "JC Tritoon": 7,
       "Donzi": 6,
@@ -849,6 +849,6 @@
     "byLength": {},
     "byPropulsion": {}
   },
-  "scanId": "scan-20261205",
-  "date": "2026-12-05"
+  "scanId": "scan-20261206",
+  "date": "2026-12-06"
 }

@@ -1620,11 +1620,11 @@
     "kellys-port": {
       "name": "Kelly's Port",
       "isOwn": false,
-      "total": 104,
+      "total": 103,
       "new": 60,
-      "used": 44,
+      "used": 43,
       "category": {
-        "Bowrider": 32,
+        "Bowrider": 31,
         "Pontoon / Tritoon": 48,
         "Cruiser / Cabin": 11,
         "Wakeboard / Ski": 13
@@ -1634,7 +1634,7 @@
         "Bennington": 48,
         "Grady-White": 6,
         "Nautique": 12,
-        "Cobalt Boats": 4,
+        "Cobalt Boats": 3,
         "Cruisers Yachts": 2,
         "MasterCraft": 1,
         "Tiara Yachts": 2,
@@ -1777,10 +1777,6 @@
         ],
         [
           124995,
-          "used"
-        ],
-        [
-          324900,
           "used"
         ],
         [
@@ -2039,13 +2035,13 @@
       "new": 17,
       "used": 37,
       "category": {
+        "Pontoon / Tritoon": 3,
         "Wakeboard / Ski": 7,
+        "Yacht": 1,
+        "Bowrider": 39,
         "Performance": 1,
         "Cruiser / Cabin": 2,
-        "Yacht": 1,
-        "Fishing": 1,
-        "Bowrider": 39,
-        "Pontoon / Tritoon": 3
+        "Fishing": 1
       },
       "brand": {
         "Carver": 1,
@@ -2585,11 +2581,11 @@
     "premier-advantage": {
       "name": "Premier Advantage Marine",
       "isOwn": false,
-      "total": 74,
+      "total": 73,
       "new": 11,
-      "used": 63,
+      "used": 62,
       "category": {
-        "Pontoon / Tritoon": 5,
+        "Pontoon / Tritoon": 4,
         "Wakeboard / Ski": 5,
         "Center Console": 3,
         "Cruiser / Cabin": 6,
@@ -2668,10 +2664,6 @@
         ],
         [
           34900,
-          "used"
-        ],
-        [
-          49900,
           "used"
         ],
         [
@@ -2765,24 +2757,24 @@
       ],
       "priceLow": 9900,
       "priceHigh": 239995,
-      "priceQuality": "partial-50pct"
+      "priceQuality": "partial-49pct"
     },
     "formula-boats-mo": {
       "name": "Formula Boats of Missouri",
       "isOwn": false,
-      "total": 30,
-      "new": 16,
-      "used": 14,
+      "total": 32,
+      "new": 17,
+      "used": 15,
       "category": {
         "Center Console": 1,
         "Cruiser / Cabin": 2,
-        "Bowrider": 25,
+        "Bowrider": 27,
         "Other": 2
       },
       "brand": {
-        "Formula": 27,
+        "Formula": 28,
+        "Regal": 2,
         "Cobalt": 1,
-        "Regal": 1,
         "Chaparral": 1
       },
       "prices": [
@@ -2812,6 +2804,10 @@
         ],
         [
           249900,
+          "used"
+        ],
+        [
+          224995,
           "used"
         ],
         [
@@ -2863,10 +2859,10 @@
         "Other": 2
       },
       "brand": {
-        "Mastercraft": 30,
+        "Mastercraft": 29,
         "Crest": 3,
         "Balise": 3,
-        "Supra": 6,
+        "Supra": 7,
         "Cobalt": 2,
         "Moomba": 1,
         "Nautique": 1,
@@ -3022,11 +3018,11 @@
           "used"
         ],
         [
-          49990,
+          69990,
           "used"
         ]
       ],
-      "priceLow": 49990,
+      "priceLow": 54990,
       "priceHigh": 435990,
       "priceQuality": "partial-81pct"
     },
@@ -3061,8 +3057,8 @@
         "MasterCraft": 1,
         "JC": 1,
         "Crest": 1,
-        "Ebbtide": 1,
         "Four Winns": 3,
+        "Ebbtide": 1,
         "Lowe": 2,
         "Misty Harbor": 1,
         "Rinker": 1,
@@ -3173,11 +3169,11 @@
         ],
         [
           75900,
-          "used"
+          "new"
         ],
         [
           75900,
-          "new"
+          "used"
         ],
         [
           73900,
@@ -3986,15 +3982,15 @@
     "martys-marine": {
       "name": "Marty's Marine",
       "isOwn": false,
-      "total": 45,
-      "new": 42,
-      "used": 3,
+      "total": 42,
+      "new": 41,
+      "used": 1,
       "category": {
-        "Pontoon / Tritoon": 44,
+        "Pontoon / Tritoon": 41,
         "Bowrider": 1
       },
       "brand": {
-        "Barletta": 43,
+        "Barletta": 40,
         "PlayCraft": 1,
         "Chaparral": 1
       },
@@ -4044,10 +4040,6 @@
           "new"
         ],
         [
-          187604,
-          "used"
-        ],
-        [
           186321,
           "new"
         ],
@@ -4077,10 +4069,6 @@
         ],
         [
           156889,
-          "new"
-        ],
-        [
-          156754,
           "new"
         ],
         [
@@ -4122,10 +4110,6 @@
         [
           119703,
           "new"
-        ],
-        [
-          117321,
-          "used"
         ],
         [
           113236,
