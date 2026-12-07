@@ -2,6 +2,11 @@ name: Inventory Boards
 
 on:
   workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/inventory-boards.yml"
+      - "scanner/inventory_boards.py"
   schedule:
     # 07:30 UTC, after the nightly competitor scan (06:00 UTC)
     - cron: "30 7 * * *"
