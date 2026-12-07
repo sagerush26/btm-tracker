@@ -9,16 +9,17 @@ Output (boards/), each file is one 24 in wide x 72 in tall board:
   photo_check.json                    which photo each boat uses
 
 Layout: 4 cards across. Boats flow in one continuous grid, ordered by category and then price (high to low).
-If a condition needs more than one board, the rows are split evenly and the cards are stretched so every
-board is filled top to bottom (no blank areas).
+Each photo box is 4:3 and shows the WHOLE listing photo (nothing cropped). If a photo is not 4:3, the
+leftover space is filled with a blurred copy of the same photo, so there are no grey or white bars.
+Boards for a condition are balanced so each has about the same number of boats, and the rows are spaced
+to fill each board top to bottom.
 Photo rule: the listing's own `display_image`; else the first entry of its own `images` list.
-Photos are scaled to COVER the whole photo box (centered crop).
 Price rule: shows MSRP (struck through) when the feed lists one, next to the current price.
 """
 from __future__ import annotations
 import glob, io, json, math, os, re, sys, time
 import requests
-from PIL import Image
+from PIL import Image, ImageFilter, ImageOps
 from reportlab.lib import colors
 from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase.pdfmetrics import stringWidth
@@ -41,6 +42,7 @@ SKIP_CLASS = {"boat trailer", "trailer", "suv", "convertible"}
 SKIP_STATUS = {"sold", "production slot"}
 BLUE, RED = colors.HexColor("#004A87"), colors.HexColor("#E2211C")
 PAGE_W, PAGE_H = 24 * 72, 72 * 72
+TW, TH = 1400, 1050
 _PHOTO_CACHE: dict[str, bytes | None] = {}
 
 def fetch_all():
@@ -75,14 +77,25 @@ def find_image(it):
             return im["url"], "images[0].url"
     return None, None
 
+def fit_whole(im):
+    """Return a 4:3 image showing the whole photo; leftover space is a blurred copy of the photo."""
+    w, h = im.size
+    if abs((w / h) - (TW / TH)) < 0.03:
+        return ImageOps.fit(im, (TW, TH), Image.LANCZOS)
+    bg = ImageOps.fit(im, (TW // 8, TH // 8), Image.BILINEAR).filter(ImageFilter.GaussianBlur(3)).resize((TW, TH), Image.BILINEAR)
+    fg = im.copy(); fg.thumbnail((TW, TH), Image.LANCZOS)
+    bg.paste(fg, ((TW - fg.width) // 2, (TH - fg.height) // 2))
+    return bg
+
 def photo_bytes(session, url):
     if url in _PHOTO_CACHE: return _PHOTO_CACHE[url]
     data = None
     try:
         r = session.get(url, headers={"User-Agent": HEADERS["User-Agent"], "Referer": HEADERS["Referer"]}, timeout=30)
         r.raise_for_status()
-        im = Image.open(io.BytesIO(r.content)).convert("RGB"); im.thumbnail((1400, 1000))
-        buf = io.BytesIO(); im.save(buf, "JPEG", quality=85); data = buf.getvalue()
+        im = Image.open(io.BytesIO(r.content)).convert("RGB")
+        out = fit_whole(im)
+        buf = io.BytesIO(); out.save(buf, "JPEG", quality=85); data = buf.getvalue()
     except Exception as e:
         print("photo failed", url, e, file=sys.stderr)
     _PHOTO_CACHE[url] = data
@@ -149,23 +162,25 @@ def build(rows, base, cond, sess):
     avail = y0 - M
     total = len(sub)
 
+    pw = cw - 8 * s
+    PH = pw * TH / TW
+    ch = 4 * s + PH + 46 * s
+
     items = []
     for cat in CATS:
-        g = sorted([r for r in sub if r["cat"] == cat], key=lambda r: -float(r["sort"] or 0))
-        items.extend(g)
+        items.extend(sorted([r for r in sub if r["cat"] == cat], key=lambda r: -float(r["sort"] or 0)))
 
-    rows_total = math.ceil(len(items) / cols)
-    max_rows = max(1, int((avail + gap) // (360 + gap)))
-    n_boards = math.ceil(rows_total / max_rows)
-    rows_per = math.ceil(rows_total / n_boards)
-    ch = (avail - (rows_per - 1) * gap) / rows_per
-    PH = ch - 50 * s
-    cap = rows_per * cols
-    files = []
+    max_rows = max(1, int((avail + gap) // (ch + gap)))
+    n_boards = max(1, math.ceil(math.ceil(len(items) / cols) / max_rows))
+    base_n, extra = divmod(len(items), n_boards)
+    sizes = [base_n + (1 if i < extra else 0) for i in range(n_boards)]
+    files, pos = [], 0
 
-    for b in range(n_boards):
-        chunk = items[b * cap:(b + 1) * cap]
+    for b, size in enumerate(sizes):
+        chunk = items[pos:pos + size]; pos += size
         if not chunk: continue
+        nrows = math.ceil(len(chunk) / cols)
+        vgap = gap if nrows < 2 else min(max((avail - nrows * ch) / (nrows - 1), gap), gap * 2.5)
         name = f"{base}_Board_{b + 1}_of_{n_boards}.pdf"
         c = canvas.Canvas(os.path.join(OUTDIR, name), pagesize=(W, H))
         c.drawImage(logo, (W - lw) / 2, H - M - lh, lw, lh, mask="auto")
@@ -173,23 +188,18 @@ def build(rows, base, cond, sess):
         c.drawString(M, y_title, f"{label}  -  {total} BOATS")
         for idx, r in enumerate(chunk):
             rr, cc = divmod(idx, cols)
-            x = M + cc * (cw + gap); y = y0 - rr * (ch + gap)
+            x = M + cc * (cw + gap); y = y0 - rr * (ch + vgap)
             c.setLineWidth(1.5)
             c.setStrokeColor(colors.lightgrey); c.setFillColor(colors.white)
             c.roundRect(x, y - ch, cw, ch, 4 * s, fill=1)
             data = photo_bytes(sess, r["img"]) if r["img"] else None
-            px, py, pw, phh = x + 4 * s, y - 4 * s - PH, cw - 8 * s, PH
+            px, py = x + 4 * s, y - 4 * s - PH
             if data:
-                ph = ImageReader(io.BytesIO(data)); iw, ih = ph.getSize()
-                sc = max(pw / iw, phh / ih); dw, dh = iw * sc, ih * sc
-                c.saveState()
-                p = c.beginPath(); p.rect(px, py, pw, phh); c.clipPath(p, stroke=0, fill=0)
-                c.drawImage(ph, px + (pw - dw) / 2, py + (phh - dh) / 2, dw, dh)
-                c.restoreState()
+                c.drawImage(ImageReader(io.BytesIO(data)), px, py, pw, PH)
             else:
-                c.setFillColor(colors.HexColor("#e9eef4")); c.rect(px, py, pw, phh, stroke=0, fill=1)
-                c.setFillColor(colors.grey); c.setFont("Helvetica", 7 * s); c.drawCentredString(x + cw / 2, py + phh / 2 - 3 * s, "NO PHOTO")
-            base_y = y - 4 * s - PH
+                c.setFillColor(colors.HexColor("#e9eef4")); c.rect(px, py, pw, PH, stroke=0, fill=1)
+                c.setFillColor(colors.grey); c.setFont("Helvetica", 7 * s); c.drawCentredString(x + cw / 2, py + PH / 2 - 3 * s, "NO PHOTO")
+            base_y = py
             c.setFillColor(colors.black); c.setFont("Helvetica-Bold", 8 * s)
             t = r["title"]
             while stringWidth(t, "Helvetica-Bold", 8 * s) > cw - 8 * s and len(t) > 4: t = t[:-2]
