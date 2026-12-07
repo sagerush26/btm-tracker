@@ -12,9 +12,11 @@ Layout: 4 cards across. Boats flow in one continuous grid, ordered by category a
 Each photo box is 4:3 and shows the WHOLE listing photo (nothing cropped). If a photo is not 4:3, the
 leftover space is filled with a blurred copy of the same photo, so there are no grey or white bars.
 Photos are turned upright using their embedded rotation (EXIF) tag, so phone photos are not sideways.
+Photo rule: the listing's own `display_image`. If that file is a small/low-resolution image (under
+MIN_W px wide), the next images in the SAME listing's gallery (up to 5) are tried and the first
+large one is used; if none is large, the largest one is used and scaled up to fill the box.
 Boards for a condition are balanced so each has about the same number of boats, and the rows are spaced
 to fill each board top to bottom.
-Photo rule: the listing's own `display_image`; else the first entry of its own `images` list.
 Price rule: shows MSRP (struck through) when the feed lists one, next to the current price.
 """
 from __future__ import annotations
@@ -44,7 +46,9 @@ SKIP_STATUS = {"sold", "production slot"}
 BLUE, RED = colors.HexColor("#004A87"), colors.HexColor("#E2211C")
 PAGE_W, PAGE_H = 24 * 72, 72 * 72
 TW, TH = 1400, 1050
-_PHOTO_CACHE: dict[str, bytes | None] = {}
+MIN_W, MIN_H = 900, 600
+MAX_TRY = 6
+_PHOTO_CACHE: dict[str, tuple] = {}
 
 def fetch_all():
     items, page, seen = [], 1, set()
@@ -68,44 +72,57 @@ def fetch_all():
 def fname(u):
     return (u or "").rsplit("/", 1)[-1]
 
-def find_image(it):
-    """Return (url, source) for the listing's OWN photo: display_image, else images[0].url."""
+def candidate_images(it):
+    """The listing's OWN photos in priority order: display_image first, then its own gallery."""
+    out = []
     disp = it.get("display_image")
-    if isinstance(disp, str) and disp.startswith("http"):
-        return disp, "display_image"
+    if isinstance(disp, str) and disp.startswith("http"): out.append(disp)
     for im in (it.get("images") or []):
-        if isinstance(im, dict) and isinstance(im.get("url"), str) and im["url"].startswith("http"):
-            return im["url"], "images[0].url"
-    return None, None
+        u = im.get("url") if isinstance(im, dict) else None
+        if isinstance(u, str) and u.startswith("http") and u not in out: out.append(u)
+    return out[:MAX_TRY]
 
 def fit_whole(im):
-    """Return a 4:3 image showing the whole photo; leftover space is a blurred copy of the photo."""
+    """Return a 4:3 image showing the whole photo (scaled up if small); leftover space is a blurred copy."""
     w, h = im.size
     if abs((w / h) - (TW / TH)) < 0.03:
         return ImageOps.fit(im, (TW, TH), Image.LANCZOS)
     bg = ImageOps.fit(im, (TW // 8, TH // 8), Image.BILINEAR).filter(ImageFilter.GaussianBlur(3)).resize((TW, TH), Image.BILINEAR)
-    fg = im.copy(); fg.thumbnail((TW, TH), Image.LANCZOS)
+    fg = ImageOps.contain(im, (TW, TH), Image.LANCZOS)
     bg.paste(fg, ((TW - fg.width) // 2, (TH - fg.height) // 2))
     return bg
 
-def photo_bytes(session, url):
-    if url in _PHOTO_CACHE: return _PHOTO_CACHE[url]
-    data = None
+def load_image(session, url):
+    r = session.get(url, headers={"User-Agent": HEADERS["User-Agent"], "Referer": HEADERS["Referer"]}, timeout=30)
+    r.raise_for_status()
+    im = Image.open(io.BytesIO(r.content))
     try:
-        r = session.get(url, headers={"User-Agent": HEADERS["User-Agent"], "Referer": HEADERS["Referer"]}, timeout=30)
-        r.raise_for_status()
-        im = Image.open(io.BytesIO(r.content))
-        try:
-            im = ImageOps.exif_transpose(im)
-        except Exception as e:
-            print("rotation check failed", url, e, file=sys.stderr)
-        im = im.convert("RGB")
-        out = fit_whole(im)
-        buf = io.BytesIO(); out.save(buf, "JPEG", quality=85); data = buf.getvalue()
+        im = ImageOps.exif_transpose(im)
     except Exception as e:
-        print("photo failed", url, e, file=sys.stderr)
-    _PHOTO_CACHE[url] = data
-    return data
+        print("rotation check failed", url, e, file=sys.stderr)
+    return im.convert("RGB")
+
+def photo_bytes(session, urls):
+    """Return (jpeg_bytes, url_used, (w, h)) using the first large image among the listing's own photos."""
+    key = urls[0]
+    if key in _PHOTO_CACHE: return _PHOTO_CACHE[key]
+    best, best_url = None, None
+    for u in urls:
+        try:
+            im = load_image(session, u)
+        except Exception as e:
+            print("photo failed", u, e, file=sys.stderr); continue
+        if best is None or im.width * im.height > best.width * best.height:
+            best, best_url = im, u
+        if im.width >= MIN_W and im.height >= MIN_H:
+            best, best_url = im, u
+            break
+    res = (None, None, None)
+    if best is not None:
+        buf = io.BytesIO(); fit_whole(best).save(buf, "JPEG", quality=85)
+        res = (buf.getvalue(), best_url, best.size)
+    _PHOTO_CACHE[key] = res
+    return res
 
 def money(v):
     return f"${v:,.0f}"
@@ -144,15 +161,14 @@ def prep(items):
             title = re.sub(r"\s+", " ", " ".join(str(x) for x in (it.get("year"), nm(it, "unit_make", "name"), nm(it, "unit_model", "name")) if x)).strip()
         if re.search(r"dock|trailer", title, re.I): continue
         stock = str(it.get("stock_number") or "")
-        img, src = find_image(it)
-        imgs = [i.get("url") for i in (it.get("images") or []) if isinstance(i, dict)]
+        cands = candidate_images(it)
         ptxt, pval = price_of(it)
         rows.append(dict(loc=loc, cond=cond, cat=cat, title=title, stock=stock, price=ptxt, msrp=msrp_of(it, pval),
-                         img=img, src=src, n_images=len(imgs), first_file=fname(imgs[0]) if imgs else None,
+                         cands=cands, n_images=len(it.get("images") or []),
                          sort=pval or (it.get("price_msrp") or 0)))
     return rows
 
-def build(rows, base, cond, sess):
+def build(rows, base, cond, sess, used):
     """Write one PDF per board. Returns list of file names."""
     sub = [r for r in rows if r["cond"] == cond]
     if not sub: return []
@@ -198,7 +214,9 @@ def build(rows, base, cond, sess):
             c.setLineWidth(1.5)
             c.setStrokeColor(colors.lightgrey); c.setFillColor(colors.white)
             c.roundRect(x, y - ch, cw, ch, 4 * s, fill=1)
-            data = photo_bytes(sess, r["img"]) if r["img"] else None
+            data, url_used, size_px = photo_bytes(sess, r["cands"]) if r["cands"] else (None, None, None)
+            used.append({"stock": r["stock"], "title": r["title"], "file": fname(url_used), "used_gallery_pos": (r["cands"].index(url_used) if url_used in r["cands"] else None),
+                         "px": list(size_px) if size_px else None, "n_images": r["n_images"]})
             px, py = x + 4 * s, y - 4 * s - PH
             if data:
                 c.drawImage(ImageReader(io.BytesIO(data)), px, py, pw, PH)
@@ -230,17 +248,18 @@ def build(rows, base, cond, sess):
 if __name__ == "__main__":
     items = fetch_all()
     rows = prep(items)
-    urls = [r["img"] for r in rows if r["img"]]
-    print(f"{len(items)} raw / {len(rows)} on boards; {len(urls)} with photo URL; {len(set(urls))} distinct photo URLs; "
+    print(f"{len(items)} raw / {len(rows)} on boards; {sum(1 for r in rows if r['cands'])} with photos; "
           f"{sum(1 for r in rows if r['msrp'])} with MSRP; logo={os.path.basename(LOGO)}")
     os.makedirs(OUTDIR, exist_ok=True)
     if not rows: sys.exit("No rows - not overwriting existing boards")
-    with open(DEBUG, "w") as fh:
-        json.dump([{"stock": r["stock"], "title": r["title"], "src": r["src"], "file": fname(r["img"]),
-                    "n_images": r["n_images"], "first_file": r["first_file"]} for r in rows], fh, separators=(",", ":"))
     for old in glob.glob(os.path.join(OUTDIR, "*.pdf")) + glob.glob(os.path.join(OUTDIR, "debug_images.json")):
         os.remove(old)
     sess = requests.Session()
+    used = []
     for cond, base in (("New", "BTM_NEW"), ("Pre-owned", "BTM_PRE-OWNED")):
-        out = build(rows, base, cond, sess)
+        out = build(rows, base, cond, sess, used)
         print(f"{cond}: {len([r for r in rows if r['cond'] == cond])} boats -> {len(out)} board(s): {', '.join(out)}")
+    with open(DEBUG, "w") as fh:
+        json.dump(used, fh, separators=(",", ":"))
+    small = [u for u in used if u["px"] and (u["px"][0] < MIN_W or u["px"][1] < MIN_H)]
+    print(f"{len(small)} boats only have a small photo:", ", ".join(f"{u['stock']}({u['px'][0]}x{u['px'][1]})" for u in small))
