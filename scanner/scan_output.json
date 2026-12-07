@@ -2035,13 +2035,13 @@
       "new": 17,
       "used": 37,
       "category": {
+        "Fishing": 1,
+        "Bowrider": 39,
+        "Yacht": 1,
+        "Performance": 1,
         "Pontoon / Tritoon": 3,
         "Wakeboard / Ski": 7,
-        "Yacht": 1,
-        "Bowrider": 39,
-        "Performance": 1,
-        "Cruiser / Cabin": 2,
-        "Fishing": 1
+        "Cruiser / Cabin": 2
       },
       "brand": {
         "Carver": 1,
@@ -2762,17 +2762,17 @@
     "formula-boats-mo": {
       "name": "Formula Boats of Missouri",
       "isOwn": false,
-      "total": 32,
-      "new": 17,
+      "total": 31,
+      "new": 16,
       "used": 15,
       "category": {
         "Center Console": 1,
         "Cruiser / Cabin": 2,
-        "Bowrider": 27,
+        "Bowrider": 26,
         "Other": 2
       },
       "brand": {
-        "Formula": 28,
+        "Formula": 27,
         "Regal": 2,
         "Cobalt": 1,
         "Chaparral": 1
@@ -2845,7 +2845,7 @@
       ],
       "priceLow": 69995,
       "priceHigh": 914454,
-      "priceQuality": "partial-50pct"
+      "priceQuality": "partial-52pct"
     },
     "performance-marine": {
       "name": "Performance Marine Watersports",
@@ -3032,341 +3032,12 @@
       "total": 74,
       "new": 25,
       "used": 49,
-      "category": {
-        "Pontoon / Tritoon": 30,
-        "Wakeboard / Ski": 1,
-        "Cruiser / Cabin": 1,
-        "Bowrider": 22,
-        "Power": 1,
-        "Other": 19
-      },
-      "brand": {
-        "South": 3,
-        "Southbay": 4,
-        "Chaparral": 8,
-        "Cobalt": 1,
-        "Manitou": 1,
-        "Bennington": 3,
-        "Sylvan": 18,
-        "Formula": 4,
-        "Crownline": 4,
-        "Regal": 6,
-        "Monterey": 2,
-        "Sea Ray": 5,
-        "Baja": 1,
-        "MasterCraft": 1,
-        "JC": 1,
-        "Crest": 1,
-        "Four Winns": 3,
-        "Ebbtide": 1,
-        "Lowe": 2,
-        "Misty Harbor": 1,
-        "Rinker": 1,
-        "Hurricane": 1,
-        "Thompson": 1,
-        "Harris-Kayot": 1
-      },
-      "prices": [
-        [
-          299900,
-          "new"
-        ],
-        [
-          179900,
-          "new"
-        ],
-        [
-          179900,
-          "new"
-        ],
-        [
-          169900,
-          "used"
-        ],
-        [
-          159900,
-          "used"
-        ],
-        [
-          149900,
-          "used"
-        ],
-        [
-          149900,
-          "used"
-        ],
-        [
-          139900,
-          "new"
-        ],
-        [
-          139900,
-          "new"
-        ],
-        [
-          114900,
-          "new"
-        ],
-        [
-          114900,
-          "new"
-        ],
-        [
-          109900,
-          "new"
-        ],
-        [
-          107900,
-          "new"
-        ],
-        [
-          99900,
-          "used"
-        ],
-        [
-          95900,
-          "used"
-        ],
-        [
-          89900,
-          "new"
-        ],
-        [
-          83900,
-          "new"
-        ],
-        [
-          83900,
-          "new"
-        ],
-        [
-          83900,
-          "new"
-        ],
-        [
-          83900,
-          "new"
-        ],
-        [
-          79900,
-          "used"
-        ],
-        [
-          79900,
-          "new"
-        ],
-        [
-          79900,
-          "used"
-        ],
-        [
-          76900,
-          "new"
-        ],
-        [
-          76900,
-          "new"
-        ],
-        [
-          75900,
-          "new"
-        ],
-        [
-          75900,
-          "used"
-        ],
-        [
-          73900,
-          "new"
-        ],
-        [
-          69900,
-          "new"
-        ],
-        [
-          69900,
-          "new"
-        ],
-        [
-          69900,
-          "new"
-        ],
-        [
-          65900,
-          "used"
-        ],
-        [
-          65900,
-          "new"
-        ],
-        [
-          59900,
-          "used"
-        ],
-        [
-          59900,
-          "used"
-        ],
-        [
-          55900,
-          "used"
-        ],
-        [
-          55900,
-          "used"
-        ],
-        [
-          49900,
-          "new"
-        ],
-        [
-          49900,
-          "new"
-        ],
-        [
-          49900,
-          "used"
-        ],
-        [
-          49900,
-          "used"
-        ],
-        [
-          47900,
-          "used"
-        ],
-        [
-          47900,
-          "used"
-        ],
-        [
-          45900,
-          "used"
-        ],
-        [
-          45900,
-          "used"
-        ],
-        [
-          45900,
-          "used"
-        ],
-        [
-          42900,
-          "used"
-        ],
-        [
-          39900,
-          "used"
-        ],
-        [
-          39900,
-          "used"
-        ],
-        [
-          35900,
-          "used"
-        ],
-        [
-          29900,
-          "used"
-        ],
-        [
-          29900,
-          "used"
-        ],
-        [
-          29900,
-          "used"
-        ],
-        [
-          25900,
-          "used"
-        ],
-        [
-          25900,
-          "used"
-        ],
-        [
-          25900,
-          "used"
-        ],
-        [
-          25900,
-          "used"
-        ],
-        [
-          23900,
-          "used"
-        ],
-        [
-          23900,
-          "used"
-        ],
-        [
-          23900,
-          "used"
-        ],
-        [
-          23900,
-          "used"
-        ],
-        [
-          22900,
-          "used"
-        ],
-        [
-          19900,
-          "used"
-        ],
-        [
-          19900,
-          "used"
-        ],
-        [
-          19900,
-          "used"
-        ],
-        [
-          19900,
-          "used"
-        ],
-        [
-          19900,
-          "used"
-        ],
-        [
-          17900,
-          "used"
-        ],
-        [
-          16900,
-          "used"
-        ],
-        [
-          14900,
-          "used"
-        ],
-        [
-          14900,
-          "used"
-        ],
-        [
-          13900,
-          "used"
-        ],
-        [
-          9999,
-          "used"
-        ],
-        [
-          9900,
-          "used"
-        ]
-      ],
-      "priceLow": 9900,
-      "priceHigh": 299900,
-      "priceQuality": "full"
+      "category": {},
+      "brand": {},
+      "prices": [],
+      "priceLow": 0,
+      "priceHigh": 0,
+      "priceQuality": "range-only"
     },
     "stateamind": {
       "name": "Stateamind Water Sports",
@@ -3982,15 +3653,15 @@
     "martys-marine": {
       "name": "Marty's Marine",
       "isOwn": false,
-      "total": 42,
-      "new": 41,
+      "total": 43,
+      "new": 42,
       "used": 1,
       "category": {
-        "Pontoon / Tritoon": 41,
+        "Pontoon / Tritoon": 42,
         "Bowrider": 1
       },
       "brand": {
-        "Barletta": 40,
+        "Barletta": 41,
         "PlayCraft": 1,
         "Chaparral": 1
       },
@@ -4069,6 +3740,10 @@
         ],
         [
           156889,
+          "new"
+        ],
+        [
+          156754,
           "new"
         ],
         [
@@ -4803,6 +4478,11 @@
       "priceQuality": "partial-79pct"
     }
   },
-  "failures": [],
+  "failures": [
+    [
+      "heartland-marine",
+      "scrape() returned total <= 0"
+    ]
+  ],
   "confirmed": {}
 }
