@@ -11,6 +11,7 @@ Output (boards/), each file is one 24 in wide x 72 in tall board:
 Layout: 4 cards across. Boats flow in one continuous grid, ordered by category and then price (high to low).
 Each photo box is 4:3 and shows the WHOLE listing photo (nothing cropped). If a photo is not 4:3, the
 leftover space is filled with a blurred copy of the same photo, so there are no grey or white bars.
+Photos are turned upright using their embedded rotation (EXIF) tag, so phone photos are not sideways.
 Boards for a condition are balanced so each has about the same number of boats, and the rows are spaced
 to fill each board top to bottom.
 Photo rule: the listing's own `display_image`; else the first entry of its own `images` list.
@@ -93,7 +94,12 @@ def photo_bytes(session, url):
     try:
         r = session.get(url, headers={"User-Agent": HEADERS["User-Agent"], "Referer": HEADERS["Referer"]}, timeout=30)
         r.raise_for_status()
-        im = Image.open(io.BytesIO(r.content)).convert("RGB")
+        im = Image.open(io.BytesIO(r.content))
+        try:
+            im = ImageOps.exif_transpose(im)
+        except Exception as e:
+            print("rotation check failed", url, e, file=sys.stderr)
+        im = im.convert("RGB")
         out = fit_whole(im)
         buf = io.BytesIO(); out.save(buf, "JPEG", quality=85); data = buf.getvalue()
     except Exception as e:
