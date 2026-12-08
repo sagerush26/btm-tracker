@@ -1,24 +1,24 @@
 {
-  "lastUpdated": "2026-12-07T17:44:17.987635+00:00",
+  "lastUpdated": "2026-12-08T17:20:21.149753+00:00",
   "dealers": [
     {
       "id": "big-thunder-marine",
       "name": "Big Thunder Marine",
       "isOwn": true,
-      "totalBoats": 206,
+      "totalBoats": 207,
       "newBoats": 111,
-      "usedBoats": 95,
+      "usedBoats": 96,
       "avgPriceNew": 324580.39,
-      "avgPriceUsed": 178304.8,
+      "avgPriceUsed": 177592.25,
       "byCondition": {
         "New": 111,
-        "Used": 95
+        "Used": 96
       },
       "byCategory": {
         "Pontoon / Tritoon": 43,
         "Wakeboard / Ski": 53,
         "Center Console": 37,
-        "Cruiser / Cabin": 23,
+        "Cruiser / Cabin": 24,
         "Bowrider": 21,
         "Performance": 13,
         "Yacht": 4,
@@ -43,7 +43,7 @@
         "AMP": 1,
         "Donzi": 6,
         "Cobalt": 4,
-        "Formula": 6,
+        "Formula": 7,
         "Regal": 2,
         "Midnight Express": 1,
         "Anthem": 2,
@@ -87,17 +87,17 @@
       "id": "marinemax",
       "name": "MarineMax",
       "isOwn": false,
-      "totalBoats": 53,
-      "newBoats": 29,
+      "totalBoats": 56,
+      "newBoats": 32,
       "usedBoats": 24,
-      "avgPriceNew": 461475.14,
+      "avgPriceNew": 429797.09,
       "avgPriceUsed": 404494.33,
       "byCondition": {
-        "New": 29,
+        "New": 32,
         "Used": 24
       },
       "byCategory": {
-        "Pontoon / Tritoon": 10,
+        "Pontoon / Tritoon": 13,
         "Fishing": 5,
         "Performance": 7,
         "Cruiser / Cabin": 15,
@@ -108,7 +108,7 @@
         "Bowrider": 2
       },
       "byBrand": {
-        "Harris": 10,
+        "Harris": 13,
         "Boston Whaler": 4,
         "Sea Ray": 24,
         "Sunseeker": 1,
@@ -190,19 +190,19 @@
       "id": "kellys-port",
       "name": "Kelly's Port",
       "isOwn": false,
-      "totalBoats": 103,
-      "newBoats": 60,
+      "totalBoats": 105,
+      "newBoats": 62,
       "usedBoats": 43,
       "avgPriceNew": 307675.28,
-      "avgPriceUsed": 303057.02,
+      "avgPriceUsed": 300192.91,
       "byCondition": {
-        "New": 60,
+        "New": 62,
         "Used": 43
       },
       "byCategory": {
         "Bowrider": 31,
         "Pontoon / Tritoon": 48,
-        "Cruiser / Cabin": 11,
+        "Cruiser / Cabin": 13,
         "Wakeboard / Ski": 13
       },
       "byBrand": {
@@ -213,7 +213,7 @@
         "Cobalt": 3,
         "Cruisers Yachts": 2,
         "MasterCraft": 1,
-        "Tiara Yachts": 2,
+        "Tiara Yachts": 4,
         "Sea Ray": 1,
         "Crownline": 1,
         "Prestige": 1
@@ -235,13 +235,13 @@
         "Used": 37
       },
       "byCategory": {
-        "Fishing": 1,
-        "Bowrider": 39,
+        "Wakeboard / Ski": 7,
         "Yacht": 1,
         "Performance": 1,
+        "Fishing": 1,
+        "Cruiser / Cabin": 2,
         "Pontoon / Tritoon": 3,
-        "Wakeboard / Ski": 7,
-        "Cruiser / Cabin": 2
+        "Bowrider": 39
       },
       "byBrand": {
         "Carver": 1,
@@ -395,23 +395,23 @@
       "id": "performance-marine",
       "name": "Performance Marine Watersports",
       "isOwn": false,
-      "totalBoats": 47,
-      "newBoats": 23,
+      "totalBoats": 46,
+      "newBoats": 22,
       "usedBoats": 24,
-      "avgPriceNew": 202170.3,
+      "avgPriceNew": 208232.42,
       "avgPriceUsed": 168656.67,
       "byCondition": {
-        "New": 23,
+        "New": 22,
         "Used": 24
       },
       "byCategory": {
         "Wakeboard / Ski": 39,
-        "Pontoon / Tritoon": 6,
+        "Pontoon / Tritoon": 5,
         "Other": 2
       },
       "byBrand": {
         "MasterCraft": 29,
-        "Crest": 3,
+        "Crest": 2,
         "Balise": 3,
         "Supra": 7,
         "Cobalt": 2,
@@ -534,21 +534,21 @@
       "id": "martys-marine",
       "name": "Marty's Marine",
       "isOwn": false,
-      "totalBoats": 43,
-      "newBoats": 42,
+      "totalBoats": 44,
+      "newBoats": 43,
       "usedBoats": 1,
-      "avgPriceNew": 154963.02,
+      "avgPriceNew": 155797.56,
       "avgPriceUsed": 68500.0,
       "byCondition": {
-        "New": 42,
+        "New": 43,
         "Used": 1
       },
       "byCategory": {
-        "Pontoon / Tritoon": 42,
+        "Pontoon / Tritoon": 43,
         "Bowrider": 1
       },
       "byBrand": {
-        "Barletta": 41,
+        "Barletta": 42,
         "PlayCraft": 1,
         "Chaparral": 1
       },
@@ -649,18 +649,18 @@
     }
   ],
   "marketTotals": {
-    "totalBoats": 1193,
-    "newBoats": 602,
-    "usedBoats": 588,
+    "totalBoats": 1199,
+    "newBoats": 607,
+    "usedBoats": 589,
     "byCondition": {
-      "New": 602,
-      "Used": 588
+      "New": 607,
+      "Used": 589
     },
     "byCategory": {
-      "Pontoon / Tritoon": 269,
+      "Pontoon / Tritoon": 272,
       "Wakeboard / Ski": 166,
       "Center Console": 94,
-      "Cruiser / Cabin": 86,
+      "Cruiser / Cabin": 89,
       "Bowrider": 228,
       "Performance": 94,
       "Yacht": 29,
@@ -673,10 +673,10 @@
       "Bennington": 55,
       "Godfrey": 52,
       "Four Winns": 51,
+      "Formula": 46,
       "Cobalt": 45,
-      "Formula": 45,
       "MasterCraft": 45,
-      "Barletta": 42,
+      "Barletta": 43,
       "Sea Ray": 41,
       "Regal": 39,
       "Yamaha": 30,
@@ -694,9 +694,9 @@
       "Alumacraft": 16,
       "Cigarette": 15,
       "SunCatcher": 15,
+      "Harris": 14,
       "Axis": 14,
       "MB Sports": 13,
-      "Harris": 11,
       "Axopar": 11,
       "Skater": 10,
       "Yamaha Marine": 10,
@@ -717,15 +717,16 @@
       "Rinker": 5,
       "Beneteau": 5,
       "Outerlimits": 4,
-      "Crest": 4,
       "Boston Whaler": 4,
       "Performance Powerboats": 4,
       "Wellcraft": 4,
+      "Tiara Yachts": 4,
       "HCB": 4,
       "Robalo": 4,
       "PlayCraft": 4,
       "Montara": 3,
       "Evotti": 3,
+      "Crest": 3,
       "Princecraft": 3,
       "Aviara": 3,
       "Ranger": 3,
@@ -744,7 +745,6 @@
       "Statement": 2,
       "Mercury Marine": 2,
       "Baja": 2,
-      "Tiara Yachts": 2,
       "Manitou": 2,
       "Black Thunder Powerboats": 2,
       "Avalon": 2,
@@ -810,6 +810,6 @@
     "byLength": {},
     "byPropulsion": {}
   },
-  "scanId": "scan-20261207",
-  "date": "2026-12-07"
+  "scanId": "scan-20261208",
+  "date": "2026-12-08"
 }

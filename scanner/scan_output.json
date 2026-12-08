@@ -3,14 +3,14 @@
     "big-thunder-marine": {
       "name": "Big Thunder Marine",
       "isOwn": true,
-      "total": 206,
+      "total": 207,
       "new": 111,
-      "used": 95,
+      "used": 96,
       "category": {
         "Pontoon / Tritoon": 43,
         "Wakeboard / Ski": 53,
         "Center Console": 37,
-        "Cruiser / Cabin": 23,
+        "Cruiser / Cabin": 24,
         "Bowrider": 21,
         "Performance": 13,
         "Yacht": 4,
@@ -35,7 +35,7 @@
         "Amp": 1,
         "Donzi": 6,
         "Cobalt": 4,
-        "Formula": 6,
+        "Formula": 7,
         "Regal": 2,
         "Midnight Express": 1,
         "Anthem": 2,
@@ -574,6 +574,10 @@
           "used"
         ],
         [
+          109900,
+          "used"
+        ],
+        [
           106995,
           "new"
         ],
@@ -881,11 +885,11 @@
     "marinemax": {
       "name": "MarineMax",
       "isOwn": false,
-      "total": 53,
-      "new": 29,
+      "total": 56,
+      "new": 32,
       "used": 24,
       "category": {
-        "Pontoon / Tritoon": 10,
+        "Pontoon / Tritoon": 13,
         "Fishing": 5,
         "Performance": 7,
         "Cruiser / Cabin": 15,
@@ -896,7 +900,7 @@
         "Bowrider": 2
       },
       "brand": {
-        "Harris": 10,
+        "Harris": 13,
         "Boston Whaler": 4,
         "Sea Ray": 24,
         "Sunseeker": 1,
@@ -910,6 +914,18 @@
         "Ocean Alexander": 1
       },
       "prices": [
+        [
+          130139,
+          "new"
+        ],
+        [
+          124856,
+          "new"
+        ],
+        [
+          115733,
+          "new"
+        ],
         [
           321994,
           "new"
@@ -1620,13 +1636,13 @@
     "kellys-port": {
       "name": "Kelly's Port",
       "isOwn": false,
-      "total": 103,
-      "new": 60,
+      "total": 105,
+      "new": 62,
       "used": 43,
       "category": {
         "Bowrider": 31,
         "Pontoon / Tritoon": 48,
-        "Cruiser / Cabin": 11,
+        "Cruiser / Cabin": 13,
         "Wakeboard / Ski": 13
       },
       "brand": {
@@ -1637,7 +1653,7 @@
         "Cobalt Boats": 3,
         "Cruisers Yachts": 2,
         "MasterCraft": 1,
-        "Tiara Yachts": 2,
+        "Tiara Yachts": 4,
         "Sea Ray": 1,
         "Crownline": 1,
         "Prestige": 1
@@ -2022,11 +2038,15 @@
         [
           279000,
           "used"
+        ],
+        [
+          179900,
+          "used"
         ]
       ],
       "priceLow": 44900,
       "priceHigh": 1619900,
-      "priceQuality": "partial-92pct"
+      "priceQuality": "partial-91pct"
     },
     "village-marina": {
       "name": "Village Marina & Yacht Club",
@@ -2035,13 +2055,13 @@
       "new": 17,
       "used": 37,
       "category": {
-        "Fishing": 1,
-        "Bowrider": 39,
+        "Wakeboard / Ski": 7,
         "Yacht": 1,
         "Performance": 1,
+        "Fishing": 1,
+        "Cruiser / Cabin": 2,
         "Pontoon / Tritoon": 3,
-        "Wakeboard / Ski": 7,
-        "Cruiser / Cabin": 2
+        "Bowrider": 39
       },
       "brand": {
         "Carver": 1,
@@ -2850,17 +2870,17 @@
     "performance-marine": {
       "name": "Performance Marine Watersports",
       "isOwn": false,
-      "total": 47,
-      "new": 23,
+      "total": 46,
+      "new": 22,
       "used": 24,
       "category": {
         "Wakeboard / Ski": 39,
-        "Pontoon / Tritoon": 6,
+        "Pontoon / Tritoon": 5,
         "Other": 2
       },
       "brand": {
         "Mastercraft": 29,
-        "Crest": 3,
+        "Crest": 2,
         "Balise": 3,
         "Supra": 7,
         "Cobalt": 2,
@@ -2927,10 +2947,6 @@
         ],
         [
           114973,
-          "new"
-        ],
-        [
-          86990,
           "new"
         ],
         [
@@ -3024,7 +3040,7 @@
       ],
       "priceLow": 54990,
       "priceHigh": 435990,
-      "priceQuality": "partial-81pct"
+      "priceQuality": "partial-80pct"
     },
     "heartland-marine": {
       "name": "Heartland Marine",
@@ -3653,15 +3669,15 @@
     "martys-marine": {
       "name": "Marty's Marine",
       "isOwn": false,
-      "total": 43,
-      "new": 42,
+      "total": 44,
+      "new": 43,
       "used": 1,
       "category": {
-        "Pontoon / Tritoon": 42,
+        "Pontoon / Tritoon": 43,
         "Bowrider": 1
       },
       "brand": {
-        "Barletta": 41,
+        "Barletta": 42,
         "PlayCraft": 1,
         "Chaparral": 1
       },
@@ -3700,6 +3716,10 @@
         ],
         [
           198511,
+          "new"
+        ],
+        [
+          190848,
           "new"
         ],
         [
