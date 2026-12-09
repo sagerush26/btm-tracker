@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T17:20:21.149753+00:00",
+  "lastUpdated": "2026-12-09T19:33:10.462550+00:00",
   "dealers": [
     {
       "id": "big-thunder-marine",
@@ -87,14 +87,14 @@
       "id": "marinemax",
       "name": "MarineMax",
       "isOwn": false,
-      "totalBoats": 56,
+      "totalBoats": 55,
       "newBoats": 32,
-      "usedBoats": 24,
+      "usedBoats": 23,
       "avgPriceNew": 429797.09,
-      "avgPriceUsed": 404494.33,
+      "avgPriceUsed": 406868.0,
       "byCondition": {
         "New": 32,
-        "Used": 24
+        "Used": 23
       },
       "byCategory": {
         "Pontoon / Tritoon": 13,
@@ -102,7 +102,7 @@
         "Performance": 7,
         "Cruiser / Cabin": 15,
         "Center Console": 1,
-        "Yacht": 11,
+        "Yacht": 10,
         "Other": 1,
         "Wakeboard / Ski": 1,
         "Bowrider": 2
@@ -110,7 +110,7 @@
       "byBrand": {
         "Harris": 13,
         "Boston Whaler": 4,
-        "Sea Ray": 24,
+        "Sea Ray": 23,
         "Sunseeker": 1,
         "Regal": 1,
         "Chaparral": 1,
@@ -235,13 +235,13 @@
         "Used": 37
       },
       "byCategory": {
-        "Wakeboard / Ski": 7,
-        "Yacht": 1,
         "Performance": 1,
         "Fishing": 1,
+        "Bowrider": 39,
         "Cruiser / Cabin": 2,
         "Pontoon / Tritoon": 3,
-        "Bowrider": 39
+        "Yacht": 1,
+        "Wakeboard / Ski": 7
       },
       "byBrand": {
         "Carver": 1,
@@ -326,21 +326,21 @@
       "id": "premier-advantage",
       "name": "Premier Advantage Marine",
       "isOwn": false,
-      "totalBoats": 73,
-      "newBoats": 11,
-      "usedBoats": 62,
-      "avgPriceNew": 99813.18,
-      "avgPriceUsed": 46536.6,
+      "totalBoats": 71,
+      "newBoats": 10,
+      "usedBoats": 61,
+      "avgPriceNew": 94395.0,
+      "avgPriceUsed": 47438.12,
       "byCondition": {
-        "New": 11,
-        "Used": 62
+        "New": 10,
+        "Used": 61
       },
       "byCategory": {
         "Pontoon / Tritoon": 4,
         "Wakeboard / Ski": 5,
         "Center Console": 3,
         "Cruiser / Cabin": 6,
-        "Bowrider": 39,
+        "Bowrider": 37,
         "Performance": 0,
         "Yacht": 0,
         "Fishing": 16,
@@ -349,7 +349,7 @@
       },
       "byBrand": {
         "Fountain": 1,
-        "Four Winns": 33,
+        "Four Winns": 32,
         "Sea Ray": 2,
         "Regal": 1,
         "Chaparral": 5,
@@ -395,29 +395,28 @@
       "id": "performance-marine",
       "name": "Performance Marine Watersports",
       "isOwn": false,
-      "totalBoats": 46,
-      "newBoats": 22,
+      "totalBoats": 48,
+      "newBoats": 24,
       "usedBoats": 24,
-      "avgPriceNew": 208232.42,
-      "avgPriceUsed": 168656.67,
+      "avgPriceNew": 209319.41,
+      "avgPriceUsed": 162411.05,
       "byCondition": {
-        "New": 22,
+        "New": 24,
         "Used": 24
       },
       "byCategory": {
+        "Pontoon / Tritoon": 7,
         "Wakeboard / Ski": 39,
-        "Pontoon / Tritoon": 5,
         "Other": 2
       },
       "byBrand": {
-        "MasterCraft": 29,
-        "Crest": 2,
         "Balise": 3,
+        "MasterCraft": 30,
+        "Crest": 4,
         "Supra": 7,
         "Cobalt": 2,
         "Moomba": 1,
-        "Nautique": 1,
-        "Tige": 1
+        "Nautique": 1
       },
       "byLength": {},
       "byPropulsion": {}
@@ -489,7 +488,7 @@
       "newBoats": 57,
       "usedBoats": 41,
       "avgPriceNew": 200244.73,
-      "avgPriceUsed": 96223.81,
+      "avgPriceUsed": 94247.62,
       "byCondition": {
         "New": 57,
         "Used": 41
@@ -649,21 +648,21 @@
     }
   ],
   "marketTotals": {
-    "totalBoats": 1199,
-    "newBoats": 607,
-    "usedBoats": 589,
+    "totalBoats": 1198,
+    "newBoats": 608,
+    "usedBoats": 587,
     "byCondition": {
-      "New": 607,
-      "Used": 589
+      "New": 608,
+      "Used": 587
     },
     "byCategory": {
-      "Pontoon / Tritoon": 272,
+      "Pontoon / Tritoon": 274,
       "Wakeboard / Ski": 166,
       "Center Console": 94,
       "Cruiser / Cabin": 89,
-      "Bowrider": 228,
+      "Bowrider": 226,
       "Performance": 94,
-      "Yacht": 29,
+      "Yacht": 28,
       "Fishing": 68,
       "Power": 12,
       "Other": 73
@@ -672,17 +671,17 @@
       "Chaparral": 57,
       "Bennington": 55,
       "Godfrey": 52,
-      "Four Winns": 51,
+      "Four Winns": 50,
       "Formula": 46,
+      "MasterCraft": 46,
       "Cobalt": 45,
-      "MasterCraft": 45,
       "Barletta": 43,
-      "Sea Ray": 41,
+      "Sea Ray": 40,
       "Regal": 39,
       "Yamaha": 30,
       "Viaggio": 27,
       "Crownline": 26,
-      "Tige": 25,
+      "Tige": 24,
       "Premier": 24,
       "Fountain": 20,
       "MTI": 20,
@@ -713,6 +712,7 @@
       "Grady-White": 6,
       "AMP": 5,
       "ATX": 5,
+      "Crest": 5,
       "Sea-Doo": 5,
       "Rinker": 5,
       "Beneteau": 5,
@@ -726,7 +726,6 @@
       "PlayCraft": 4,
       "Montara": 3,
       "Evotti": 3,
-      "Crest": 3,
       "Princecraft": 3,
       "Aviara": 3,
       "Ranger": 3,
@@ -810,6 +809,6 @@
     "byLength": {},
     "byPropulsion": {}
   },
-  "scanId": "scan-20261208",
-  "date": "2026-12-08"
+  "scanId": "scan-20261209",
+  "date": "2026-12-09"
 }
