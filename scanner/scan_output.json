@@ -3,12 +3,12 @@
     "big-thunder-marine": {
       "name": "Big Thunder Marine",
       "isOwn": true,
-      "total": 207,
-      "new": 111,
+      "total": 208,
+      "new": 112,
       "used": 96,
       "category": {
         "Pontoon / Tritoon": 43,
-        "Wakeboard / Ski": 53,
+        "Wakeboard / Ski": 54,
         "Center Console": 37,
         "Cruiser / Cabin": 24,
         "Bowrider": 21,
@@ -31,7 +31,7 @@
         "YOT": 2,
         "Opus": 2,
         "Schaefer": 1,
-        "Tige": 21,
+        "Tige": 22,
         "Amp": 1,
         "Donzi": 6,
         "Cobalt": 4,
@@ -167,6 +167,10 @@
         ],
         [
           457957,
+          "new"
+        ],
+        [
+          454874,
           "new"
         ],
         [
@@ -885,13 +889,13 @@
     "marinemax": {
       "name": "MarineMax",
       "isOwn": false,
-      "total": 55,
-      "new": 32,
+      "total": 54,
+      "new": 31,
       "used": 23,
       "category": {
         "Pontoon / Tritoon": 13,
         "Fishing": 5,
-        "Performance": 7,
+        "Performance": 6,
         "Cruiser / Cabin": 15,
         "Center Console": 1,
         "Yacht": 10,
@@ -902,7 +906,7 @@
       "brand": {
         "Harris": 13,
         "Boston Whaler": 4,
-        "Sea Ray": 23,
+        "Sea Ray": 22,
         "Sunseeker": 1,
         "Regal": 1,
         "Chaparral": 1,
@@ -1067,10 +1071,6 @@
           "new"
         ],
         [
-          922918,
-          "new"
-        ],
-        [
           395401,
           "new"
         ],
@@ -1142,33 +1142,33 @@
     "performance-boat-center": {
       "name": "Performance Boat Center",
       "isOwn": false,
-      "total": 110,
-      "new": 10,
-      "used": 98,
+      "total": 115,
+      "new": 13,
+      "used": 100,
       "category": {
         "Fishing": 1,
         "Other": 43,
         "Bowrider": 8,
-        "Center Console": 32,
-        "Performance": 20,
+        "Center Console": 36,
+        "Performance": 21,
         "Power": 2,
         "Cruiser / Cabin": 4
       },
       "brand": {
         "Skater": 10,
-        "Sunsation Powerboats": 17,
+        "Sunsation Powerboats": 20,
         "MTI": 20,
         "Outerlimits": 3,
         "IRON": 2,
         "Performance Powerboats": 4,
+        "Nor-Tech": 2,
         "Regal": 1,
         "Ford": 1,
         "Interceptor": 1,
         "Cigarette": 12,
         "Monterey": 2,
         "Concept": 1,
-        "Nor-Tech": 1,
-        "Fountain": 6,
+        "Fountain": 7,
         "Crownline": 1,
         "Bennington": 2,
         "MasterCraft": 1,
@@ -1199,10 +1199,6 @@
         [
           749950,
           "used"
-        ],
-        [
-          399950,
-          "new"
         ],
         [
           899950,
@@ -1270,6 +1266,10 @@
         ],
         [
           459950,
+          "used"
+        ],
+        [
+          799950,
           "used"
         ],
         [
@@ -1405,10 +1405,6 @@
           "used"
         ],
         [
-          1699980,
-          "used"
-        ],
-        [
           1595000,
           "used"
         ],
@@ -1458,10 +1454,6 @@
         ],
         [
           359950,
-          "used"
-        ],
-        [
-          749950,
           "used"
         ],
         [
@@ -1526,6 +1518,10 @@
         ],
         [
           239950,
+          "used"
+        ],
+        [
+          359950,
           "used"
         ],
         [
@@ -1627,16 +1623,16 @@
       ],
       "priceLow": 22500,
       "priceHigh": 2249950,
-      "priceQuality": "full"
+      "priceQuality": "partial-93pct"
     },
     "kellys-port": {
       "name": "Kelly's Port",
       "isOwn": false,
-      "total": 105,
+      "total": 104,
       "new": 62,
-      "used": 43,
+      "used": 42,
       "category": {
-        "Bowrider": 31,
+        "Bowrider": 30,
         "Pontoon / Tritoon": 48,
         "Cruiser / Cabin": 13,
         "Wakeboard / Ski": 13
@@ -1646,7 +1642,7 @@
         "Bennington": 48,
         "Grady-White": 6,
         "Nautique": 12,
-        "Cobalt Boats": 3,
+        "Cobalt Boats": 2,
         "Cruisers Yachts": 2,
         "MasterCraft": 1,
         "Tiara Yachts": 4,
@@ -1793,10 +1789,6 @@
         ],
         [
           139900,
-          "used"
-        ],
-        [
-          99000,
           "used"
         ],
         [
@@ -2051,13 +2043,13 @@
       "new": 17,
       "used": 37,
       "category": {
-        "Performance": 1,
+        "Wakeboard / Ski": 7,
         "Fishing": 1,
-        "Bowrider": 39,
-        "Cruiser / Cabin": 2,
-        "Pontoon / Tritoon": 3,
         "Yacht": 1,
-        "Wakeboard / Ski": 7
+        "Performance": 1,
+        "Cruiser / Cabin": 2,
+        "Bowrider": 39,
+        "Pontoon / Tritoon": 3
       },
       "brand": {
         "Carver": 1,
@@ -2597,11 +2589,11 @@
     "premier-advantage": {
       "name": "Premier Advantage Marine",
       "isOwn": false,
-      "total": 71,
+      "total": 72,
       "new": 10,
-      "used": 61,
+      "used": 62,
       "category": {
-        "Pontoon / Tritoon": 4,
+        "Pontoon / Tritoon": 5,
         "Wakeboard / Ski": 5,
         "Center Console": 3,
         "Cruiser / Cabin": 6,
@@ -2691,6 +2683,10 @@
           "used"
         ],
         [
+          19900,
+          "used"
+        ],
+        [
           44900,
           "used"
         ],
@@ -2765,22 +2761,22 @@
       ],
       "priceLow": 9900,
       "priceHigh": 239995,
-      "priceQuality": "partial-48pct"
+      "priceQuality": "partial-49pct"
     },
     "formula-boats-mo": {
       "name": "Formula Boats of Missouri",
       "isOwn": false,
-      "total": 31,
-      "new": 16,
+      "total": 32,
+      "new": 17,
       "used": 15,
       "category": {
         "Center Console": 1,
         "Cruiser / Cabin": 2,
-        "Bowrider": 26,
+        "Bowrider": 27,
         "Other": 2
       },
       "brand": {
-        "Formula": 27,
+        "Formula": 28,
         "Regal": 2,
         "Cobalt": 1,
         "Chaparral": 1
@@ -2853,7 +2849,7 @@
       ],
       "priceLow": 69995,
       "priceHigh": 914454,
-      "priceQuality": "partial-52pct"
+      "priceQuality": "partial-50pct"
     },
     "performance-marine": {
       "name": "Performance Marine Watersports",
@@ -2867,9 +2863,9 @@
         "Other": 2
       },
       "brand": {
-        "Balise": 3,
+        "Balise": 2,
         "Mastercraft": 30,
-        "Crest": 4,
+        "Crest": 5,
         "Supra": 7,
         "Cobalt": 2,
         "Moomba": 1,
@@ -2929,6 +2925,10 @@
           "new"
         ],
         [
+          113115,
+          "new"
+        ],
+        [
           96507,
           "new"
         ],
@@ -2958,10 +2958,6 @@
         ],
         [
           168846,
-          "new"
-        ],
-        [
-          165680,
           "new"
         ],
         [
@@ -3869,8 +3865,8 @@
     "surdyke-yamaha": {
       "name": "Surdyke Yamaha & Marina",
       "isOwn": false,
-      "total": 114,
-      "new": 77,
+      "total": 113,
+      "new": 76,
       "used": 37,
       "category": {
         "Pontoon / Tritoon": 18,
@@ -3880,7 +3876,7 @@
         "Bowrider": 28,
         "Performance": 6,
         "Yacht": 1,
-        "Fishing": 23,
+        "Fishing": 22,
         "Power": 1,
         "Other": 9
       },
@@ -3908,7 +3904,6 @@
         "Rinker": 1,
         "FORMULA": 1,
         "PLAYCRAFT": 1,
-        "Ranger Boats": 1,
         "Fountain": 1,
         "Tracker\u00ae Boats": 2,
         "Sea Ray": 1
@@ -4237,10 +4232,6 @@
         [
           22999,
           "used"
-        ],
-        [
-          33000,
-          "new"
         ],
         [
           46999,
