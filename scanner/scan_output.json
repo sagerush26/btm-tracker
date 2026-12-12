@@ -4,14 +4,14 @@
       "name": "Big Thunder Marine",
       "isOwn": true,
       "total": 208,
-      "new": 112,
-      "used": 96,
+      "new": 111,
+      "used": 97,
       "category": {
         "Pontoon / Tritoon": 43,
         "Wakeboard / Ski": 54,
         "Center Console": 37,
-        "Cruiser / Cabin": 23,
-        "Bowrider": 22,
+        "Cruiser / Cabin": 22,
+        "Bowrider": 23,
         "Performance": 13,
         "Yacht": 4,
         "Fishing": 0,
@@ -25,7 +25,7 @@
         "Invictus": 8,
         "Pirelli": 1,
         "Chris Craft": 6,
-        "Monterey": 16,
+        "Monterey": 15,
         "Sea Ray": 8,
         "Jeanneau": 1,
         "YOT": 2,
@@ -67,6 +67,7 @@
         "Chaparral": 2,
         "Correct Craft": 1,
         "SEA DOO": 4,
+        "Aviara": 1,
         "CYPRESS CAY": 1,
         "Crownline": 1,
         "Bennington": 1
@@ -809,10 +810,6 @@
           "used"
         ],
         [
-          529900,
-          "new"
-        ],
-        [
           421878,
           "new"
         ],
@@ -891,12 +888,252 @@
       "total": 54,
       "new": 31,
       "used": 23,
-      "category": {},
-      "brand": {},
-      "prices": [],
-      "priceLow": 0,
-      "priceHigh": 0,
-      "priceQuality": "range-only"
+      "category": {
+        "Pontoon / Tritoon": 13,
+        "Fishing": 5,
+        "Performance": 6,
+        "Cruiser / Cabin": 15,
+        "Center Console": 1,
+        "Yacht": 10,
+        "Other": 1,
+        "Wakeboard / Ski": 1,
+        "Bowrider": 2
+      },
+      "brand": {
+        "Harris": 13,
+        "Boston Whaler": 4,
+        "Sea Ray": 22,
+        "Sunseeker": 1,
+        "Regal": 1,
+        "Chaparral": 1,
+        "Aviara": 3,
+        "Nautique": 1,
+        "Cruisers Yachts": 5,
+        "Saxdor": 1,
+        "Azimut": 1,
+        "Ocean Alexander": 1
+      },
+      "prices": [
+        [
+          130139,
+          "new"
+        ],
+        [
+          124856,
+          "new"
+        ],
+        [
+          115733,
+          "new"
+        ],
+        [
+          321994,
+          "new"
+        ],
+        [
+          110465,
+          "new"
+        ],
+        [
+          217806,
+          "new"
+        ],
+        [
+          144900,
+          "used"
+        ],
+        [
+          215995,
+          "new"
+        ],
+        [
+          219558,
+          "new"
+        ],
+        [
+          213443,
+          "new"
+        ],
+        [
+          95341,
+          "new"
+        ],
+        [
+          434053,
+          "new"
+        ],
+        [
+          208762,
+          "new"
+        ],
+        [
+          91567,
+          "new"
+        ],
+        [
+          83879,
+          "new"
+        ],
+        [
+          64522,
+          "new"
+        ],
+        [
+          199900,
+          "used"
+        ],
+        [
+          149900,
+          "used"
+        ],
+        [
+          64900,
+          "used"
+        ],
+        [
+          39900,
+          "used"
+        ],
+        [
+          1499999,
+          "used"
+        ],
+        [
+          149900,
+          "used"
+        ],
+        [
+          531006,
+          "new"
+        ],
+        [
+          249900,
+          "used"
+        ],
+        [
+          189900,
+          "used"
+        ],
+        [
+          598379,
+          "used"
+        ],
+        [
+          149900,
+          "used"
+        ],
+        [
+          200906,
+          "new"
+        ],
+        [
+          97900,
+          "used"
+        ],
+        [
+          57900,
+          "used"
+        ],
+        [
+          289000,
+          "used"
+        ],
+        [
+          299900,
+          "used"
+        ],
+        [
+          679000,
+          "used"
+        ],
+        [
+          134900,
+          "used"
+        ],
+        [
+          422256,
+          "new"
+        ],
+        [
+          1283611,
+          "new"
+        ],
+        [
+          189900,
+          "used"
+        ],
+        [
+          583181,
+          "new"
+        ],
+        [
+          395401,
+          "new"
+        ],
+        [
+          1999900,
+          "used"
+        ],
+        [
+          1390926,
+          "new"
+        ],
+        [
+          745000,
+          "used"
+        ],
+        [
+          549000,
+          "used"
+        ],
+        [
+          267123,
+          "new"
+        ],
+        [
+          110441,
+          "new"
+        ],
+        [
+          1177488,
+          "new"
+        ],
+        [
+          665783,
+          "new"
+        ],
+        [
+          265899,
+          "new"
+        ],
+        [
+          188771,
+          "new"
+        ],
+        [
+          1056154,
+          "new"
+        ],
+        [
+          524900,
+          "used"
+        ],
+        [
+          809000,
+          "new"
+        ],
+        [
+          353186,
+          "used"
+        ],
+        [
+          834530,
+          "new"
+        ]
+      ],
+      "priceLow": 39900,
+      "priceHigh": 1999900,
+      "priceQuality": "full"
     },
     "performance-boat-center": {
       "name": "Performance Boat Center",
@@ -1802,13 +2039,13 @@
       "new": 17,
       "used": 37,
       "category": {
-        "Bowrider": 39,
-        "Cruiser / Cabin": 2,
         "Pontoon / Tritoon": 3,
-        "Yacht": 1,
-        "Wakeboard / Ski": 7,
         "Performance": 1,
-        "Fishing": 1
+        "Bowrider": 39,
+        "Wakeboard / Ski": 7,
+        "Yacht": 1,
+        "Fishing": 1,
+        "Cruiser / Cabin": 2
       },
       "brand": {
         "Carver": 1,
@@ -2525,17 +2762,17 @@
     "formula-boats-mo": {
       "name": "Formula Boats of Missouri",
       "isOwn": false,
-      "total": 31,
-      "new": 16,
+      "total": 32,
+      "new": 17,
       "used": 15,
       "category": {
         "Center Console": 1,
         "Cruiser / Cabin": 2,
-        "Bowrider": 26,
+        "Bowrider": 27,
         "Other": 2
       },
       "brand": {
-        "Formula": 27,
+        "Formula": 28,
         "Regal": 2,
         "Cobalt": 1,
         "Chaparral": 1
@@ -2608,7 +2845,7 @@
       ],
       "priceLow": 69995,
       "priceHigh": 914454,
-      "priceQuality": "partial-52pct"
+      "priceQuality": "partial-50pct"
     },
     "performance-marine": {
       "name": "Performance Marine Watersports",
@@ -3624,7 +3861,7 @@
       "new": 77,
       "used": 37,
       "category": {
-        "Pontoon / Tritoon": 18,
+        "Pontoon / Tritoon": 19,
         "Wakeboard / Ski": 1,
         "Center Console": 11,
         "Cruiser / Cabin": 16,
@@ -3633,7 +3870,7 @@
         "Yacht": 1,
         "Fishing": 22,
         "Power": 1,
-        "Other": 10
+        "Other": 9
       },
       "brand": {
         "Yamaha Marine": 10,
@@ -3642,8 +3879,8 @@
         "Yamaha Boats": 18,
         "Scarab": 6,
         "Sun Tracker": 1,
-        "SunCatcher/G3": 17,
-        "G3": 16,
+        "SunCatcher/G3": 1,
+        "G3": 32,
         "Sundance": 1,
         "Axopar": 11,
         "Landa": 1,
@@ -4256,10 +4493,6 @@
     }
   },
   "failures": [
-    [
-      "marinemax",
-      "Traceback (most recent call last):\n  File \"/home/runner/work/btm-tracker/btm-tracker/scanner/run_scan.py\", line 82, in run_one\n    result = mod.scrape()\n             ^^^^^^^^^^^^\n  File \"/home/runner/work/btm-tracker/btm-tracker/scanner/dealers/marinemax.py\", line 198, in scrape\n    all_products = _fetch_all_products(session)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/btm-tracker/btm-tracker/scanner/dealers/marinemax.py\", line 145, in _fetch_all_products\n    products = _fetch_from(session, url)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/btm-tracker/btm-tracker/scanner/dealers/marinemax.py\", line 165, in _fetch_from\n    resp.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.marinemax.com/collections/all/products.json?limit=250&page=1\n"
-    ],
     [
       "heartland-marine",
       "scrape() returned total <= 0"

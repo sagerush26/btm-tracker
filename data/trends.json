@@ -1,9 +1,9 @@
 {
   "soldByCategory": {
-    "Cruiser / Cabin": 54,
+    "Cruiser / Cabin": 55,
     "Bowrider": 121,
     "Performance": 117,
-    "Other": 105,
+    "Other": 106,
     "Center Console": 28,
     "Pontoon / Tritoon": 260,
     "Wakeboard / Ski": 53,
@@ -14,7 +14,7 @@
   "soldByPriceBand": {},
   "soldByLengthBand": {},
   "soldByCondition": {
-    "New": 3737,
+    "New": 3738,
     "Used": 2468
   },
   "soldByBrand": {
@@ -44,7 +44,7 @@
     "Wellcraft": 8,
     "Lowe": 2,
     "Cigarette": 3,
-    "Monterey": 3,
+    "Monterey": 4,
     "Four Winns": 2,
     "JC Tritoon": 3,
     "Volvo Penta": 1,
@@ -77,7 +77,8 @@
     "Beneteau": 1,
     "Crest": 1,
     "Balise": 1,
-    "Ranger": 1
+    "Ranger": 1,
+    "SunCatcher/G3": 16
   },
   "soldByDealer": {
     "Kelly's Port": 101,
@@ -97,15 +98,15 @@
     "Surdyke Yamaha & Marina": 349
   },
   "addedByCategory": {
-    "Cruiser / Cabin": 233,
-    "Bowrider": 890,
-    "Performance": 106,
-    "Wakeboard / Ski": 287,
-    "Pontoon / Tritoon": 828,
-    "Center Console": 133,
-    "Other": 188,
-    "Yacht": 18,
-    "Fishing": 207,
+    "Cruiser / Cabin": 248,
+    "Bowrider": 894,
+    "Performance": 112,
+    "Wakeboard / Ski": 288,
+    "Pontoon / Tritoon": 842,
+    "Center Console": 134,
+    "Other": 189,
+    "Yacht": 28,
+    "Fishing": 212,
     "Power": 25
   },
   "inventoryTrend": [
@@ -846,6 +847,12 @@
       "totalMarket": 1202,
       "btm": 208,
       "competitors": 994
+    },
+    {
+      "date": "2026-12-12",
+      "totalMarket": 1203,
+      "btm": 208,
+      "competitors": 995
     }
   ],
   "priceTrend": [
@@ -1483,6 +1490,11 @@
       "date": "2026-12-11",
       "marketAvg": 217899.77,
       "btmAvg": 256615.78
+    },
+    {
+      "date": "2026-12-12",
+      "marketAvg": 217741.46,
+      "btmAvg": 255256.15
     }
   ],
   "recentlySold": [
@@ -1991,16 +2003,6 @@
     {
       "date": "2026-11-17",
       "scanId": "scan-20261117",
-      "dealer": "Kelly's Port",
-      "competitorId": "kellys-port",
-      "count": 2,
-      "previousTotal": 100,
-      "newTotal": 102,
-      "detail": "Inventory increased by 2 (was 100, now 102). New: 57, Used: 45. Reflects the normal one-day change since the prior scan on 2026-11-16."
-    },
-    {
-      "date": "2026-11-17",
-      "scanId": "scan-20261117",
       "dealer": "Heartland Marine",
       "competitorId": "heartland-marine",
       "count": 1,
@@ -2487,6 +2489,16 @@
       "previousTotal": 113,
       "newTotal": 114,
       "detail": "Inventory increased by 1 (was 113, now 114). New: 77, Used: 37. Reflects the normal one-day change since the prior scan on 2026-12-10."
+    },
+    {
+      "date": "2026-12-12",
+      "scanId": "scan-20261212",
+      "dealer": "Formula Boats of Missouri",
+      "competitorId": "formula-boats-mo",
+      "count": 1,
+      "previousTotal": 31,
+      "newTotal": 32,
+      "detail": "Inventory increased by 1 (was 31, now 32). New: 17, Used: 15. Reflects the normal one-day change since the prior scan on 2026-12-11."
     }
   ],
   "insights": [
@@ -4442,19 +4454,24 @@
       "date": "2026-12-11",
       "type": "data_quality",
       "text": "Nightly scan completed 2026-12-11 (scan-20261211). 2 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: heartland-marine, marinemax."
+    },
+    {
+      "date": "2026-12-12",
+      "type": "data_quality",
+      "text": "Nightly scan completed 2026-12-12 (scan-20261212). 1 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: heartland-marine."
     }
   ],
   "summary": {
-    "date": "2026-12-11",
-    "scanId": "scan-20261211",
-    "marketTotal": 1202,
-    "credibleChangesCount": 4,
+    "date": "2026-12-12",
+    "scanId": "scan-20261212",
+    "marketTotal": 1203,
+    "credibleChangesCount": 1,
     "soldCount": 1895,
-    "addedCount": 1133
+    "addedCount": 1134
   },
   "addedByDealer": {
     "Big Thunder Marine": 95,
-    "Formula Boats of Missouri": 46,
+    "Formula Boats of Missouri": 47,
     "Performance Marine Watersports": 32,
     "Marty's Marine": 127,
     "Iguana Marine Group": 72,
@@ -4470,22 +4487,22 @@
     "All About Boats": 11
   },
   "addedByCondition": {
-    "New": 3352,
-    "Used": 2402
+    "New": 3353,
+    "Used": 2403
   },
   "addedByBrand": {
-    "Aviara": 5,
+    "Aviara": 9,
     "Sunsation Powerboats": 9,
-    "Formula": 84,
+    "Formula": 85,
     "MasterCraft": 68,
-    "Nautique": 90,
+    "Nautique": 91,
     "Bennington": 365,
     "Grady-White": 52,
     "Crownline": 65,
-    "Regal": 223,
+    "Regal": 224,
     "Cobalt": 161,
     "Tiara Yachts": 21,
-    "Sea Ray": 73,
+    "Sea Ray": 95,
     "Cruiser": 5,
     "Prestige": 7,
     "Yamaha": 93,
@@ -4502,7 +4519,7 @@
     "Godrey": 2,
     "Axopar": 33,
     "Beneteau": 18,
-    "G3": 65,
+    "G3": 81,
     "Scarab": 36,
     "SunCatcher": 51,
     "Ranger": 5,
@@ -4516,14 +4533,14 @@
     "Tahoe\u00ae": 3,
     "Tracker\u00ae": 4,
     "Bayliner": 5,
-    "Harris": 14,
-    "Chaparral": 61,
+    "Harris": 27,
+    "Chaparral": 62,
     "Premier": 11,
     "Tige": 30,
     "Viaggio": 35,
     "Performance Powerboats": 3,
     "Donzi": 9,
-    "Boston Whaler": 4,
+    "Boston Whaler": 8,
     "Nautical Racing Group": 2,
     "MTI": 8,
     "OPUS": 2,
@@ -4558,7 +4575,7 @@
     "Sun Tracker": 3,
     "Carver": 2,
     "Outerlimits": 2,
-    "Sunseeker": 1,
+    "Sunseeker": 2,
     "Axis": 6,
     "Malilbu": 2,
     "Nauttique": 1,
@@ -4576,7 +4593,7 @@
     "Thompson": 1,
     "Harris-Kayot": 1,
     "Cruiser Yachts": 1,
-    "Cruisers Yachts": 5,
+    "Cruisers Yachts": 10,
     "Yamaha Marine": 10,
     "Suncatcher": 1,
     "Landa": 1,
@@ -4592,7 +4609,7 @@
     "Schaefer Yachts": 1,
     "Caymas": 1,
     "HCB": 1,
-    "Ocean Alexander": 1,
+    "Ocean Alexander": 2,
     "Dutch American": 2,
     "Pirelli": 1,
     "Chris-Craft": 6,
@@ -4614,6 +4631,8 @@
     "Correct Craft": 1,
     "Cypress Cay": 1,
     "Mercury": 1,
-    "SunCatcher/G3": 17
+    "SunCatcher/G3": 17,
+    "Saxdor": 1,
+    "Azimut": 1
   }
 }
