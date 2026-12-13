@@ -2040,10 +2040,10 @@
       "used": 37,
       "category": {
         "Pontoon / Tritoon": 3,
-        "Performance": 1,
-        "Bowrider": 39,
         "Wakeboard / Ski": 7,
         "Yacht": 1,
+        "Performance": 1,
+        "Bowrider": 39,
         "Fishing": 1,
         "Cruiser / Cabin": 2
       },
@@ -2854,13 +2854,13 @@
       "new": 24,
       "used": 22,
       "category": {
-        "Pontoon / Tritoon": 7,
-        "Wakeboard / Ski": 38,
+        "Pontoon / Tritoon": 6,
+        "Wakeboard / Ski": 39,
         "Other": 1
       },
       "brand": {
-        "Balise": 2,
-        "Mastercraft": 30,
+        "Balise": 1,
+        "Mastercraft": 31,
         "Crest": 5,
         "Supra": 6,
         "Cobalt": 1,
@@ -2953,10 +2953,6 @@
           "new"
         ],
         [
-          168846,
-          "new"
-        ],
-        [
           435990,
           "used"
         ],
@@ -3027,7 +3023,7 @@
       ],
       "priceLow": 49990,
       "priceHigh": 435990,
-      "priceQuality": "partial-85pct"
+      "priceQuality": "partial-83pct"
     },
     "heartland-marine": {
       "name": "Heartland Marine",
@@ -3942,7 +3938,7 @@
           "new"
         ],
         [
-          29999,
+          24999,
           "used"
         ],
         [

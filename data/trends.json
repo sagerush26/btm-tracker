@@ -5,7 +5,7 @@
     "Performance": 117,
     "Other": 106,
     "Center Console": 28,
-    "Pontoon / Tritoon": 260,
+    "Pontoon / Tritoon": 261,
     "Wakeboard / Ski": 53,
     "Fishing": 54,
     "Yacht": 16,
@@ -76,7 +76,7 @@
     "Grady-White": 1,
     "Beneteau": 1,
     "Crest": 1,
-    "Balise": 1,
+    "Balise": 2,
     "Ranger": 1,
     "SunCatcher/G3": 16
   },
@@ -101,7 +101,7 @@
     "Cruiser / Cabin": 248,
     "Bowrider": 894,
     "Performance": 112,
-    "Wakeboard / Ski": 288,
+    "Wakeboard / Ski": 289,
     "Pontoon / Tritoon": 842,
     "Center Console": 134,
     "Other": 189,
@@ -853,6 +853,12 @@
       "totalMarket": 1203,
       "btm": 208,
       "competitors": 995
+    },
+    {
+      "date": "2026-12-13",
+      "totalMarket": 1203,
+      "btm": 208,
+      "competitors": 995
     }
   ],
   "priceTrend": [
@@ -1494,6 +1500,11 @@
     {
       "date": "2026-12-12",
       "marketAvg": 217741.46,
+      "btmAvg": 255256.15
+    },
+    {
+      "date": "2026-12-13",
+      "marketAvg": 217757.2,
       "btmAvg": 255256.15
     }
   ],
@@ -4459,13 +4470,18 @@
       "date": "2026-12-12",
       "type": "data_quality",
       "text": "Nightly scan completed 2026-12-12 (scan-20261212). 1 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: heartland-marine."
+    },
+    {
+      "date": "2026-12-13",
+      "type": "data_quality",
+      "text": "Nightly scan completed 2026-12-13 (scan-20261213). 1 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: heartland-marine."
     }
   ],
   "summary": {
-    "date": "2026-12-12",
-    "scanId": "scan-20261212",
+    "date": "2026-12-13",
+    "scanId": "scan-20261213",
     "marketTotal": 1203,
-    "credibleChangesCount": 1,
+    "credibleChangesCount": 0,
     "soldCount": 1895,
     "addedCount": 1134
   },
@@ -4494,7 +4510,7 @@
     "Aviara": 9,
     "Sunsation Powerboats": 9,
     "Formula": 85,
-    "MasterCraft": 68,
+    "MasterCraft": 69,
     "Nautique": 91,
     "Bennington": 365,
     "Grady-White": 52,

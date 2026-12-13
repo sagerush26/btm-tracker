@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T21:11:36.266569+00:00",
+  "lastUpdated": "2026-12-13T20:31:37.727212+00:00",
   "dealers": [
     {
       "id": "big-thunder-marine",
@@ -236,10 +236,10 @@
       },
       "byCategory": {
         "Pontoon / Tritoon": 3,
-        "Performance": 1,
-        "Bowrider": 39,
         "Wakeboard / Ski": 7,
         "Yacht": 1,
+        "Performance": 1,
+        "Bowrider": 39,
         "Fishing": 1,
         "Cruiser / Cabin": 2
       },
@@ -398,20 +398,20 @@
       "totalBoats": 46,
       "newBoats": 24,
       "usedBoats": 22,
-      "avgPriceNew": 206930.09,
+      "avgPriceNew": 208743.62,
       "avgPriceUsed": 165460.59,
       "byCondition": {
         "New": 24,
         "Used": 22
       },
       "byCategory": {
-        "Pontoon / Tritoon": 7,
-        "Wakeboard / Ski": 38,
+        "Pontoon / Tritoon": 6,
+        "Wakeboard / Ski": 39,
         "Other": 1
       },
       "byBrand": {
-        "Balise": 2,
-        "MasterCraft": 30,
+        "Balise": 1,
+        "MasterCraft": 31,
         "Crest": 5,
         "Supra": 6,
         "Cobalt": 1,
@@ -562,7 +562,7 @@
       "newBoats": 77,
       "usedBoats": 37,
       "avgPriceNew": 134751.15,
-      "avgPriceUsed": 33008.81,
+      "avgPriceUsed": 32869.92,
       "byCondition": {
         "New": 77,
         "Used": 37
@@ -656,8 +656,8 @@
       "Used": 588
     },
     "byCategory": {
-      "Pontoon / Tritoon": 277,
-      "Wakeboard / Ski": 166,
+      "Pontoon / Tritoon": 276,
+      "Wakeboard / Ski": 167,
       "Center Console": 97,
       "Cruiser / Cabin": 87,
       "Bowrider": 228,
@@ -673,7 +673,7 @@
       "Godfrey": 52,
       "Four Winns": 49,
       "Formula": 47,
-      "MasterCraft": 46,
+      "MasterCraft": 47,
       "Barletta": 44,
       "Cobalt": 43,
       "Sea Ray": 39,
@@ -747,7 +747,6 @@
       "Black Thunder Powerboats": 2,
       "Avalon": 2,
       "Caymas": 2,
-      "Balise": 2,
       "Lowe": 2,
       "Sun Tracker": 2,
       "Sea": 2,
@@ -791,6 +790,7 @@
       "Crowline": 1,
       "Chapparal": 1,
       "Schaefer Yachts DBA": 1,
+      "Balise": 1,
       "Schaefer Yachts": 1,
       "NauticStar": 1,
       "Stingray": 1,
@@ -809,6 +809,6 @@
     "byLength": {},
     "byPropulsion": {}
   },
-  "scanId": "scan-20261212",
-  "date": "2026-12-12"
+  "scanId": "scan-20261213",
+  "date": "2026-12-13"
 }
