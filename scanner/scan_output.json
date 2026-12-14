@@ -3,16 +3,16 @@
     "big-thunder-marine": {
       "name": "Big Thunder Marine",
       "isOwn": true,
-      "total": 208,
+      "total": 209,
       "new": 111,
-      "used": 97,
+      "used": 98,
       "category": {
         "Pontoon / Tritoon": 43,
         "Wakeboard / Ski": 54,
         "Center Console": 37,
         "Cruiser / Cabin": 22,
         "Bowrider": 23,
-        "Performance": 13,
+        "Performance": 14,
         "Yacht": 4,
         "Fishing": 0,
         "Power": 7,
@@ -43,6 +43,7 @@
         "Dock & Jetski Dock": 1,
         "Concept": 1,
         "Navan": 1,
+        "Aviara": 1,
         "Capoforte": 6,
         "Deep Impact": 1,
         "Glasstream": 1,
@@ -51,6 +52,7 @@
         "MB Sports": 12,
         "MasterCraft": 10,
         "Outerlimits": 1,
+        "Mercury Racing": 1,
         "ATX": 5,
         "Evotti": 3,
         "Viaggio": 27,
@@ -67,7 +69,6 @@
         "Chaparral": 2,
         "Correct Craft": 1,
         "SEA DOO": 4,
-        "Aviara": 1,
         "CYPRESS CAY": 1,
         "Crownline": 1,
         "Bennington": 1
@@ -330,6 +331,10 @@
           "used"
         ],
         [
+          239900,
+          "used"
+        ],
+        [
           238996,
           "used"
         ],
@@ -419,6 +424,10 @@
         ],
         [
           169990,
+          "used"
+        ],
+        [
+          168500,
           "used"
         ],
         [
@@ -885,16 +894,16 @@
     "marinemax": {
       "name": "MarineMax",
       "isOwn": false,
-      "total": 54,
+      "total": 53,
       "new": 31,
-      "used": 23,
+      "used": 22,
       "category": {
         "Pontoon / Tritoon": 13,
         "Fishing": 5,
         "Performance": 6,
         "Cruiser / Cabin": 15,
         "Center Console": 1,
-        "Yacht": 10,
+        "Yacht": 9,
         "Other": 1,
         "Wakeboard / Ski": 1,
         "Bowrider": 2
@@ -910,7 +919,6 @@
         "Nautique": 1,
         "Cruisers Yachts": 5,
         "Saxdor": 1,
-        "Azimut": 1,
         "Ocean Alexander": 1
       },
       "prices": [
@@ -1071,10 +1079,6 @@
           "new"
         ],
         [
-          1999900,
-          "used"
-        ],
-        [
           1390926,
           "new"
         ],
@@ -1132,7 +1136,7 @@
         ]
       ],
       "priceLow": 39900,
-      "priceHigh": 1999900,
+      "priceHigh": 1499999,
       "priceQuality": "full"
     },
     "performance-boat-center": {
@@ -2039,13 +2043,13 @@
       "new": 17,
       "used": 37,
       "category": {
-        "Pontoon / Tritoon": 3,
+        "Cruiser / Cabin": 2,
+        "Performance": 1,
         "Wakeboard / Ski": 7,
         "Yacht": 1,
-        "Performance": 1,
-        "Bowrider": 39,
         "Fishing": 1,
-        "Cruiser / Cabin": 2
+        "Pontoon / Tritoon": 3,
+        "Bowrider": 39
       },
       "brand": {
         "Carver": 1,
@@ -2224,11 +2228,11 @@
     "iguana-marine": {
       "name": "Iguana Marine Group",
       "isOwn": false,
-      "total": 98,
-      "new": 65,
+      "total": 99,
+      "new": 66,
       "used": 33,
       "category": {
-        "Pontoon / Tritoon": 33,
+        "Pontoon / Tritoon": 34,
         "Wakeboard / Ski": 22,
         "Center Console": 5,
         "Cruiser / Cabin": 4,
@@ -2248,6 +2252,7 @@
         "HCB": 3,
         "Supra": 1,
         "Black Thunder Powerboats": 1,
+        "Godrey": 1,
         "Malibu": 14,
         "Bennington": 1,
         "Ikon Boats": 1,
@@ -2580,7 +2585,7 @@
       ],
       "priceLow": 14872,
       "priceHigh": 1875000,
-      "priceQuality": "partial-79pct"
+      "priceQuality": "partial-78pct"
     },
     "premier-advantage": {
       "name": "Premier Advantage Marine",
@@ -2762,17 +2767,17 @@
     "formula-boats-mo": {
       "name": "Formula Boats of Missouri",
       "isOwn": false,
-      "total": 32,
-      "new": 17,
+      "total": 31,
+      "new": 16,
       "used": 15,
       "category": {
         "Center Console": 1,
         "Cruiser / Cabin": 2,
-        "Bowrider": 27,
+        "Bowrider": 26,
         "Other": 2
       },
       "brand": {
-        "Formula": 28,
+        "Formula": 27,
         "Regal": 2,
         "Cobalt": 1,
         "Chaparral": 1
@@ -2845,7 +2850,7 @@
       ],
       "priceLow": 69995,
       "priceHigh": 914454,
-      "priceQuality": "partial-50pct"
+      "priceQuality": "partial-52pct"
     },
     "performance-marine": {
       "name": "Performance Marine Watersports",
@@ -3041,12 +3046,12 @@
     "stateamind": {
       "name": "Stateamind Water Sports",
       "isOwn": false,
-      "total": 50,
-      "new": 35,
+      "total": 51,
+      "new": 36,
       "used": 15,
       "category": {
         "Wakeboard / Ski": 11,
-        "Pontoon / Tritoon": 26,
+        "Pontoon / Tritoon": 27,
         "Bowrider": 6,
         "Fishing": 3,
         "Yacht": 4
@@ -3057,6 +3062,7 @@
         "Coach Pontoons": 1,
         "Supra": 1,
         "Black Thunder Powerboats": 1,
+        "Godrey": 1,
         "Malibu": 5,
         "Bennington": 1,
         "Ikon Boats": 1,
@@ -3214,7 +3220,7 @@
       ],
       "priceLow": 14872,
       "priceHigh": 693705,
-      "priceQuality": "partial-70pct"
+      "priceQuality": "partial-69pct"
     },
     "premier-54": {
       "name": "Premier 54 Motorsports",
@@ -4226,6 +4232,10 @@
           "new"
         ],
         [
+          78499,
+          "new"
+        ],
+        [
           22999,
           "used"
         ],
@@ -4316,6 +4326,10 @@
         [
           14499,
           "used"
+        ],
+        [
+          77399,
+          "new"
         ],
         [
           41999,

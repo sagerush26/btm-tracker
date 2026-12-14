@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-13T20:31:37.727212+00:00",
+  "lastUpdated": "2026-12-14T23:44:54.069155+00:00",
   "dealers": [
     {
       "id": "big-thunder-marine",
       "name": "Big Thunder Marine",
       "isOwn": true,
-      "totalBoats": 208,
+      "totalBoats": 209,
       "newBoats": 111,
-      "usedBoats": 97,
+      "usedBoats": 98,
       "avgPriceNew": 323865.86,
-      "avgPriceUsed": 180214.29,
+      "avgPriceUsed": 180703.8,
       "byCondition": {
         "New": 111,
-        "Used": 97
+        "Used": 98
       },
       "byCategory": {
         "Pontoon / Tritoon": 43,
@@ -20,7 +20,7 @@
         "Center Console": 37,
         "Cruiser / Cabin": 22,
         "Bowrider": 23,
-        "Performance": 13,
+        "Performance": 14,
         "Yacht": 4,
         "Fishing": 0,
         "Power": 7,
@@ -51,6 +51,7 @@
         "Dock & Jetski Dock": 1,
         "Concept": 1,
         "Navan": 1,
+        "Aviara": 1,
         "Capoforte": 6,
         "Deep Impact": 1,
         "Glasstream": 1,
@@ -59,6 +60,7 @@
         "MB Sports": 12,
         "MasterCraft": 10,
         "Outerlimits": 1,
+        "Mercury Racing": 1,
         "ATX": 5,
         "Evotti": 3,
         "Viaggio": 27,
@@ -75,7 +77,6 @@
         "Chaparral": 2,
         "Correct Craft": 1,
         "Sea-Doo": 4,
-        "Aviara": 1,
         "Cypress Cay": 1,
         "Crownline": 1,
         "Bennington": 1
@@ -87,14 +88,14 @@
       "id": "marinemax",
       "name": "MarineMax",
       "isOwn": false,
-      "totalBoats": 54,
+      "totalBoats": 53,
       "newBoats": 31,
-      "usedBoats": 23,
+      "usedBoats": 22,
       "avgPriceNew": 413889.97,
-      "avgPriceUsed": 406868.0,
+      "avgPriceUsed": 334457.45,
       "byCondition": {
         "New": 31,
-        "Used": 23
+        "Used": 22
       },
       "byCategory": {
         "Pontoon / Tritoon": 13,
@@ -102,7 +103,7 @@
         "Performance": 6,
         "Cruiser / Cabin": 15,
         "Center Console": 1,
-        "Yacht": 10,
+        "Yacht": 9,
         "Other": 1,
         "Wakeboard / Ski": 1,
         "Bowrider": 2
@@ -118,7 +119,6 @@
         "Nautique": 1,
         "Cruisers Yachts": 5,
         "Saxdor": 1,
-        "Azimut": 1,
         "Ocean Alexander": 1
       },
       "byLength": {},
@@ -235,13 +235,13 @@
         "Used": 37
       },
       "byCategory": {
-        "Pontoon / Tritoon": 3,
+        "Cruiser / Cabin": 2,
+        "Performance": 1,
         "Wakeboard / Ski": 7,
         "Yacht": 1,
-        "Performance": 1,
-        "Bowrider": 39,
         "Fishing": 1,
-        "Cruiser / Cabin": 2
+        "Pontoon / Tritoon": 3,
+        "Bowrider": 39
       },
       "byBrand": {
         "Carver": 1,
@@ -270,17 +270,17 @@
       "id": "iguana-marine",
       "name": "Iguana Marine Group",
       "isOwn": false,
-      "totalBoats": 98,
-      "newBoats": 65,
+      "totalBoats": 99,
+      "newBoats": 66,
       "usedBoats": 33,
       "avgPriceNew": 220228.09,
       "avgPriceUsed": 107537.19,
       "byCondition": {
-        "New": 65,
+        "New": 66,
         "Used": 33
       },
       "byCategory": {
-        "Pontoon / Tritoon": 33,
+        "Pontoon / Tritoon": 34,
         "Wakeboard / Ski": 22,
         "Center Console": 5,
         "Cruiser / Cabin": 4,
@@ -300,6 +300,7 @@
         "HCB": 3,
         "Supra": 1,
         "Black Thunder Powerboats": 1,
+        "Godrey": 1,
         "Malibu": 14,
         "Bennington": 1,
         "Rinker": 1,
@@ -367,23 +368,23 @@
       "id": "formula-boats-mo",
       "name": "Formula Boats of Missouri",
       "isOwn": false,
-      "totalBoats": 32,
-      "newBoats": 17,
+      "totalBoats": 31,
+      "newBoats": 16,
       "usedBoats": 15,
       "avgPriceNew": 914454.0,
       "avgPriceUsed": 269970.33,
       "byCondition": {
-        "New": 17,
+        "New": 16,
         "Used": 15
       },
       "byCategory": {
         "Center Console": 1,
         "Cruiser / Cabin": 2,
-        "Bowrider": 27,
+        "Bowrider": 26,
         "Other": 2
       },
       "byBrand": {
-        "Formula": 28,
+        "Formula": 27,
         "Regal": 2,
         "Cobalt": 1,
         "Chaparral": 1
@@ -443,18 +444,18 @@
       "id": "stateamind",
       "name": "Stateamind Water Sports",
       "isOwn": false,
-      "totalBoats": 50,
-      "newBoats": 35,
+      "totalBoats": 51,
+      "newBoats": 36,
       "usedBoats": 15,
       "avgPriceNew": 154764.19,
       "avgPriceUsed": 116819.43,
       "byCondition": {
-        "New": 35,
+        "New": 36,
         "Used": 15
       },
       "byCategory": {
         "Wakeboard / Ski": 11,
-        "Pontoon / Tritoon": 26,
+        "Pontoon / Tritoon": 27,
         "Bowrider": 6,
         "Fishing": 3,
         "Yacht": 4
@@ -465,6 +466,7 @@
         "Coach Pontoons": 1,
         "Supra": 1,
         "Black Thunder Powerboats": 1,
+        "Godrey": 1,
         "Malibu": 5,
         "Bennington": 1,
         "iKon": 2,
@@ -561,7 +563,7 @@
       "totalBoats": 114,
       "newBoats": 77,
       "usedBoats": 37,
-      "avgPriceNew": 134751.15,
+      "avgPriceNew": 133215.96,
       "avgPriceUsed": 32869.92,
       "byCondition": {
         "New": 77,
@@ -648,21 +650,21 @@
     }
   ],
   "marketTotals": {
-    "totalBoats": 1203,
-    "newBoats": 612,
+    "totalBoats": 1204,
+    "newBoats": 613,
     "usedBoats": 588,
     "byCondition": {
-      "New": 612,
+      "New": 613,
       "Used": 588
     },
     "byCategory": {
-      "Pontoon / Tritoon": 276,
+      "Pontoon / Tritoon": 278,
       "Wakeboard / Ski": 167,
       "Center Console": 97,
       "Cruiser / Cabin": 87,
-      "Bowrider": 228,
-      "Performance": 95,
-      "Yacht": 28,
+      "Bowrider": 227,
+      "Performance": 96,
+      "Yacht": 27,
       "Fishing": 67,
       "Power": 12,
       "Other": 72
@@ -672,8 +674,8 @@
       "Bennington": 55,
       "Godfrey": 52,
       "Four Winns": 49,
-      "Formula": 47,
       "MasterCraft": 47,
+      "Formula": 46,
       "Barletta": 44,
       "Cobalt": 43,
       "Sea Ray": 39,
@@ -715,8 +717,8 @@
       "Sea-Doo": 5,
       "Rinker": 5,
       "Beneteau": 5,
-      "Outerlimits": 4,
       "Aviara": 4,
+      "Outerlimits": 4,
       "Boston Whaler": 4,
       "Performance Powerboats": 4,
       "Wellcraft": 4,
@@ -745,6 +747,7 @@
       "Mercury Marine": 2,
       "Manitou": 2,
       "Black Thunder Powerboats": 2,
+      "Godrey": 2,
       "Avalon": 2,
       "Caymas": 2,
       "Lowe": 2,
@@ -761,6 +764,7 @@
       "Navan": 1,
       "Deep Impact": 1,
       "Glasstream": 1,
+      "Mercury Racing": 1,
       "Nautical Racing Group": 1,
       "Spectre": 1,
       "Heritage": 1,
@@ -768,7 +772,6 @@
       "Cypress Cay": 1,
       "Sunseeker": 1,
       "Saxdor": 1,
-      "Azimut": 1,
       "Ocean Alexander": 1,
       "Ford": 1,
       "Interceptor": 1,
@@ -809,6 +812,6 @@
     "byLength": {},
     "byPropulsion": {}
   },
-  "scanId": "scan-20261213",
-  "date": "2026-12-13"
+  "scanId": "scan-20261214",
+  "date": "2026-12-14"
 }

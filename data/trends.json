@@ -1,21 +1,21 @@
 {
   "soldByCategory": {
     "Cruiser / Cabin": 55,
-    "Bowrider": 121,
+    "Bowrider": 122,
     "Performance": 117,
     "Other": 106,
     "Center Console": 28,
     "Pontoon / Tritoon": 261,
     "Wakeboard / Ski": 53,
     "Fishing": 54,
-    "Yacht": 16,
+    "Yacht": 17,
     "Power": 5
   },
   "soldByPriceBand": {},
   "soldByLengthBand": {},
   "soldByCondition": {
-    "New": 3738,
-    "Used": 2468
+    "New": 3739,
+    "Used": 2469
   },
   "soldByBrand": {
     "Cruisers Yachts": 1,
@@ -33,7 +33,7 @@
     "Godfrey": 6,
     "Skater": 3,
     "MTI": 4,
-    "Formula": 29,
+    "Formula": 30,
     "Manitou": 4,
     "Harris": 4,
     "Fountain": 3,
@@ -86,9 +86,9 @@
     "Premier Advantage Marine": 79,
     "Heartland Marine": 261,
     "Premier 54 Motorsports": 80,
-    "MarineMax": 164,
+    "MarineMax": 165,
     "Performance Boat Center": 159,
-    "Formula Boats of Missouri": 70,
+    "Formula Boats of Missouri": 71,
     "Marty's Marine": 112,
     "Performance Marine Watersports": 90,
     "Stateamind Water Sports": 139,
@@ -100,9 +100,9 @@
   "addedByCategory": {
     "Cruiser / Cabin": 248,
     "Bowrider": 894,
-    "Performance": 112,
+    "Performance": 113,
     "Wakeboard / Ski": 289,
-    "Pontoon / Tritoon": 842,
+    "Pontoon / Tritoon": 844,
     "Center Console": 134,
     "Other": 189,
     "Yacht": 28,
@@ -859,6 +859,12 @@
       "totalMarket": 1203,
       "btm": 208,
       "competitors": 995
+    },
+    {
+      "date": "2026-12-14",
+      "totalMarket": 1204,
+      "btm": 209,
+      "competitors": 995
     }
   ],
   "priceTrend": [
@@ -1506,29 +1512,14 @@
       "date": "2026-12-13",
       "marketAvg": 217757.2,
       "btmAvg": 255256.15
+    },
+    {
+      "date": "2026-12-14",
+      "marketAvg": 216002.93,
+      "btmAvg": 254753.14
     }
   ],
   "recentlySold": [
-    {
-      "date": "2026-11-14",
-      "scanId": "scan-20261114",
-      "dealer": "Heartland Marine",
-      "competitorId": "heartland-marine",
-      "count": 2,
-      "previousTotal": 67,
-      "newTotal": 65,
-      "detail": "Inventory decreased by 2 (was 67, now 65). New: 24, Used: 41. Reflects the normal one-day change since the prior scan on 2026-11-13."
-    },
-    {
-      "date": "2026-11-15",
-      "scanId": "scan-20261115",
-      "dealer": "Kelly's Port",
-      "competitorId": "kellys-port",
-      "count": 1,
-      "previousTotal": 101,
-      "newTotal": 100,
-      "detail": "Inventory decreased by 1 (was 101, now 100). New: 55, Used: 45. Reflects the normal one-day change since the prior scan on 2026-11-14."
-    },
     {
       "date": "2026-11-15",
       "scanId": "scan-20261115",
@@ -2008,39 +1999,29 @@
       "previousTotal": 48,
       "newTotal": 46,
       "detail": "Inventory decreased by 2 (was 48, now 46). New: 24, Used: 22. Reflects the normal one-day change since the prior scan on 2026-12-10."
+    },
+    {
+      "date": "2026-12-14",
+      "scanId": "scan-20261214",
+      "dealer": "MarineMax",
+      "competitorId": "marinemax",
+      "count": 1,
+      "previousTotal": 54,
+      "newTotal": 53,
+      "detail": "Inventory decreased by 1 (was 54, now 53). New: 31, Used: 22. Reflects the normal one-day change since the prior scan on 2026-12-13."
+    },
+    {
+      "date": "2026-12-14",
+      "scanId": "scan-20261214",
+      "dealer": "Formula Boats of Missouri",
+      "competitorId": "formula-boats-mo",
+      "count": 1,
+      "previousTotal": 32,
+      "newTotal": 31,
+      "detail": "Inventory decreased by 1 (was 32, now 31). New: 16, Used: 15. Reflects the normal one-day change since the prior scan on 2026-12-13."
     }
   ],
   "recentlyAdded": [
-    {
-      "date": "2026-11-17",
-      "scanId": "scan-20261117",
-      "dealer": "Heartland Marine",
-      "competitorId": "heartland-marine",
-      "count": 1,
-      "previousTotal": 64,
-      "newTotal": 65,
-      "detail": "Inventory increased by 1 (was 64, now 65). New: 24, Used: 41. Reflects the normal one-day change since the prior scan on 2026-11-16."
-    },
-    {
-      "date": "2026-11-18",
-      "scanId": "scan-20261118",
-      "dealer": "Performance Boat Center",
-      "competitorId": "performance-boat-center",
-      "count": 2,
-      "previousTotal": 102,
-      "newTotal": 104,
-      "detail": "Inventory increased by 2 (was 102, now 104). New: 9, Used: 94. Reflects the normal one-day change since the prior scan on 2026-11-17."
-    },
-    {
-      "date": "2026-11-19",
-      "scanId": "scan-20261119",
-      "dealer": "Performance Boat Center",
-      "competitorId": "performance-boat-center",
-      "count": 2,
-      "previousTotal": 104,
-      "newTotal": 106,
-      "detail": "Inventory increased by 2 (was 104, now 106). New: 9, Used: 96. Reflects the normal one-day change since the prior scan on 2026-11-18."
-    },
     {
       "date": "2026-11-19",
       "scanId": "scan-20261119",
@@ -2510,6 +2491,36 @@
       "previousTotal": 31,
       "newTotal": 32,
       "detail": "Inventory increased by 1 (was 31, now 32). New: 17, Used: 15. Reflects the normal one-day change since the prior scan on 2026-12-11."
+    },
+    {
+      "date": "2026-12-14",
+      "scanId": "scan-20261214",
+      "dealer": "Big Thunder Marine",
+      "competitorId": "big-thunder-marine",
+      "count": 1,
+      "previousTotal": 208,
+      "newTotal": 209,
+      "detail": "Inventory increased by 1 (was 208, now 209). New: 111, Used: 98. Reflects the normal one-day change since the prior scan on 2026-12-13."
+    },
+    {
+      "date": "2026-12-14",
+      "scanId": "scan-20261214",
+      "dealer": "Iguana Marine Group",
+      "competitorId": "iguana-marine",
+      "count": 1,
+      "previousTotal": 98,
+      "newTotal": 99,
+      "detail": "Inventory increased by 1 (was 98, now 99). New: 66, Used: 33. Reflects the normal one-day change since the prior scan on 2026-12-13."
+    },
+    {
+      "date": "2026-12-14",
+      "scanId": "scan-20261214",
+      "dealer": "Stateamind Water Sports",
+      "competitorId": "stateamind",
+      "count": 1,
+      "previousTotal": 50,
+      "newTotal": 51,
+      "detail": "Inventory increased by 1 (was 50, now 51). New: 36, Used: 15. Reflects the normal one-day change since the prior scan on 2026-12-13."
     }
   ],
   "insights": [
@@ -4475,22 +4486,27 @@
       "date": "2026-12-13",
       "type": "data_quality",
       "text": "Nightly scan completed 2026-12-13 (scan-20261213). 1 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: heartland-marine."
+    },
+    {
+      "date": "2026-12-14",
+      "type": "data_quality",
+      "text": "Nightly scan completed 2026-12-14 (scan-20261214). 1 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: heartland-marine."
     }
   ],
   "summary": {
-    "date": "2026-12-13",
-    "scanId": "scan-20261213",
-    "marketTotal": 1203,
-    "credibleChangesCount": 0,
-    "soldCount": 1895,
-    "addedCount": 1134
+    "date": "2026-12-14",
+    "scanId": "scan-20261214",
+    "marketTotal": 1204,
+    "credibleChangesCount": 5,
+    "soldCount": 1897,
+    "addedCount": 1137
   },
   "addedByDealer": {
-    "Big Thunder Marine": 95,
+    "Big Thunder Marine": 96,
     "Formula Boats of Missouri": 47,
     "Performance Marine Watersports": 32,
     "Marty's Marine": 127,
-    "Iguana Marine Group": 72,
+    "Iguana Marine Group": 73,
     "Premier Advantage Marine": 36,
     "Heartland Marine": 236,
     "Premier 54 Motorsports": 90,
@@ -4499,12 +4515,12 @@
     "Village Marina & Yacht Club": 46,
     "Kelly's Port": 80,
     "Surdyke Yamaha & Marina": 50,
-    "Stateamind Water Sports": 79,
+    "Stateamind Water Sports": 80,
     "All About Boats": 11
   },
   "addedByCondition": {
-    "New": 3353,
-    "Used": 2403
+    "New": 3355,
+    "Used": 2404
   },
   "addedByBrand": {
     "Aviara": 9,
@@ -4532,7 +4548,7 @@
     "Unknown": 5,
     "Manitou": 8,
     "Tahoe": 5,
-    "Godrey": 2,
+    "Godrey": 4,
     "Axopar": 33,
     "Beneteau": 18,
     "G3": 81,
@@ -4649,6 +4665,7 @@
     "Mercury": 1,
     "SunCatcher/G3": 17,
     "Saxdor": 1,
-    "Azimut": 1
+    "Azimut": 1,
+    "Mercury Racing": 1
   }
 }
