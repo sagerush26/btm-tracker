@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T23:44:54.069155+00:00",
+  "lastUpdated": "2026-12-15T16:21:46.156064+00:00",
   "dealers": [
     {
       "id": "big-thunder-marine",
@@ -190,26 +190,26 @@
       "id": "kellys-port",
       "name": "Kelly's Port",
       "isOwn": false,
-      "totalBoats": 104,
-      "newBoats": 62,
+      "totalBoats": 103,
+      "newBoats": 61,
       "usedBoats": 42,
-      "avgPriceNew": 307675.28,
+      "avgPriceNew": 309555.58,
       "avgPriceUsed": 304983.21,
       "byCondition": {
-        "New": 62,
+        "New": 61,
         "Used": 42
       },
       "byCategory": {
         "Bowrider": 30,
         "Pontoon / Tritoon": 48,
         "Cruiser / Cabin": 13,
-        "Wakeboard / Ski": 13
+        "Wakeboard / Ski": 12
       },
       "byBrand": {
         "Regal": 26,
         "Bennington": 48,
         "Grady-White": 6,
-        "Nautique": 12,
+        "Nautique": 11,
         "Cobalt": 2,
         "Cruisers Yachts": 2,
         "MasterCraft": 1,
@@ -235,13 +235,13 @@
         "Used": 37
       },
       "byCategory": {
-        "Cruiser / Cabin": 2,
+        "Bowrider": 39,
         "Performance": 1,
-        "Wakeboard / Ski": 7,
-        "Yacht": 1,
-        "Fishing": 1,
         "Pontoon / Tritoon": 3,
-        "Bowrider": 39
+        "Wakeboard / Ski": 7,
+        "Fishing": 1,
+        "Yacht": 1,
+        "Cruiser / Cabin": 2
       },
       "byBrand": {
         "Carver": 1,
@@ -368,23 +368,23 @@
       "id": "formula-boats-mo",
       "name": "Formula Boats of Missouri",
       "isOwn": false,
-      "totalBoats": 31,
-      "newBoats": 16,
+      "totalBoats": 32,
+      "newBoats": 17,
       "usedBoats": 15,
       "avgPriceNew": 914454.0,
       "avgPriceUsed": 269970.33,
       "byCondition": {
-        "New": 16,
+        "New": 17,
         "Used": 15
       },
       "byCategory": {
         "Center Console": 1,
         "Cruiser / Cabin": 2,
-        "Bowrider": 26,
+        "Bowrider": 27,
         "Other": 2
       },
       "byBrand": {
-        "Formula": 27,
+        "Formula": 28,
         "Regal": 2,
         "Cobalt": 1,
         "Chaparral": 1
@@ -659,10 +659,10 @@
     },
     "byCategory": {
       "Pontoon / Tritoon": 278,
-      "Wakeboard / Ski": 167,
+      "Wakeboard / Ski": 166,
       "Center Console": 97,
       "Cruiser / Cabin": 87,
-      "Bowrider": 227,
+      "Bowrider": 228,
       "Performance": 96,
       "Yacht": 27,
       "Fishing": 67,
@@ -674,8 +674,8 @@
       "Bennington": 55,
       "Godfrey": 52,
       "Four Winns": 49,
+      "Formula": 47,
       "MasterCraft": 47,
-      "Formula": 46,
       "Barletta": 44,
       "Cobalt": 43,
       "Sea Ray": 39,
@@ -691,7 +691,7 @@
       "MTI": 19,
       "Malibu": 19,
       "Monterey": 17,
-      "Nautique": 17,
+      "Nautique": 16,
       "Alumacraft": 16,
       "Cigarette": 15,
       "Harris": 14,
@@ -812,6 +812,6 @@
     "byLength": {},
     "byPropulsion": {}
   },
-  "scanId": "scan-20261214",
-  "date": "2026-12-14"
+  "scanId": "scan-20261215",
+  "date": "2026-12-15"
 }

@@ -6,7 +6,7 @@
     "Other": 106,
     "Center Console": 28,
     "Pontoon / Tritoon": 261,
-    "Wakeboard / Ski": 53,
+    "Wakeboard / Ski": 54,
     "Fishing": 54,
     "Yacht": 17,
     "Power": 5
@@ -14,7 +14,7 @@
   "soldByPriceBand": {},
   "soldByLengthBand": {},
   "soldByCondition": {
-    "New": 3739,
+    "New": 3740,
     "Used": 2469
   },
   "soldByBrand": {
@@ -67,7 +67,7 @@
     "Carver": 1,
     "Sun Tracker": 1,
     "Aviara": 2,
-    "Nautique": 3,
+    "Nautique": 4,
     "Malibu": 2,
     "Sea-Doo": 4,
     "Rinker": 1,
@@ -81,7 +81,7 @@
     "SunCatcher/G3": 16
   },
   "soldByDealer": {
-    "Kelly's Port": 101,
+    "Kelly's Port": 102,
     "Iguana Marine Group": 90,
     "Premier Advantage Marine": 79,
     "Heartland Marine": 261,
@@ -99,7 +99,7 @@
   },
   "addedByCategory": {
     "Cruiser / Cabin": 248,
-    "Bowrider": 894,
+    "Bowrider": 895,
     "Performance": 113,
     "Wakeboard / Ski": 289,
     "Pontoon / Tritoon": 844,
@@ -865,6 +865,12 @@
       "totalMarket": 1204,
       "btm": 209,
       "competitors": 995
+    },
+    {
+      "date": "2026-12-15",
+      "totalMarket": 1204,
+      "btm": 209,
+      "competitors": 995
     }
   ],
   "priceTrend": [
@@ -1517,19 +1523,14 @@
       "date": "2026-12-14",
       "marketAvg": 216002.93,
       "btmAvg": 254753.14
+    },
+    {
+      "date": "2026-12-15",
+      "marketAvg": 216093.96,
+      "btmAvg": 254753.14
     }
   ],
   "recentlySold": [
-    {
-      "date": "2026-11-15",
-      "scanId": "scan-20261115",
-      "dealer": "Heartland Marine",
-      "competitorId": "heartland-marine",
-      "count": 1,
-      "previousTotal": 65,
-      "newTotal": 64,
-      "detail": "Inventory decreased by 1 (was 65, now 64). New: 24, Used: 40. Reflects the normal one-day change since the prior scan on 2026-11-14."
-    },
     {
       "date": "2026-11-16",
       "scanId": "scan-20261116",
@@ -2019,19 +2020,19 @@
       "previousTotal": 32,
       "newTotal": 31,
       "detail": "Inventory decreased by 1 (was 32, now 31). New: 16, Used: 15. Reflects the normal one-day change since the prior scan on 2026-12-13."
+    },
+    {
+      "date": "2026-12-15",
+      "scanId": "scan-20261215",
+      "dealer": "Kelly's Port",
+      "competitorId": "kellys-port",
+      "count": 1,
+      "previousTotal": 104,
+      "newTotal": 103,
+      "detail": "Inventory decreased by 1 (was 104, now 103). New: 61, Used: 42. Reflects the normal one-day change since the prior scan on 2026-12-14."
     }
   ],
   "recentlyAdded": [
-    {
-      "date": "2026-11-19",
-      "scanId": "scan-20261119",
-      "dealer": "Village Marina & Yacht Club",
-      "competitorId": "village-marina",
-      "count": 1,
-      "previousTotal": 51,
-      "newTotal": 52,
-      "detail": "Inventory increased by 1 (was 51, now 52). New: 16, Used: 36. Reflects the normal one-day change since the prior scan on 2026-11-18."
-    },
     {
       "date": "2026-11-19",
       "scanId": "scan-20261119",
@@ -2521,6 +2522,16 @@
       "previousTotal": 50,
       "newTotal": 51,
       "detail": "Inventory increased by 1 (was 50, now 51). New: 36, Used: 15. Reflects the normal one-day change since the prior scan on 2026-12-13."
+    },
+    {
+      "date": "2026-12-15",
+      "scanId": "scan-20261215",
+      "dealer": "Formula Boats of Missouri",
+      "competitorId": "formula-boats-mo",
+      "count": 1,
+      "previousTotal": 31,
+      "newTotal": 32,
+      "detail": "Inventory increased by 1 (was 31, now 32). New: 17, Used: 15. Reflects the normal one-day change since the prior scan on 2026-12-14."
     }
   ],
   "insights": [
@@ -4491,19 +4502,24 @@
       "date": "2026-12-14",
       "type": "data_quality",
       "text": "Nightly scan completed 2026-12-14 (scan-20261214). 1 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: heartland-marine."
+    },
+    {
+      "date": "2026-12-15",
+      "type": "data_quality",
+      "text": "Nightly scan completed 2026-12-15 (scan-20261215). 1 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: heartland-marine."
     }
   ],
   "summary": {
-    "date": "2026-12-14",
-    "scanId": "scan-20261214",
+    "date": "2026-12-15",
+    "scanId": "scan-20261215",
     "marketTotal": 1204,
-    "credibleChangesCount": 5,
-    "soldCount": 1897,
-    "addedCount": 1137
+    "credibleChangesCount": 2,
+    "soldCount": 1898,
+    "addedCount": 1138
   },
   "addedByDealer": {
     "Big Thunder Marine": 96,
-    "Formula Boats of Missouri": 47,
+    "Formula Boats of Missouri": 48,
     "Performance Marine Watersports": 32,
     "Marty's Marine": 127,
     "Iguana Marine Group": 73,
@@ -4519,13 +4535,13 @@
     "All About Boats": 11
   },
   "addedByCondition": {
-    "New": 3355,
+    "New": 3356,
     "Used": 2404
   },
   "addedByBrand": {
     "Aviara": 9,
     "Sunsation Powerboats": 9,
-    "Formula": 85,
+    "Formula": 86,
     "MasterCraft": 69,
     "Nautique": 91,
     "Bennington": 365,

@@ -1628,20 +1628,20 @@
     "kellys-port": {
       "name": "Kelly's Port",
       "isOwn": false,
-      "total": 104,
-      "new": 62,
+      "total": 103,
+      "new": 61,
       "used": 42,
       "category": {
         "Bowrider": 30,
         "Pontoon / Tritoon": 48,
         "Cruiser / Cabin": 13,
-        "Wakeboard / Ski": 13
+        "Wakeboard / Ski": 12
       },
       "brand": {
         "Regal": 26,
         "Bennington": 48,
         "Grady-White": 6,
-        "Nautique": 12,
+        "Nautique": 11,
         "Cobalt Boats": 2,
         "Cruisers Yachts": 2,
         "MasterCraft": 1,
@@ -1833,10 +1833,6 @@
         ],
         [
           124900,
-          "new"
-        ],
-        [
-          209900,
           "new"
         ],
         [
@@ -2043,13 +2039,13 @@
       "new": 17,
       "used": 37,
       "category": {
-        "Cruiser / Cabin": 2,
+        "Bowrider": 39,
         "Performance": 1,
-        "Wakeboard / Ski": 7,
-        "Yacht": 1,
-        "Fishing": 1,
         "Pontoon / Tritoon": 3,
-        "Bowrider": 39
+        "Wakeboard / Ski": 7,
+        "Fishing": 1,
+        "Yacht": 1,
+        "Cruiser / Cabin": 2
       },
       "brand": {
         "Carver": 1,
@@ -2767,17 +2763,17 @@
     "formula-boats-mo": {
       "name": "Formula Boats of Missouri",
       "isOwn": false,
-      "total": 31,
-      "new": 16,
+      "total": 32,
+      "new": 17,
       "used": 15,
       "category": {
         "Center Console": 1,
         "Cruiser / Cabin": 2,
-        "Bowrider": 26,
+        "Bowrider": 27,
         "Other": 2
       },
       "brand": {
-        "Formula": 27,
+        "Formula": 28,
         "Regal": 2,
         "Cobalt": 1,
         "Chaparral": 1
@@ -2850,7 +2846,7 @@
       ],
       "priceLow": 69995,
       "priceHigh": 914454,
-      "priceQuality": "partial-52pct"
+      "priceQuality": "partial-50pct"
     },
     "performance-marine": {
       "name": "Performance Marine Watersports",
