@@ -1,7 +1,7 @@
 {
   "soldByCategory": {
     "Cruiser / Cabin": 55,
-    "Bowrider": 122,
+    "Bowrider": 123,
     "Performance": 117,
     "Other": 106,
     "Center Console": 28,
@@ -14,7 +14,7 @@
   "soldByPriceBand": {},
   "soldByLengthBand": {},
   "soldByCondition": {
-    "New": 3740,
+    "New": 3741,
     "Used": 2469
   },
   "soldByBrand": {
@@ -33,7 +33,7 @@
     "Godfrey": 6,
     "Skater": 3,
     "MTI": 4,
-    "Formula": 30,
+    "Formula": 31,
     "Manitou": 4,
     "Harris": 4,
     "Fountain": 3,
@@ -88,7 +88,7 @@
     "Premier 54 Motorsports": 80,
     "MarineMax": 165,
     "Performance Boat Center": 159,
-    "Formula Boats of Missouri": 71,
+    "Formula Boats of Missouri": 72,
     "Marty's Marine": 112,
     "Performance Marine Watersports": 90,
     "Stateamind Water Sports": 139,
@@ -868,9 +868,9 @@
     },
     {
       "date": "2026-12-15",
-      "totalMarket": 1204,
+      "totalMarket": 1203,
       "btm": 209,
-      "competitors": 995
+      "competitors": 994
     }
   ],
   "priceTrend": [
@@ -1526,21 +1526,11 @@
     },
     {
       "date": "2026-12-15",
-      "marketAvg": 216093.96,
+      "marketAvg": 215861.88,
       "btmAvg": 254753.14
     }
   ],
   "recentlySold": [
-    {
-      "date": "2026-11-16",
-      "scanId": "scan-20261116",
-      "dealer": "MarineMax",
-      "competitorId": "marinemax",
-      "count": 1,
-      "previousTotal": 50,
-      "newTotal": 49,
-      "detail": "Inventory decreased by 1 (was 50, now 49). New: 23, Used: 26. Reflects the normal one-day change since the prior scan on 2026-11-15."
-    },
     {
       "date": "2026-11-16",
       "scanId": "scan-20261116",
@@ -2030,6 +2020,16 @@
       "previousTotal": 104,
       "newTotal": 103,
       "detail": "Inventory decreased by 1 (was 104, now 103). New: 61, Used: 42. Reflects the normal one-day change since the prior scan on 2026-12-14."
+    },
+    {
+      "date": "2026-12-15",
+      "scanId": "scan-20261215",
+      "dealer": "Formula Boats of Missouri",
+      "competitorId": "formula-boats-mo",
+      "count": 1,
+      "previousTotal": 31,
+      "newTotal": 30,
+      "detail": "Inventory decreased by 1 (was 31, now 30). New: 15, Used: 15. Reflects the normal one-day change since the prior scan on 2026-12-14."
     }
   ],
   "recentlyAdded": [
@@ -2526,12 +2526,12 @@
     {
       "date": "2026-12-15",
       "scanId": "scan-20261215",
-      "dealer": "Formula Boats of Missouri",
-      "competitorId": "formula-boats-mo",
+      "dealer": "Village Marina & Yacht Club",
+      "competitorId": "village-marina",
       "count": 1,
-      "previousTotal": 31,
-      "newTotal": 32,
-      "detail": "Inventory increased by 1 (was 31, now 32). New: 17, Used: 15. Reflects the normal one-day change since the prior scan on 2026-12-14."
+      "previousTotal": 54,
+      "newTotal": 55,
+      "detail": "Inventory increased by 1 (was 54, now 55). New: 18, Used: 37. Reflects the normal one-day change since the prior scan on 2026-12-14."
     }
   ],
   "insights": [
@@ -4512,14 +4512,14 @@
   "summary": {
     "date": "2026-12-15",
     "scanId": "scan-20261215",
-    "marketTotal": 1204,
-    "credibleChangesCount": 2,
-    "soldCount": 1898,
+    "marketTotal": 1203,
+    "credibleChangesCount": 3,
+    "soldCount": 1899,
     "addedCount": 1138
   },
   "addedByDealer": {
     "Big Thunder Marine": 96,
-    "Formula Boats of Missouri": 48,
+    "Formula Boats of Missouri": 47,
     "Performance Marine Watersports": 32,
     "Marty's Marine": 127,
     "Iguana Marine Group": 73,
@@ -4528,7 +4528,7 @@
     "Premier 54 Motorsports": 90,
     "MarineMax": 70,
     "Performance Boat Center": 63,
-    "Village Marina & Yacht Club": 46,
+    "Village Marina & Yacht Club": 47,
     "Kelly's Port": 80,
     "Surdyke Yamaha & Marina": 50,
     "Stateamind Water Sports": 80,
@@ -4541,14 +4541,14 @@
   "addedByBrand": {
     "Aviara": 9,
     "Sunsation Powerboats": 9,
-    "Formula": 86,
+    "Formula": 85,
     "MasterCraft": 69,
     "Nautique": 91,
     "Bennington": 365,
     "Grady-White": 52,
     "Crownline": 65,
     "Regal": 224,
-    "Cobalt": 161,
+    "Cobalt": 162,
     "Tiara Yachts": 21,
     "Sea Ray": 95,
     "Cruiser": 5,

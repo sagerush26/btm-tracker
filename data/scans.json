@@ -66508,25 +66508,25 @@
         },
         {
           "competitorId": "village-marina",
-          "totalBoats": 54,
-          "newBoats": 17,
+          "totalBoats": 55,
+          "newBoats": 18,
           "usedBoats": 37,
           "avgPrice": 125218.7,
           "avgPriceNew": 125218.7,
           "avgPriceUsed": 125218.7,
           "priceRange": "$9,800 - $509,114",
           "category": {
-            "Bowrider": 39,
-            "Performance": 1,
             "Pontoon / Tritoon": 3,
-            "Wakeboard / Ski": 7,
             "Fishing": 1,
+            "Bowrider": 40,
+            "Performance": 1,
             "Yacht": 1,
+            "Wakeboard / Ski": 7,
             "Cruiser / Cabin": 2
           },
           "brand": {
             "Carver": 1,
-            "Cobalt": 31,
+            "Cobalt": 32,
             "Sea-Doo": 1,
             "Premier": 1,
             "Manitou": 1,
@@ -66633,8 +66633,8 @@
         },
         {
           "competitorId": "formula-boats-mo",
-          "totalBoats": 32,
-          "newBoats": 17,
+          "totalBoats": 30,
+          "newBoats": 15,
           "usedBoats": 15,
           "avgPrice": 310250.56,
           "avgPriceNew": 914454.0,
@@ -66643,11 +66643,11 @@
           "category": {
             "Center Console": 1,
             "Cruiser / Cabin": 2,
-            "Bowrider": 27,
+            "Bowrider": 25,
             "Other": 2
           },
           "brand": {
-            "Formula": 28,
+            "Formula": 26,
             "Regal": 2,
             "Cobalt": 1,
             "Chaparral": 1
@@ -77054,18 +77054,33 @@
     {
       "scanId": "scan-20261215",
       "date": "2026-12-15",
+      "competitorId": "village-marina",
+      "dealerId": "village-marina",
+      "dealerName": "Village Marina & Yacht Club",
+      "previousTotal": 54,
+      "newTotal": 55,
+      "change": 1,
+      "type": "inventory_increase",
+      "count": 1,
+      "description": "Village Marina & Yacht Club: 54 -> 55 (+1)",
+      "detail": "Inventory increased by 1 (was 54, now 55). New: 18, Used: 37. Reflects the normal one-day change since the prior scan on 2026-12-14.",
+      "note": "Reflects the normal one-day change since the prior scan on 2026-12-14."
+    },
+    {
+      "scanId": "scan-20261215",
+      "date": "2026-12-15",
       "competitorId": "formula-boats-mo",
       "dealerId": "formula-boats-mo",
       "dealerName": "Formula Boats of Missouri",
       "previousTotal": 31,
-      "newTotal": 32,
-      "change": 1,
-      "type": "inventory_increase",
+      "newTotal": 30,
+      "change": -1,
+      "type": "inventory_decrease",
       "count": 1,
-      "description": "Formula Boats of Missouri: 31 -> 32 (+1)",
-      "detail": "Inventory increased by 1 (was 31, now 32). New: 17, Used: 15. Reflects the normal one-day change since the prior scan on 2026-12-14.",
+      "description": "Formula Boats of Missouri: 31 -> 30 (-1)",
+      "detail": "Inventory decreased by 1 (was 31, now 30). New: 15, Used: 15. Reflects the normal one-day change since the prior scan on 2026-12-14.",
       "note": "Reflects the normal one-day change since the prior scan on 2026-12-14."
     }
   ],
-  "lastUpdated": "2026-12-15T16:21:46.156064+00:00"
+  "lastUpdated": "2026-12-16T01:42:15.563222+00:00"
 }

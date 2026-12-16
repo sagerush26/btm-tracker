@@ -2035,21 +2035,21 @@
     "village-marina": {
       "name": "Village Marina & Yacht Club",
       "isOwn": false,
-      "total": 54,
-      "new": 17,
+      "total": 55,
+      "new": 18,
       "used": 37,
       "category": {
-        "Bowrider": 39,
-        "Performance": 1,
         "Pontoon / Tritoon": 3,
-        "Wakeboard / Ski": 7,
         "Fishing": 1,
+        "Bowrider": 40,
+        "Performance": 1,
         "Yacht": 1,
+        "Wakeboard / Ski": 7,
         "Cruiser / Cabin": 2
       },
       "brand": {
         "Carver": 1,
-        "Cobalt": 31,
+        "Cobalt": 32,
         "Sea-Doo": 1,
         "Premier": 1,
         "Manitou": 1,
@@ -2219,7 +2219,7 @@
       ],
       "priceLow": 9800,
       "priceHigh": 509114,
-      "priceQuality": "partial-69pct"
+      "priceQuality": "partial-67pct"
     },
     "iguana-marine": {
       "name": "Iguana Marine Group",
@@ -2763,17 +2763,17 @@
     "formula-boats-mo": {
       "name": "Formula Boats of Missouri",
       "isOwn": false,
-      "total": 32,
-      "new": 17,
+      "total": 30,
+      "new": 15,
       "used": 15,
       "category": {
         "Center Console": 1,
         "Cruiser / Cabin": 2,
-        "Bowrider": 27,
+        "Bowrider": 25,
         "Other": 2
       },
       "brand": {
-        "Formula": 28,
+        "Formula": 26,
         "Regal": 2,
         "Cobalt": 1,
         "Chaparral": 1
@@ -2846,7 +2846,7 @@
       ],
       "priceLow": 69995,
       "priceHigh": 914454,
-      "priceQuality": "partial-50pct"
+      "priceQuality": "partial-53pct"
     },
     "performance-marine": {
       "name": "Performance Marine Watersports",

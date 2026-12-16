@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T16:21:46.156064+00:00",
+  "lastUpdated": "2026-12-16T01:42:15.563222+00:00",
   "dealers": [
     {
       "id": "big-thunder-marine",
@@ -225,27 +225,27 @@
       "id": "village-marina",
       "name": "Village Marina & Yacht Club",
       "isOwn": false,
-      "totalBoats": 54,
-      "newBoats": 17,
+      "totalBoats": 55,
+      "newBoats": 18,
       "usedBoats": 37,
       "avgPriceNew": 125218.7,
       "avgPriceUsed": 125218.7,
       "byCondition": {
-        "New": 17,
+        "New": 18,
         "Used": 37
       },
       "byCategory": {
-        "Bowrider": 39,
-        "Performance": 1,
         "Pontoon / Tritoon": 3,
-        "Wakeboard / Ski": 7,
         "Fishing": 1,
+        "Bowrider": 40,
+        "Performance": 1,
         "Yacht": 1,
+        "Wakeboard / Ski": 7,
         "Cruiser / Cabin": 2
       },
       "byBrand": {
         "Carver": 1,
-        "Cobalt": 31,
+        "Cobalt": 32,
         "Sea-Doo": 1,
         "Premier": 1,
         "Manitou": 1,
@@ -368,23 +368,23 @@
       "id": "formula-boats-mo",
       "name": "Formula Boats of Missouri",
       "isOwn": false,
-      "totalBoats": 32,
-      "newBoats": 17,
+      "totalBoats": 30,
+      "newBoats": 15,
       "usedBoats": 15,
       "avgPriceNew": 914454.0,
       "avgPriceUsed": 269970.33,
       "byCondition": {
-        "New": 17,
+        "New": 15,
         "Used": 15
       },
       "byCategory": {
         "Center Console": 1,
         "Cruiser / Cabin": 2,
-        "Bowrider": 27,
+        "Bowrider": 25,
         "Other": 2
       },
       "byBrand": {
-        "Formula": 28,
+        "Formula": 26,
         "Regal": 2,
         "Cobalt": 1,
         "Chaparral": 1
@@ -650,11 +650,11 @@
     }
   ],
   "marketTotals": {
-    "totalBoats": 1204,
-    "newBoats": 613,
+    "totalBoats": 1203,
+    "newBoats": 612,
     "usedBoats": 588,
     "byCondition": {
-      "New": 613,
+      "New": 612,
       "Used": 588
     },
     "byCategory": {
@@ -662,7 +662,7 @@
       "Wakeboard / Ski": 166,
       "Center Console": 97,
       "Cruiser / Cabin": 87,
-      "Bowrider": 228,
+      "Bowrider": 227,
       "Performance": 96,
       "Yacht": 27,
       "Fishing": 67,
@@ -674,10 +674,10 @@
       "Bennington": 55,
       "Godfrey": 52,
       "Four Winns": 49,
-      "Formula": 47,
       "MasterCraft": 47,
+      "Formula": 45,
+      "Cobalt": 44,
       "Barletta": 44,
-      "Cobalt": 43,
       "Sea Ray": 39,
       "Regal": 39,
       "G3": 33,
