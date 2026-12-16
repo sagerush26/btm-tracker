@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-16T01:42:15.563222+00:00",
+  "lastUpdated": "2026-12-16T16:25:42.715795+00:00",
   "dealers": [
     {
       "id": "big-thunder-marine",
       "name": "Big Thunder Marine",
       "isOwn": true,
       "totalBoats": 209,
-      "newBoats": 111,
-      "usedBoats": 98,
-      "avgPriceNew": 323865.86,
-      "avgPriceUsed": 180703.8,
+      "newBoats": 112,
+      "usedBoats": 97,
+      "avgPriceNew": 324033.31,
+      "avgPriceUsed": 178993.36,
       "byCondition": {
-        "New": 111,
-        "Used": 98
+        "New": 112,
+        "Used": 97
       },
       "byCategory": {
         "Pontoon / Tritoon": 43,
@@ -91,7 +91,7 @@
       "totalBoats": 53,
       "newBoats": 31,
       "usedBoats": 22,
-      "avgPriceNew": 413889.97,
+      "avgPriceNew": 413508.74,
       "avgPriceUsed": 334457.45,
       "byCondition": {
         "New": 31,
@@ -235,13 +235,13 @@
         "Used": 37
       },
       "byCategory": {
+        "Cruiser / Cabin": 2,
+        "Bowrider": 40,
         "Pontoon / Tritoon": 3,
         "Fishing": 1,
-        "Bowrider": 40,
         "Performance": 1,
-        "Yacht": 1,
         "Wakeboard / Ski": 7,
-        "Cruiser / Cabin": 2
+        "Yacht": 1
       },
       "byBrand": {
         "Carver": 1,
@@ -368,23 +368,23 @@
       "id": "formula-boats-mo",
       "name": "Formula Boats of Missouri",
       "isOwn": false,
-      "totalBoats": 30,
-      "newBoats": 15,
+      "totalBoats": 32,
+      "newBoats": 17,
       "usedBoats": 15,
       "avgPriceNew": 914454.0,
       "avgPriceUsed": 269970.33,
       "byCondition": {
-        "New": 15,
+        "New": 17,
         "Used": 15
       },
       "byCategory": {
         "Center Console": 1,
         "Cruiser / Cabin": 2,
-        "Bowrider": 25,
+        "Bowrider": 27,
         "Other": 2
       },
       "byBrand": {
-        "Formula": 26,
+        "Formula": 28,
         "Regal": 2,
         "Cobalt": 1,
         "Chaparral": 1
@@ -399,7 +399,7 @@
       "totalBoats": 46,
       "newBoats": 24,
       "usedBoats": 22,
-      "avgPriceNew": 208743.62,
+      "avgPriceNew": 213036.82,
       "avgPriceUsed": 165460.59,
       "byCondition": {
         "New": 24,
@@ -650,19 +650,19 @@
     }
   ],
   "marketTotals": {
-    "totalBoats": 1203,
-    "newBoats": 612,
-    "usedBoats": 588,
+    "totalBoats": 1205,
+    "newBoats": 615,
+    "usedBoats": 587,
     "byCondition": {
-      "New": 612,
-      "Used": 588
+      "New": 615,
+      "Used": 587
     },
     "byCategory": {
       "Pontoon / Tritoon": 278,
       "Wakeboard / Ski": 166,
       "Center Console": 97,
       "Cruiser / Cabin": 87,
-      "Bowrider": 227,
+      "Bowrider": 229,
       "Performance": 96,
       "Yacht": 27,
       "Fishing": 67,
@@ -674,8 +674,8 @@
       "Bennington": 55,
       "Godfrey": 52,
       "Four Winns": 49,
+      "Formula": 47,
       "MasterCraft": 47,
-      "Formula": 45,
       "Cobalt": 44,
       "Barletta": 44,
       "Sea Ray": 39,
@@ -812,6 +812,6 @@
     "byLength": {},
     "byPropulsion": {}
   },
-  "scanId": "scan-20261215",
-  "date": "2026-12-15"
+  "scanId": "scan-20261216",
+  "date": "2026-12-16"
 }

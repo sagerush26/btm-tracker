@@ -15,7 +15,7 @@
   "soldByLengthBand": {},
   "soldByCondition": {
     "New": 3741,
-    "Used": 2469
+    "Used": 2470
   },
   "soldByBrand": {
     "Cruisers Yachts": 1,
@@ -99,7 +99,7 @@
   },
   "addedByCategory": {
     "Cruiser / Cabin": 248,
-    "Bowrider": 895,
+    "Bowrider": 897,
     "Performance": 113,
     "Wakeboard / Ski": 289,
     "Pontoon / Tritoon": 844,
@@ -871,6 +871,12 @@
       "totalMarket": 1203,
       "btm": 209,
       "competitors": 994
+    },
+    {
+      "date": "2026-12-16",
+      "totalMarket": 1205,
+      "btm": 209,
+      "competitors": 996
     }
   ],
   "priceTrend": [
@@ -1528,6 +1534,11 @@
       "date": "2026-12-15",
       "marketAvg": 215861.88,
       "btmAvg": 254753.14
+    },
+    {
+      "date": "2026-12-16",
+      "marketAvg": 216115.87,
+      "btmAvg": 254728.51
     }
   ],
   "recentlySold": [
@@ -2034,16 +2045,6 @@
   ],
   "recentlyAdded": [
     {
-      "date": "2026-11-19",
-      "scanId": "scan-20261119",
-      "dealer": "Heartland Marine",
-      "competitorId": "heartland-marine",
-      "count": 2,
-      "previousTotal": 65,
-      "newTotal": 67,
-      "detail": "Inventory increased by 2 (was 65, now 67). New: 24, Used: 43. Reflects the normal one-day change since the prior scan on 2026-11-18."
-    },
-    {
       "date": "2026-11-20",
       "scanId": "scan-20261120",
       "dealer": "Big Thunder Marine",
@@ -2532,6 +2533,16 @@
       "previousTotal": 54,
       "newTotal": 55,
       "detail": "Inventory increased by 1 (was 54, now 55). New: 18, Used: 37. Reflects the normal one-day change since the prior scan on 2026-12-14."
+    },
+    {
+      "date": "2026-12-16",
+      "scanId": "scan-20261216",
+      "dealer": "Formula Boats of Missouri",
+      "competitorId": "formula-boats-mo",
+      "count": 2,
+      "previousTotal": 30,
+      "newTotal": 32,
+      "detail": "Inventory increased by 2 (was 30, now 32). New: 17, Used: 15. Reflects the normal one-day change since the prior scan on 2026-12-15."
     }
   ],
   "insights": [
@@ -4507,19 +4518,24 @@
       "date": "2026-12-15",
       "type": "data_quality",
       "text": "Nightly scan completed 2026-12-15 (scan-20261215). 1 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: heartland-marine."
+    },
+    {
+      "date": "2026-12-16",
+      "type": "data_quality",
+      "text": "Nightly scan completed 2026-12-16 (scan-20261216). 1 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: heartland-marine."
     }
   ],
   "summary": {
-    "date": "2026-12-15",
-    "scanId": "scan-20261215",
-    "marketTotal": 1203,
-    "credibleChangesCount": 3,
+    "date": "2026-12-16",
+    "scanId": "scan-20261216",
+    "marketTotal": 1205,
+    "credibleChangesCount": 1,
     "soldCount": 1899,
-    "addedCount": 1138
+    "addedCount": 1140
   },
   "addedByDealer": {
     "Big Thunder Marine": 96,
-    "Formula Boats of Missouri": 47,
+    "Formula Boats of Missouri": 49,
     "Performance Marine Watersports": 32,
     "Marty's Marine": 127,
     "Iguana Marine Group": 73,
@@ -4535,13 +4551,13 @@
     "All About Boats": 11
   },
   "addedByCondition": {
-    "New": 3356,
+    "New": 3359,
     "Used": 2404
   },
   "addedByBrand": {
     "Aviara": 9,
     "Sunsation Powerboats": 9,
-    "Formula": 85,
+    "Formula": 87,
     "MasterCraft": 69,
     "Nautique": 91,
     "Bennington": 365,

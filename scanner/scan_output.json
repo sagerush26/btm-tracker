@@ -4,8 +4,8 @@
       "name": "Big Thunder Marine",
       "isOwn": true,
       "total": 209,
-      "new": 111,
-      "used": 98,
+      "new": 112,
+      "used": 97,
       "category": {
         "Pontoon / Tritoon": 43,
         "Wakeboard / Ski": 54,
@@ -244,7 +244,7 @@
         ],
         [
           341616,
-          "used"
+          "new"
         ],
         [
           326435,
@@ -655,16 +655,16 @@
           "used"
         ],
         [
-          89900,
-          "used"
-        ],
-        [
           88940,
           "new"
         ],
         [
           85760,
           "new"
+        ],
+        [
+          84900,
+          "used"
         ],
         [
           84900,
@@ -1107,7 +1107,7 @@
           "new"
         ],
         [
-          265899,
+          254081,
           "new"
         ],
         [
@@ -2039,13 +2039,13 @@
       "new": 18,
       "used": 37,
       "category": {
+        "Cruiser / Cabin": 2,
+        "Bowrider": 40,
         "Pontoon / Tritoon": 3,
         "Fishing": 1,
-        "Bowrider": 40,
         "Performance": 1,
-        "Yacht": 1,
         "Wakeboard / Ski": 7,
-        "Cruiser / Cabin": 2
+        "Yacht": 1
       },
       "brand": {
         "Carver": 1,
@@ -2763,17 +2763,17 @@
     "formula-boats-mo": {
       "name": "Formula Boats of Missouri",
       "isOwn": false,
-      "total": 30,
-      "new": 15,
+      "total": 32,
+      "new": 17,
       "used": 15,
       "category": {
         "Center Console": 1,
         "Cruiser / Cabin": 2,
-        "Bowrider": 25,
+        "Bowrider": 27,
         "Other": 2
       },
       "brand": {
-        "Formula": 26,
+        "Formula": 28,
         "Regal": 2,
         "Cobalt": 1,
         "Chaparral": 1
@@ -2846,7 +2846,7 @@
       ],
       "priceLow": 69995,
       "priceHigh": 914454,
-      "priceQuality": "partial-53pct"
+      "priceQuality": "partial-50pct"
     },
     "performance-marine": {
       "name": "Performance Marine Watersports",
@@ -2879,6 +2879,10 @@
         ],
         [
           341763,
+          "new"
+        ],
+        [
+          303194,
           "new"
         ],
         [
@@ -3024,7 +3028,7 @@
       ],
       "priceLow": 49990,
       "priceHigh": 435990,
-      "priceQuality": "partial-83pct"
+      "priceQuality": "partial-85pct"
     },
     "heartland-marine": {
       "name": "Heartland Marine",
