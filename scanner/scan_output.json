@@ -3,16 +3,16 @@
     "big-thunder-marine": {
       "name": "Big Thunder Marine",
       "isOwn": true,
-      "total": 209,
-      "new": 112,
-      "used": 97,
+      "total": 204,
+      "new": 108,
+      "used": 96,
       "category": {
         "Pontoon / Tritoon": 43,
         "Wakeboard / Ski": 54,
-        "Center Console": 37,
+        "Center Console": 34,
         "Cruiser / Cabin": 22,
         "Bowrider": 23,
-        "Performance": 14,
+        "Performance": 12,
         "Yacht": 4,
         "Fishing": 0,
         "Power": 7,
@@ -21,7 +21,7 @@
       "brand": {
         "Dutch American": 2,
         "Cigarette": 3,
-        "Fountain": 12,
+        "Fountain": 11,
         "Invictus": 8,
         "Pirelli": 1,
         "Chris Craft": 6,
@@ -29,11 +29,9 @@
         "Sea Ray": 8,
         "Jeanneau": 1,
         "YOT": 2,
-        "Opus": 2,
         "Schaefer": 1,
         "Tige": 22,
         "Amp": 1,
-        "Donzi": 6,
         "Cobalt": 4,
         "Formula": 7,
         "Regal": 2,
@@ -45,6 +43,7 @@
         "Navan": 1,
         "Aviara": 1,
         "Capoforte": 6,
+        "Donzi": 4,
         "Deep Impact": 1,
         "Glasstream": 1,
         "JC Tritoon": 7,
@@ -147,20 +146,8 @@
           "new"
         ],
         [
-          544737,
-          "new"
-        ],
-        [
           531295,
           "new"
-        ],
-        [
-          516789,
-          "new"
-        ],
-        [
-          499900,
-          "used"
         ],
         [
           475000,
@@ -191,15 +178,7 @@
           "new"
         ],
         [
-          435000,
-          "new"
-        ],
-        [
           426449,
-          "new"
-        ],
-        [
-          410000,
           "new"
         ],
         [
@@ -894,23 +873,24 @@
     "marinemax": {
       "name": "MarineMax",
       "isOwn": false,
-      "total": 53,
-      "new": 31,
-      "used": 22,
+      "total": 56,
+      "new": 33,
+      "used": 23,
       "category": {
+        "Other": 2,
+        "Performance": 8,
         "Pontoon / Tritoon": 13,
         "Fishing": 5,
-        "Performance": 6,
         "Cruiser / Cabin": 15,
         "Center Console": 1,
         "Yacht": 9,
-        "Other": 1,
         "Wakeboard / Ski": 1,
         "Bowrider": 2
       },
       "brand": {
+        "Galeon": 1,
+        "Boston Whaler": 6,
         "Harris": 13,
-        "Boston Whaler": 4,
         "Sea Ray": 22,
         "Sunseeker": 1,
         "Regal": 1,
@@ -922,6 +902,18 @@
         "Ocean Alexander": 1
       },
       "prices": [
+        [
+          749000,
+          "used"
+        ],
+        [
+          70228,
+          "new"
+        ],
+        [
+          29855,
+          "new"
+        ],
         [
           130139,
           "new"
@@ -1135,29 +1127,29 @@
           "new"
         ]
       ],
-      "priceLow": 39900,
+      "priceLow": 29855,
       "priceHigh": 1499999,
       "priceQuality": "full"
     },
     "performance-boat-center": {
       "name": "Performance Boat Center",
       "isOwn": false,
-      "total": 115,
-      "new": 13,
-      "used": 100,
+      "total": 113,
+      "new": 12,
+      "used": 99,
       "category": {
         "Fishing": 1,
         "Other": 43,
         "Bowrider": 8,
-        "Center Console": 35,
+        "Center Console": 33,
         "Performance": 22,
         "Power": 2,
         "Cruiser / Cabin": 4
       },
       "brand": {
         "Skater": 10,
-        "Sunsation Powerboats": 20,
-        "MTI": 19,
+        "Sunsation Powerboats": 19,
+        "MTI": 18,
         "Outerlimits": 3,
         "IRON": 2,
         "Performance Powerboats": 4,
@@ -1405,10 +1397,6 @@
           "used"
         ],
         [
-          329950,
-          "used"
-        ],
-        [
           499950,
           "used"
         ],
@@ -1470,10 +1458,6 @@
         ],
         [
           799950,
-          "used"
-        ],
-        [
-          224950,
           "used"
         ],
         [
@@ -2039,13 +2023,13 @@
       "new": 18,
       "used": 37,
       "category": {
-        "Cruiser / Cabin": 2,
-        "Bowrider": 40,
-        "Pontoon / Tritoon": 3,
         "Fishing": 1,
         "Performance": 1,
+        "Bowrider": 40,
+        "Pontoon / Tritoon": 3,
         "Wakeboard / Ski": 7,
-        "Yacht": 1
+        "Yacht": 1,
+        "Cruiser / Cabin": 2
       },
       "brand": {
         "Carver": 1,
@@ -2763,17 +2747,17 @@
     "formula-boats-mo": {
       "name": "Formula Boats of Missouri",
       "isOwn": false,
-      "total": 32,
-      "new": 17,
+      "total": 31,
+      "new": 16,
       "used": 15,
       "category": {
         "Center Console": 1,
         "Cruiser / Cabin": 2,
-        "Bowrider": 27,
+        "Bowrider": 26,
         "Other": 2
       },
       "brand": {
-        "Formula": 28,
+        "Formula": 27,
         "Regal": 2,
         "Cobalt": 1,
         "Chaparral": 1
@@ -2846,7 +2830,7 @@
       ],
       "priceLow": 69995,
       "priceHigh": 914454,
-      "priceQuality": "partial-50pct"
+      "priceQuality": "partial-52pct"
     },
     "performance-marine": {
       "name": "Performance Marine Watersports",
@@ -3859,16 +3843,16 @@
     "surdyke-yamaha": {
       "name": "Surdyke Yamaha & Marina",
       "isOwn": false,
-      "total": 114,
+      "total": 115,
       "new": 77,
-      "used": 37,
+      "used": 38,
       "category": {
         "Pontoon / Tritoon": 19,
         "Wakeboard / Ski": 1,
         "Center Console": 11,
         "Cruiser / Cabin": 16,
         "Bowrider": 28,
-        "Performance": 6,
+        "Performance": 7,
         "Yacht": 1,
         "Fishing": 22,
         "Power": 1,
@@ -3887,7 +3871,7 @@
         "Axopar": 11,
         "Landa": 1,
         "RANGER": 1,
-        "Yamaha": 7,
+        "Yamaha": 8,
         "Bayliner": 3,
         "Four Winns": 3,
         "Nitro": 1,
@@ -3912,7 +3896,7 @@
           "new"
         ],
         [
-          389900,
+          427760,
           "new"
         ],
         [
@@ -4237,6 +4221,10 @@
         ],
         [
           22999,
+          "used"
+        ],
+        [
+          25999,
           "used"
         ],
         [
