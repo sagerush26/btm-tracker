@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-17T12:00:38.118206+00:00",
+  "lastScan": "2026-12-18T11:43:34.173046+00:00",
   "competitors": [
     {
       "id": "big-thunder-marine",
@@ -25,7 +25,7 @@
       "isOwn": true,
       "scanStatus": "verified",
       "verificationReason": "Verified",
-      "lastVerified": "2026-12-17T12:00:38.118206+00:00",
+      "lastVerified": "2026-12-18T11:43:34.173046+00:00",
       "totalInventory": 204,
       "newInventory": 108,
       "usedInventory": 96,
@@ -50,11 +50,11 @@
       "location": "All Locations",
       "scanStatus": "verified",
       "verificationReason": "Verified",
-      "lastVerified": "2026-12-17T12:00:38.118206+00:00",
-      "totalInventory": 56,
-      "newInventory": 33,
-      "usedInventory": 23,
-      "averagePrice": 375462.82
+      "lastVerified": "2026-12-18T11:43:34.173046+00:00",
+      "totalInventory": 58,
+      "newInventory": 34,
+      "usedInventory": 24,
+      "averagePrice": 390039.02
     },
     {
       "id": "performance-boat-center",
@@ -71,7 +71,7 @@
       "location": "All Locations",
       "scanStatus": "verified",
       "verificationReason": "Verified (totals/condition from site facets; price is a range-based estimate, not a full listing average)",
-      "lastVerified": "2026-12-17T12:00:38.118206+00:00",
+      "lastVerified": "2026-12-18T11:43:34.173046+00:00",
       "totalInventory": 113,
       "newInventory": 12,
       "usedInventory": 99,
@@ -91,7 +91,7 @@
       "location": "All Locations",
       "scanStatus": "verified",
       "verificationReason": "Verified (totals/condition from site facets; price is a range-based estimate, not a full listing average)",
-      "lastVerified": "2026-12-17T12:00:38.118206+00:00",
+      "lastVerified": "2026-12-18T11:43:34.173046+00:00",
       "totalInventory": 103,
       "newInventory": 61,
       "usedInventory": 42,
@@ -110,7 +110,7 @@
       "location": "All Locations",
       "scanStatus": "verified",
       "verificationReason": "Verified (totals/condition from site facets; price is a range-based estimate, not a full listing average)",
-      "lastVerified": "2026-12-17T12:00:38.118206+00:00",
+      "lastVerified": "2026-12-18T11:43:34.173046+00:00",
       "totalInventory": 55,
       "newInventory": 18,
       "usedInventory": 37,
@@ -130,11 +130,11 @@
       "location": "All Locations",
       "scanStatus": "verified",
       "verificationReason": "Verified (totals/condition from site facets; price is a range-based estimate, not a full listing average)",
-      "lastVerified": "2026-12-17T12:00:38.118206+00:00",
-      "totalInventory": 99,
+      "lastVerified": "2026-12-18T11:43:34.173046+00:00",
+      "totalInventory": 101,
       "newInventory": 66,
-      "usedInventory": 33,
-      "averagePrice": 173395.51
+      "usedInventory": 35,
+      "averagePrice": 171219.67
     },
     {
       "id": "premier-advantage",
@@ -151,7 +151,7 @@
       "location": "All Locations",
       "scanStatus": "verified",
       "verificationReason": "Verified (totals/condition from site facets; price is a range-based estimate, not a full listing average)",
-      "lastVerified": "2026-12-17T12:00:38.118206+00:00",
+      "lastVerified": "2026-12-18T11:43:34.173046+00:00",
       "totalInventory": 72,
       "newInventory": 10,
       "usedInventory": 62,
@@ -167,11 +167,11 @@
       "location": "All Locations",
       "scanStatus": "verified",
       "verificationReason": "Verified (totals/condition from site facets; price is a range-based estimate, not a full listing average)",
-      "lastVerified": "2026-12-17T12:00:38.118206+00:00",
-      "totalInventory": 31,
-      "newInventory": 16,
-      "usedInventory": 15,
-      "averagePrice": 310250.56
+      "lastVerified": "2026-12-18T11:43:34.173046+00:00",
+      "totalInventory": 33,
+      "newInventory": 17,
+      "usedInventory": 16,
+      "averagePrice": 304941.41
     },
     {
       "id": "performance-marine",
@@ -185,11 +185,11 @@
       "location": "All Locations",
       "scanStatus": "verified",
       "verificationReason": "Verified",
-      "lastVerified": "2026-12-17T12:00:38.118206+00:00",
+      "lastVerified": "2026-12-18T11:43:34.173046+00:00",
       "totalInventory": 46,
       "newInventory": 24,
       "usedInventory": 22,
-      "averagePrice": 192298.46
+      "averagePrice": 193760.0
     },
     {
       "id": "heartland-marine",
@@ -201,7 +201,7 @@
       "location": "All Locations",
       "scanStatus": "carried_forward",
       "verificationReason": "Live scrape failed after retry; showing last known-good values.",
-      "lastVerified": "2026-12-17T12:00:38.118206+00:00",
+      "lastVerified": "2026-12-18T11:43:34.173046+00:00",
       "totalInventory": 74,
       "newInventory": 25,
       "usedInventory": 49,
@@ -222,12 +222,12 @@
       ],
       "location": "All Locations",
       "scanStatus": "verified",
-      "verificationReason": "Verified (totals/condition from site facets; price is a range-based estimate, not a full listing average)",
-      "lastVerified": "2026-12-17T12:00:38.118206+00:00",
-      "totalInventory": 51,
+      "verificationReason": "Verified",
+      "lastVerified": "2026-12-18T11:43:34.173046+00:00",
+      "totalInventory": 53,
       "newInventory": 36,
-      "usedInventory": 15,
-      "averagePrice": 139586.29
+      "usedInventory": 17,
+      "averagePrice": 136768.11
     },
     {
       "id": "premier-54",
@@ -241,11 +241,11 @@
       "location": "All Locations",
       "scanStatus": "verified",
       "verificationReason": "Verified",
-      "lastVerified": "2026-12-17T12:00:38.118206+00:00",
-      "totalInventory": 99,
+      "lastVerified": "2026-12-18T11:43:34.173046+00:00",
+      "totalInventory": 100,
       "newInventory": 57,
-      "usedInventory": 41,
-      "averagePrice": 154349.07
+      "usedInventory": 42,
+      "averagePrice": 153742.45
     },
     {
       "id": "martys-marine",
@@ -260,7 +260,7 @@
       "location": "All Locations",
       "scanStatus": "verified",
       "verificationReason": "Verified",
-      "lastVerified": "2026-12-17T12:00:38.118206+00:00",
+      "lastVerified": "2026-12-18T11:43:34.173046+00:00",
       "totalInventory": 45,
       "newInventory": 44,
       "usedInventory": 1,
@@ -279,7 +279,7 @@
       "location": "All Locations",
       "scanStatus": "verified",
       "verificationReason": "Verified",
-      "lastVerified": "2026-12-17T12:00:38.118206+00:00",
+      "lastVerified": "2026-12-18T11:43:34.173046+00:00",
       "totalInventory": 115,
       "newInventory": 77,
       "usedInventory": 38,
@@ -297,7 +297,7 @@
       "location": "All Locations",
       "scanStatus": "verified",
       "verificationReason": "Verified (totals/condition from site facets; price is a range-based estimate, not a full listing average)",
-      "lastVerified": "2026-12-17T12:00:38.118206+00:00",
+      "lastVerified": "2026-12-18T11:43:34.173046+00:00",
       "totalInventory": 38,
       "newInventory": 24,
       "usedInventory": 14,

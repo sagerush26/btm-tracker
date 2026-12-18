@@ -873,35 +873,43 @@
     "marinemax": {
       "name": "MarineMax",
       "isOwn": false,
-      "total": 56,
-      "new": 33,
-      "used": 23,
+      "total": 58,
+      "new": 34,
+      "used": 24,
       "category": {
+        "Performance": 9,
+        "Yacht": 10,
         "Other": 2,
-        "Performance": 8,
         "Pontoon / Tritoon": 13,
         "Fishing": 5,
         "Cruiser / Cabin": 15,
         "Center Console": 1,
-        "Yacht": 9,
         "Wakeboard / Ski": 1,
         "Bowrider": 2
       },
       "brand": {
+        "Sea Ray": 23,
+        "Cruisers Yachts": 6,
         "Galeon": 1,
         "Boston Whaler": 6,
         "Harris": 13,
-        "Sea Ray": 22,
         "Sunseeker": 1,
         "Regal": 1,
         "Chaparral": 1,
         "Aviara": 3,
         "Nautique": 1,
-        "Cruisers Yachts": 5,
         "Saxdor": 1,
         "Ocean Alexander": 1
       },
       "prices": [
+        [
+          710000,
+          "used"
+        ],
+        [
+          886345,
+          "new"
+        ],
         [
           749000,
           "used"
@@ -2023,13 +2031,13 @@
       "new": 18,
       "used": 37,
       "category": {
-        "Fishing": 1,
         "Performance": 1,
+        "Cruiser / Cabin": 2,
+        "Fishing": 1,
         "Bowrider": 40,
-        "Pontoon / Tritoon": 3,
-        "Wakeboard / Ski": 7,
         "Yacht": 1,
-        "Cruiser / Cabin": 2
+        "Wakeboard / Ski": 7,
+        "Pontoon / Tritoon": 3
       },
       "brand": {
         "Carver": 1,
@@ -2208,21 +2216,22 @@
     "iguana-marine": {
       "name": "Iguana Marine Group",
       "isOwn": false,
-      "total": 99,
+      "total": 101,
       "new": 66,
-      "used": 33,
+      "used": 35,
       "category": {
         "Pontoon / Tritoon": 34,
-        "Wakeboard / Ski": 22,
+        "Wakeboard / Ski": 23,
         "Center Console": 5,
         "Cruiser / Cabin": 4,
         "Bowrider": 11,
-        "Performance": 5,
+        "Performance": 6,
         "Yacht": 8,
         "Fishing": 9,
         "Other": 1
       },
       "brand": {
+        "Malibu": 16,
         "Axis": 10,
         "iKon": 6,
         "Formula": 7,
@@ -2233,7 +2242,6 @@
         "Supra": 1,
         "Black Thunder Powerboats": 1,
         "Godrey": 1,
-        "Malibu": 14,
         "Bennington": 1,
         "Ikon Boats": 1,
         "Rinker": 1,
@@ -2254,6 +2262,10 @@
         "Caymas Boats": 1
       },
       "prices": [
+        [
+          64900,
+          "used"
+        ],
         [
           89900,
           "used"
@@ -2317,6 +2329,10 @@
         [
           467968,
           "new"
+        ],
+        [
+          110000,
+          "used"
         ],
         [
           143762,
@@ -2747,17 +2763,17 @@
     "formula-boats-mo": {
       "name": "Formula Boats of Missouri",
       "isOwn": false,
-      "total": 31,
-      "new": 16,
-      "used": 15,
+      "total": 33,
+      "new": 17,
+      "used": 16,
       "category": {
         "Center Console": 1,
         "Cruiser / Cabin": 2,
-        "Bowrider": 26,
-        "Other": 2
+        "Bowrider": 27,
+        "Other": 3
       },
       "brand": {
-        "Formula": 27,
+        "Formula": 29,
         "Regal": 2,
         "Cobalt": 1,
         "Chaparral": 1
@@ -2793,6 +2809,10 @@
         ],
         [
           224995,
+          "used"
+        ],
+        [
+          219995,
           "used"
         ],
         [
@@ -2847,9 +2867,9 @@
         "Balise": 1,
         "Mastercraft": 31,
         "Crest": 5,
-        "Supra": 6,
+        "Supra": 5,
+        "Moomba": 2,
         "Cobalt": 1,
-        "Moomba": 1,
         "Nautique": 1
       },
       "prices": [
@@ -2970,6 +2990,10 @@
           "used"
         ],
         [
+          126990,
+          "used"
+        ],
+        [
           118990,
           "used"
         ],
@@ -3002,10 +3026,6 @@
           "used"
         ],
         [
-          69990,
-          "used"
-        ],
-        [
           49990,
           "used"
         ]
@@ -3030,24 +3050,24 @@
     "stateamind": {
       "name": "Stateamind Water Sports",
       "isOwn": false,
-      "total": 51,
+      "total": 53,
       "new": 36,
-      "used": 15,
+      "used": 17,
       "category": {
-        "Wakeboard / Ski": 11,
+        "Wakeboard / Ski": 13,
         "Pontoon / Tritoon": 27,
         "Bowrider": 6,
         "Fishing": 3,
         "Yacht": 4
       },
       "brand": {
+        "Malibu": 7,
         "Axis": 4,
         "Godfrey": 24,
         "Coach Pontoons": 1,
         "Supra": 1,
         "Black Thunder Powerboats": 1,
         "Godrey": 1,
-        "Malibu": 5,
         "Bennington": 1,
         "Ikon Boats": 1,
         "Rinker": 1,
@@ -3061,6 +3081,10 @@
         "iKon": 1
       },
       "prices": [
+        [
+          64900,
+          "used"
+        ],
         [
           89900,
           "used"
@@ -3080,6 +3104,10 @@
         [
           97393,
           "new"
+        ],
+        [
+          110000,
+          "used"
         ],
         [
           53672,
@@ -3204,20 +3232,20 @@
       ],
       "priceLow": 14872,
       "priceHigh": 693705,
-      "priceQuality": "partial-69pct"
+      "priceQuality": "partial-70pct"
     },
     "premier-54": {
       "name": "Premier 54 Motorsports",
       "isOwn": false,
-      "total": 99,
+      "total": 100,
       "new": 57,
-      "used": 41,
+      "used": 42,
       "category": {
         "Fishing": 10,
         "Cruiser / Cabin": 3,
         "Pontoon / Tritoon": 19,
         "Wakeboard / Ski": 14,
-        "Other": 10,
+        "Other": 11,
         "Performance": 40,
         "Bowrider": 3
       },
@@ -3243,7 +3271,8 @@
         "Triton": 1,
         "Rinker": 1,
         "Sea": 2,
-        "G3": 1
+        "G3": 1,
+        "Monterey": 1
       },
       "prices": [
         [
@@ -3633,6 +3662,10 @@
         [
           264900,
           "used"
+        ],
+        [
+          94900,
+          "used"
         ]
       ],
       "priceLow": 5500,
@@ -3862,16 +3895,16 @@
         "Yamaha Marine": 10,
         "Beneteau": 5,
         "Cobalt Boats": 1,
-        "Yamaha Boats": 18,
+        "Yamaha Boats": 20,
         "Scarab": 6,
         "Sun Tracker": 1,
         "SunCatcher/G3": 1,
         "G3": 32,
         "Sundance": 1,
         "Axopar": 11,
-        "Landa": 1,
+        "Landau": 1,
         "RANGER": 1,
-        "Yamaha": 8,
+        "Yamaha": 6,
         "Bayliner": 3,
         "Four Winns": 3,
         "Nitro": 1,
