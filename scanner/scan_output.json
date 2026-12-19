@@ -406,6 +406,10 @@
           "used"
         ],
         [
+          169900,
+          "used"
+        ],
+        [
           168500,
           "used"
         ],
@@ -790,10 +794,6 @@
           "new"
         ],
         [
-          169900,
-          "used"
-        ],
-        [
           25997,
           "used"
         ],
@@ -873,26 +873,26 @@
     "marinemax": {
       "name": "MarineMax",
       "isOwn": false,
-      "total": 58,
-      "new": 34,
+      "total": 59,
+      "new": 35,
       "used": 24,
       "category": {
+        "Pontoon / Tritoon": 14,
         "Performance": 9,
-        "Yacht": 10,
-        "Other": 2,
-        "Pontoon / Tritoon": 13,
+        "Yacht": 11,
         "Fishing": 5,
         "Cruiser / Cabin": 15,
         "Center Console": 1,
+        "Other": 1,
         "Wakeboard / Ski": 1,
         "Bowrider": 2
       },
       "brand": {
+        "Harris": 14,
         "Sea Ray": 23,
         "Cruisers Yachts": 6,
         "Galeon": 1,
         "Boston Whaler": 6,
-        "Harris": 13,
         "Sunseeker": 1,
         "Regal": 1,
         "Chaparral": 1,
@@ -902,6 +902,10 @@
         "Ocean Alexander": 1
       },
       "prices": [
+        [
+          179490,
+          "new"
+        ],
         [
           710000,
           "used"
@@ -2031,13 +2035,13 @@
       "new": 18,
       "used": 37,
       "category": {
-        "Performance": 1,
-        "Cruiser / Cabin": 2,
-        "Fishing": 1,
         "Bowrider": 40,
-        "Yacht": 1,
+        "Cruiser / Cabin": 2,
+        "Pontoon / Tritoon": 3,
         "Wakeboard / Ski": 7,
-        "Pontoon / Tritoon": 3
+        "Performance": 1,
+        "Yacht": 1,
+        "Fishing": 1
       },
       "brand": {
         "Carver": 1,
@@ -2217,13 +2221,13 @@
       "name": "Iguana Marine Group",
       "isOwn": false,
       "total": 101,
-      "new": 66,
-      "used": 35,
+      "new": 65,
+      "used": 36,
       "category": {
         "Pontoon / Tritoon": 34,
-        "Wakeboard / Ski": 23,
+        "Wakeboard / Ski": 24,
         "Center Console": 5,
-        "Cruiser / Cabin": 4,
+        "Cruiser / Cabin": 3,
         "Bowrider": 11,
         "Performance": 6,
         "Yacht": 8,
@@ -2231,7 +2235,7 @@
         "Other": 1
       },
       "brand": {
-        "Malibu": 16,
+        "Malibu": 17,
         "Axis": 10,
         "iKon": 6,
         "Formula": 7,
@@ -2250,7 +2254,6 @@
         "Bass Tracker": 1,
         "Statement Marine": 2,
         "Schaefer": 1,
-        "granfort": 1,
         "Crowline": 1,
         "Avalon": 2,
         "Chapparal": 1,
@@ -2367,6 +2370,10 @@
           "used"
         ],
         [
+          59912,
+          "used"
+        ],
+        [
           74999,
           "used"
         ],
@@ -2412,10 +2419,6 @@
         ],
         [
           684632,
-          "new"
-        ],
-        [
-          172000,
           "new"
         ],
         [
@@ -2586,15 +2589,15 @@
     "premier-advantage": {
       "name": "Premier Advantage Marine",
       "isOwn": false,
-      "total": 72,
+      "total": 73,
       "new": 10,
-      "used": 62,
+      "used": 63,
       "category": {
-        "Pontoon / Tritoon": 5,
+        "Pontoon / Tritoon": 6,
         "Wakeboard / Ski": 5,
         "Center Console": 3,
-        "Cruiser / Cabin": 6,
-        "Bowrider": 37,
+        "Cruiser / Cabin": 5,
+        "Bowrider": 38,
         "Performance": 0,
         "Yacht": 0,
         "Fishing": 16,
@@ -2681,6 +2684,10 @@
         ],
         [
           19900,
+          "used"
+        ],
+        [
+          29900,
           "used"
         ],
         [
@@ -3050,18 +3057,18 @@
     "stateamind": {
       "name": "Stateamind Water Sports",
       "isOwn": false,
-      "total": 53,
+      "total": 54,
       "new": 36,
-      "used": 17,
+      "used": 18,
       "category": {
-        "Wakeboard / Ski": 13,
+        "Wakeboard / Ski": 14,
         "Pontoon / Tritoon": 27,
         "Bowrider": 6,
         "Fishing": 3,
         "Yacht": 4
       },
       "brand": {
-        "Malibu": 7,
+        "Malibu": 8,
         "Axis": 4,
         "Godfrey": 24,
         "Coach Pontoons": 1,
@@ -3123,6 +3130,10 @@
         ],
         [
           79782,
+          "used"
+        ],
+        [
+          59912,
           "used"
         ],
         [
@@ -3876,16 +3887,16 @@
     "surdyke-yamaha": {
       "name": "Surdyke Yamaha & Marina",
       "isOwn": false,
-      "total": 115,
+      "total": 116,
       "new": 77,
-      "used": 38,
+      "used": 39,
       "category": {
         "Pontoon / Tritoon": 19,
         "Wakeboard / Ski": 1,
         "Center Console": 11,
         "Cruiser / Cabin": 16,
         "Bowrider": 28,
-        "Performance": 7,
+        "Performance": 8,
         "Yacht": 1,
         "Fishing": 22,
         "Power": 1,
@@ -3895,16 +3906,16 @@
         "Yamaha Marine": 10,
         "Beneteau": 5,
         "Cobalt Boats": 1,
-        "Yamaha Boats": 20,
+        "Yamaha Boats": 18,
         "Scarab": 6,
         "Sun Tracker": 1,
         "SunCatcher/G3": 1,
-        "G3": 32,
+        "G3": 31,
         "Sundance": 1,
         "Axopar": 11,
         "Landau": 1,
         "RANGER": 1,
-        "Yamaha": 6,
+        "Yamaha": 9,
         "Bayliner": 3,
         "Four Winns": 3,
         "Nitro": 1,
@@ -3915,6 +3926,7 @@
         "Rinker": 1,
         "FORMULA": 1,
         "PLAYCRAFT": 1,
+        "Suncatcher/G3": 1,
         "Fountain": 1,
         "Tracker\u00ae Boats": 2,
         "Sea Ray": 1
@@ -4306,6 +4318,10 @@
         ],
         [
           29999,
+          "used"
+        ],
+        [
+          19499,
           "used"
         ],
         [
