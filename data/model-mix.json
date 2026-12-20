@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T11:10:20.378862+00:00",
+  "lastUpdated": "2026-12-20T11:18:34.909021+00:00",
   "dealers": [
     {
       "id": "big-thunder-marine",
@@ -235,13 +235,13 @@
         "Used": 37
       },
       "byCategory": {
-        "Bowrider": 40,
-        "Cruiser / Cabin": 2,
-        "Pontoon / Tritoon": 3,
         "Wakeboard / Ski": 7,
+        "Bowrider": 40,
+        "Fishing": 1,
+        "Pontoon / Tritoon": 3,
         "Performance": 1,
         "Yacht": 1,
-        "Fishing": 1
+        "Cruiser / Cabin": 2
       },
       "byBrand": {
         "Carver": 1,
@@ -270,17 +270,17 @@
       "id": "iguana-marine",
       "name": "Iguana Marine Group",
       "isOwn": false,
-      "totalBoats": 101,
-      "newBoats": 65,
+      "totalBoats": 100,
+      "newBoats": 64,
       "usedBoats": 36,
-      "avgPriceNew": 221324.18,
+      "avgPriceNew": 246709.42,
       "avgPriceUsed": 105028.63,
       "byCondition": {
-        "New": 65,
+        "New": 64,
         "Used": 36
       },
       "byCategory": {
-        "Pontoon / Tritoon": 34,
+        "Pontoon / Tritoon": 33,
         "Wakeboard / Ski": 24,
         "Center Console": 5,
         "Cruiser / Cabin": 3,
@@ -295,7 +295,7 @@
         "Axis": 10,
         "iKon": 7,
         "Formula": 7,
-        "Godfrey": 28,
+        "Godfrey": 27,
         "Coach Pontoons": 2,
         "Four Winns": 5,
         "HCB": 3,
@@ -367,23 +367,23 @@
       "id": "formula-boats-mo",
       "name": "Formula Boats of Missouri",
       "isOwn": false,
-      "totalBoats": 33,
-      "newBoats": 17,
+      "totalBoats": 32,
+      "newBoats": 16,
       "usedBoats": 16,
       "avgPriceNew": 914454.0,
       "avgPriceUsed": 266846.88,
       "byCondition": {
-        "New": 17,
+        "New": 16,
         "Used": 16
       },
       "byCategory": {
         "Center Console": 1,
         "Cruiser / Cabin": 2,
-        "Bowrider": 27,
+        "Bowrider": 26,
         "Other": 3
       },
       "byBrand": {
-        "Formula": 29,
+        "Formula": 28,
         "Regal": 2,
         "Cobalt": 1,
         "Chaparral": 1
@@ -395,24 +395,24 @@
       "id": "performance-marine",
       "name": "Performance Marine Watersports",
       "isOwn": false,
-      "totalBoats": 46,
+      "totalBoats": 45,
       "newBoats": 24,
-      "usedBoats": 22,
-      "avgPriceNew": 213036.82,
-      "avgPriceUsed": 168813.53,
+      "usedBoats": 21,
+      "avgPriceNew": 224417.95,
+      "avgPriceUsed": 168115.0,
       "byCondition": {
         "New": 24,
-        "Used": 22
+        "Used": 21
       },
       "byCategory": {
-        "Pontoon / Tritoon": 6,
-        "Wakeboard / Ski": 39,
+        "Pontoon / Tritoon": 4,
+        "Wakeboard / Ski": 40,
         "Other": 1
       },
       "byBrand": {
         "Balise": 1,
-        "MasterCraft": 31,
-        "Crest": 5,
+        "MasterCraft": 32,
+        "Crest": 3,
         "Supra": 5,
         "Moomba": 2,
         "Cobalt": 1,
@@ -443,18 +443,18 @@
       "id": "stateamind",
       "name": "Stateamind Water Sports",
       "isOwn": false,
-      "totalBoats": 54,
-      "newBoats": 36,
+      "totalBoats": 53,
+      "newBoats": 35,
       "usedBoats": 18,
-      "avgPriceNew": 154764.19,
+      "avgPriceNew": 184101.77,
       "avgPriceUsed": 110016.71,
       "byCondition": {
-        "New": 36,
+        "New": 35,
         "Used": 18
       },
       "byCategory": {
         "Wakeboard / Ski": 14,
-        "Pontoon / Tritoon": 27,
+        "Pontoon / Tritoon": 26,
         "Bowrider": 6,
         "Fishing": 3,
         "Yacht": 4
@@ -462,7 +462,7 @@
       "byBrand": {
         "Malibu": 8,
         "Axis": 4,
-        "Godfrey": 24,
+        "Godfrey": 23,
         "Coach Pontoons": 1,
         "Supra": 1,
         "Black Thunder Powerboats": 1,
@@ -589,7 +589,7 @@
         "Scarab": 6,
         "Sun Tracker": 1,
         "SunCatcher/G3": 1,
-        "G3": 31,
+        "G3": 32,
         "Sundance": 1,
         "Axopar": 11,
         "Landau": 1,
@@ -604,7 +604,6 @@
         "Rinker": 1,
         "Formula": 1,
         "PlayCraft": 1,
-        "Suncatcher/G3": 1,
         "Fountain": 1,
         "Tracker\u00ae": 2,
         "Sea Ray": 1
@@ -651,19 +650,19 @@
     }
   ],
   "marketTotals": {
-    "totalBoats": 1214,
-    "newBoats": 613,
-    "usedBoats": 598,
+    "totalBoats": 1210,
+    "newBoats": 610,
+    "usedBoats": 597,
     "byCondition": {
-      "New": 613,
-      "Used": 598
+      "New": 610,
+      "Used": 597
     },
     "byCategory": {
-      "Pontoon / Tritoon": 280,
-      "Wakeboard / Ski": 171,
+      "Pontoon / Tritoon": 276,
+      "Wakeboard / Ski": 172,
       "Center Console": 92,
       "Cruiser / Cabin": 85,
-      "Bowrider": 230,
+      "Bowrider": 229,
       "Performance": 100,
       "Yacht": 29,
       "Fishing": 67,
@@ -673,16 +672,16 @@
     "byBrand": {
       "Chaparral": 57,
       "Bennington": 55,
-      "Godfrey": 52,
+      "Godfrey": 50,
       "Four Winns": 49,
-      "Formula": 48,
-      "MasterCraft": 47,
+      "MasterCraft": 48,
+      "Formula": 47,
       "Cobalt": 44,
       "Barletta": 44,
       "Sea Ray": 40,
       "Regal": 39,
+      "G3": 33,
       "Yamaha": 32,
-      "G3": 32,
       "Viaggio": 27,
       "Crownline": 26,
       "Tige": 25,
@@ -710,7 +709,6 @@
       "JC Tritoon": 7,
       "Supra": 7,
       "Capoforte": 6,
-      "Crest": 6,
       "Boston Whaler": 6,
       "Grady-White": 6,
       "AMP": 5,
@@ -721,6 +719,7 @@
       "Aviara": 4,
       "Donzi": 4,
       "Outerlimits": 4,
+      "Crest": 4,
       "Performance Powerboats": 4,
       "Wellcraft": 4,
       "Tiara Yachts": 4,
@@ -804,7 +803,6 @@
       "Nitro": 1,
       "Bass Cat": 1,
       "Tahoe\u00ae": 1,
-      "Suncatcher/G3": 1,
       "Pursuit": 1,
       "Tahoe": 1,
       "Finseeker": 1,
@@ -813,6 +811,6 @@
     "byLength": {},
     "byPropulsion": {}
   },
-  "scanId": "scan-20261219",
-  "date": "2026-12-19"
+  "scanId": "scan-20261220",
+  "date": "2026-12-20"
 }

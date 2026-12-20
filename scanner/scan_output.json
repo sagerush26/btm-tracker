@@ -2035,13 +2035,13 @@
       "new": 18,
       "used": 37,
       "category": {
-        "Bowrider": 40,
-        "Cruiser / Cabin": 2,
-        "Pontoon / Tritoon": 3,
         "Wakeboard / Ski": 7,
+        "Bowrider": 40,
+        "Fishing": 1,
+        "Pontoon / Tritoon": 3,
         "Performance": 1,
         "Yacht": 1,
-        "Fishing": 1
+        "Cruiser / Cabin": 2
       },
       "brand": {
         "Carver": 1,
@@ -2220,11 +2220,11 @@
     "iguana-marine": {
       "name": "Iguana Marine Group",
       "isOwn": false,
-      "total": 101,
-      "new": 65,
+      "total": 100,
+      "new": 64,
       "used": 36,
       "category": {
-        "Pontoon / Tritoon": 34,
+        "Pontoon / Tritoon": 33,
         "Wakeboard / Ski": 24,
         "Center Console": 5,
         "Cruiser / Cabin": 3,
@@ -2239,7 +2239,7 @@
         "Axis": 10,
         "iKon": 6,
         "Formula": 7,
-        "Godfrey": 28,
+        "Godfrey": 27,
         "Coach Pontoons": 2,
         "Four Winns": 5,
         "HCB": 3,
@@ -2290,10 +2290,6 @@
           "new"
         ],
         [
-          118717,
-          "new"
-        ],
-        [
           81000,
           "used"
         ],
@@ -2320,10 +2316,6 @@
         [
           426287,
           "used"
-        ],
-        [
-          97393,
-          "new"
         ],
         [
           785365,
@@ -2450,10 +2442,6 @@
           "used"
         ],
         [
-          194987,
-          "new"
-        ],
-        [
           214685,
           "new"
         ],
@@ -2522,31 +2510,11 @@
           "new"
         ],
         [
-          73335,
-          "new"
-        ],
-        [
-          72946,
-          "new"
-        ],
-        [
           79987,
           "new"
         ],
         [
           69947,
-          "new"
-        ],
-        [
-          107998,
-          "new"
-        ],
-        [
-          96362,
-          "new"
-        ],
-        [
-          94987,
           "new"
         ],
         [
@@ -2584,7 +2552,7 @@
       ],
       "priceLow": 14872,
       "priceHigh": 1875000,
-      "priceQuality": "partial-78pct"
+      "priceQuality": "partial-71pct"
     },
     "premier-advantage": {
       "name": "Premier Advantage Marine",
@@ -2770,17 +2738,17 @@
     "formula-boats-mo": {
       "name": "Formula Boats of Missouri",
       "isOwn": false,
-      "total": 33,
-      "new": 17,
+      "total": 32,
+      "new": 16,
       "used": 16,
       "category": {
         "Center Console": 1,
         "Cruiser / Cabin": 2,
-        "Bowrider": 27,
+        "Bowrider": 26,
         "Other": 3
       },
       "brand": {
-        "Formula": 29,
+        "Formula": 28,
         "Regal": 2,
         "Cobalt": 1,
         "Chaparral": 1
@@ -2857,23 +2825,23 @@
       ],
       "priceLow": 69995,
       "priceHigh": 914454,
-      "priceQuality": "partial-52pct"
+      "priceQuality": "partial-53pct"
     },
     "performance-marine": {
       "name": "Performance Marine Watersports",
       "isOwn": false,
-      "total": 46,
+      "total": 45,
       "new": 24,
-      "used": 22,
+      "used": 21,
       "category": {
-        "Pontoon / Tritoon": 6,
-        "Wakeboard / Ski": 39,
+        "Pontoon / Tritoon": 4,
+        "Wakeboard / Ski": 40,
         "Other": 1
       },
       "brand": {
         "Balise": 1,
-        "Mastercraft": 31,
-        "Crest": 5,
+        "Mastercraft": 32,
+        "Crest": 3,
         "Supra": 5,
         "Moomba": 2,
         "Cobalt": 1,
@@ -2894,6 +2862,10 @@
         ],
         [
           303194,
+          "new"
+        ],
+        [
+          274287,
           "new"
         ],
         [
@@ -2929,6 +2901,10 @@
           "new"
         ],
         [
+          160840,
+          "new"
+        ],
+        [
           147594,
           "new"
         ],
@@ -2958,14 +2934,6 @@
         ],
         [
           145520,
-          "new"
-        ],
-        [
-          114973,
-          "new"
-        ],
-        [
-          69769,
           "new"
         ],
         [
@@ -3017,10 +2985,6 @@
           "used"
         ],
         [
-          179990,
-          "used"
-        ],
-        [
           139990,
           "used"
         ],
@@ -3039,7 +3003,7 @@
       ],
       "priceLow": 49990,
       "priceHigh": 435990,
-      "priceQuality": "partial-85pct"
+      "priceQuality": "partial-84pct"
     },
     "heartland-marine": {
       "name": "Heartland Marine",
@@ -3057,12 +3021,12 @@
     "stateamind": {
       "name": "Stateamind Water Sports",
       "isOwn": false,
-      "total": 54,
-      "new": 36,
+      "total": 53,
+      "new": 35,
       "used": 18,
       "category": {
         "Wakeboard / Ski": 14,
-        "Pontoon / Tritoon": 27,
+        "Pontoon / Tritoon": 26,
         "Bowrider": 6,
         "Fishing": 3,
         "Yacht": 4
@@ -3070,7 +3034,7 @@
       "brand": {
         "Malibu": 8,
         "Axis": 4,
-        "Godfrey": 24,
+        "Godfrey": 23,
         "Coach Pontoons": 1,
         "Supra": 1,
         "Black Thunder Powerboats": 1,
@@ -3097,20 +3061,12 @@
           "used"
         ],
         [
-          118717,
-          "new"
-        ],
-        [
           158884,
           "used"
         ],
         [
           426287,
           "used"
-        ],
-        [
-          97393,
-          "new"
         ],
         [
           110000,
@@ -3169,10 +3125,6 @@
           "used"
         ],
         [
-          194987,
-          "new"
-        ],
-        [
           214685,
           "new"
         ],
@@ -3197,31 +3149,11 @@
           "used"
         ],
         [
-          73335,
-          "new"
-        ],
-        [
-          72946,
-          "new"
-        ],
-        [
           79987,
           "new"
         ],
         [
           69947,
-          "new"
-        ],
-        [
-          107998,
-          "new"
-        ],
-        [
-          96362,
-          "new"
-        ],
-        [
-          94987,
           "new"
         ],
         [
@@ -3243,7 +3175,7 @@
       ],
       "priceLow": 14872,
       "priceHigh": 693705,
-      "priceQuality": "partial-70pct"
+      "priceQuality": "partial-57pct"
     },
     "premier-54": {
       "name": "Premier 54 Motorsports",
@@ -3910,7 +3842,7 @@
         "Scarab": 6,
         "Sun Tracker": 1,
         "SunCatcher/G3": 1,
-        "G3": 31,
+        "G3": 32,
         "Sundance": 1,
         "Axopar": 11,
         "Landau": 1,
@@ -3926,7 +3858,6 @@
         "Rinker": 1,
         "FORMULA": 1,
         "PLAYCRAFT": 1,
-        "Suncatcher/G3": 1,
         "Fountain": 1,
         "Tracker\u00ae Boats": 2,
         "Sea Ray": 1
