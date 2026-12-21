@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T11:18:34.909021+00:00",
+  "lastUpdated": "2026-12-21T13:42:08.913444+00:00",
   "dealers": [
     {
       "id": "big-thunder-marine",
@@ -235,13 +235,13 @@
         "Used": 37
       },
       "byCategory": {
-        "Wakeboard / Ski": 7,
         "Bowrider": 40,
+        "Cruiser / Cabin": 2,
+        "Wakeboard / Ski": 7,
+        "Yacht": 1,
         "Fishing": 1,
         "Pontoon / Tritoon": 3,
-        "Performance": 1,
-        "Yacht": 1,
-        "Cruiser / Cabin": 2
+        "Performance": 1
       },
       "byBrand": {
         "Carver": 1,
@@ -395,23 +395,23 @@
       "id": "performance-marine",
       "name": "Performance Marine Watersports",
       "isOwn": false,
-      "totalBoats": 45,
+      "totalBoats": 44,
       "newBoats": 24,
-      "usedBoats": 21,
+      "usedBoats": 20,
       "avgPriceNew": 224417.95,
-      "avgPriceUsed": 168115.0,
+      "avgPriceUsed": 175656.67,
       "byCondition": {
         "New": 24,
-        "Used": 21
+        "Used": 20
       },
       "byCategory": {
         "Pontoon / Tritoon": 4,
-        "Wakeboard / Ski": 40,
+        "Wakeboard / Ski": 39,
         "Other": 1
       },
       "byBrand": {
         "Balise": 1,
-        "MasterCraft": 32,
+        "MasterCraft": 31,
         "Crest": 3,
         "Supra": 5,
         "Moomba": 2,
@@ -650,16 +650,16 @@
     }
   ],
   "marketTotals": {
-    "totalBoats": 1210,
+    "totalBoats": 1209,
     "newBoats": 610,
-    "usedBoats": 597,
+    "usedBoats": 596,
     "byCondition": {
       "New": 610,
-      "Used": 597
+      "Used": 596
     },
     "byCategory": {
       "Pontoon / Tritoon": 276,
-      "Wakeboard / Ski": 172,
+      "Wakeboard / Ski": 171,
       "Center Console": 92,
       "Cruiser / Cabin": 85,
       "Bowrider": 229,
@@ -674,8 +674,8 @@
       "Bennington": 55,
       "Godfrey": 50,
       "Four Winns": 49,
-      "MasterCraft": 48,
       "Formula": 47,
+      "MasterCraft": 47,
       "Cobalt": 44,
       "Barletta": 44,
       "Sea Ray": 40,
@@ -811,6 +811,6 @@
     "byLength": {},
     "byPropulsion": {}
   },
-  "scanId": "scan-20261220",
-  "date": "2026-12-20"
+  "scanId": "scan-20261221",
+  "date": "2026-12-21"
 }

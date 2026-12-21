@@ -6,7 +6,7 @@
     "Other": 107,
     "Center Console": 33,
     "Pontoon / Tritoon": 265,
-    "Wakeboard / Ski": 54,
+    "Wakeboard / Ski": 55,
     "Fishing": 54,
     "Yacht": 17,
     "Power": 5
@@ -15,7 +15,7 @@
   "soldByLengthBand": {},
   "soldByCondition": {
     "New": 3751,
-    "Used": 2473
+    "Used": 2474
   },
   "soldByBrand": {
     "Cruisers Yachts": 1,
@@ -27,7 +27,7 @@
     "Bennington": 8,
     "Regal": 7,
     "Crownline": 10,
-    "MasterCraft": 8,
+    "MasterCraft": 9,
     "Cobalt": 16,
     "Sylvan": 4,
     "Godfrey": 8,
@@ -90,7 +90,7 @@
     "Performance Boat Center": 161,
     "Formula Boats of Missouri": 74,
     "Marty's Marine": 112,
-    "Performance Marine Watersports": 91,
+    "Performance Marine Watersports": 92,
     "Stateamind Water Sports": 140,
     "All About Boats": 24,
     "Village Marina & Yacht Club": 63,
@@ -901,6 +901,12 @@
       "totalMarket": 1210,
       "btm": 204,
       "competitors": 1006
+    },
+    {
+      "date": "2026-12-21",
+      "totalMarket": 1209,
+      "btm": 204,
+      "competitors": 1005
     }
   ],
   "priceTrend": [
@@ -1583,19 +1589,14 @@
       "date": "2026-12-20",
       "marketAvg": 215871.66,
       "btmAvg": 249007.38
+    },
+    {
+      "date": "2026-12-21",
+      "marketAvg": 216027.53,
+      "btmAvg": 249007.38
     }
   ],
   "recentlySold": [
-    {
-      "date": "2026-11-19",
-      "scanId": "scan-20261119",
-      "dealer": "MarineMax",
-      "competitorId": "marinemax",
-      "count": 2,
-      "previousTotal": 48,
-      "newTotal": 46,
-      "detail": "Inventory decreased by 2 (was 48, now 46). New: 23, Used: 23. Reflects the normal one-day change since the prior scan on 2026-11-18."
-    },
     {
       "date": "2026-11-19",
       "scanId": "scan-20261119",
@@ -2085,6 +2086,16 @@
       "previousTotal": 54,
       "newTotal": 53,
       "detail": "Inventory decreased by 1 (was 54, now 53). New: 35, Used: 18. Reflects the normal one-day change since the prior scan on 2026-12-19."
+    },
+    {
+      "date": "2026-12-21",
+      "scanId": "scan-20261221",
+      "dealer": "Performance Marine Watersports",
+      "competitorId": "performance-marine",
+      "count": 1,
+      "previousTotal": 45,
+      "newTotal": 44,
+      "detail": "Inventory decreased by 1 (was 45, now 44). New: 24, Used: 20. Reflects the normal one-day change since the prior scan on 2026-12-20."
     }
   ],
   "recentlyAdded": [
@@ -4587,14 +4598,19 @@
       "date": "2026-12-20",
       "type": "data_quality",
       "text": "Nightly scan completed 2026-12-20 (scan-20261220). 1 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: heartland-marine."
+    },
+    {
+      "date": "2026-12-21",
+      "type": "data_quality",
+      "text": "Nightly scan completed 2026-12-21 (scan-20261221). 1 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: heartland-marine."
     }
   ],
   "summary": {
-    "date": "2026-12-20",
-    "scanId": "scan-20261220",
-    "marketTotal": 1210,
-    "credibleChangesCount": 4,
-    "soldCount": 1911,
+    "date": "2026-12-21",
+    "scanId": "scan-20261221",
+    "marketTotal": 1209,
+    "credibleChangesCount": 1,
+    "soldCount": 1912,
     "addedCount": 1157
   },
   "addedByDealer": {

@@ -2035,13 +2035,13 @@
       "new": 18,
       "used": 37,
       "category": {
-        "Wakeboard / Ski": 7,
         "Bowrider": 40,
+        "Cruiser / Cabin": 2,
+        "Wakeboard / Ski": 7,
+        "Yacht": 1,
         "Fishing": 1,
         "Pontoon / Tritoon": 3,
-        "Performance": 1,
-        "Yacht": 1,
-        "Cruiser / Cabin": 2
+        "Performance": 1
       },
       "brand": {
         "Carver": 1,
@@ -2830,17 +2830,17 @@
     "performance-marine": {
       "name": "Performance Marine Watersports",
       "isOwn": false,
-      "total": 45,
+      "total": 44,
       "new": 24,
-      "used": 21,
+      "used": 20,
       "category": {
         "Pontoon / Tritoon": 4,
-        "Wakeboard / Ski": 40,
+        "Wakeboard / Ski": 39,
         "Other": 1
       },
       "brand": {
         "Balise": 1,
-        "Mastercraft": 32,
+        "Mastercraft": 31,
         "Crest": 3,
         "Supra": 5,
         "Moomba": 2,
@@ -2990,10 +2990,6 @@
         ],
         [
           159990,
-          "used"
-        ],
-        [
-          54990,
           "used"
         ],
         [
