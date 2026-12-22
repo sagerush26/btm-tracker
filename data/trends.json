@@ -1,7 +1,7 @@
 {
   "soldByCategory": {
     "Cruiser / Cabin": 57,
-    "Bowrider": 125,
+    "Bowrider": 126,
     "Performance": 119,
     "Other": 107,
     "Center Console": 33,
@@ -14,7 +14,7 @@
   "soldByPriceBand": {},
   "soldByLengthBand": {},
   "soldByCondition": {
-    "New": 3751,
+    "New": 3752,
     "Used": 2474
   },
   "soldByBrand": {
@@ -73,7 +73,7 @@
     "Rinker": 1,
     "Hurricane": 1,
     "AMP": 1,
-    "Grady-White": 1,
+    "Grady-White": 2,
     "Beneteau": 1,
     "Crest": 3,
     "Balise": 2,
@@ -81,7 +81,7 @@
     "SunCatcher/G3": 16
   },
   "soldByDealer": {
-    "Kelly's Port": 102,
+    "Kelly's Port": 103,
     "Iguana Marine Group": 91,
     "Premier Advantage Marine": 79,
     "Heartland Marine": 261,
@@ -907,6 +907,12 @@
       "totalMarket": 1209,
       "btm": 204,
       "competitors": 1005
+    },
+    {
+      "date": "2026-12-22",
+      "totalMarket": 1208,
+      "btm": 204,
+      "competitors": 1004
     }
   ],
   "priceTrend": [
@@ -1594,19 +1600,14 @@
       "date": "2026-12-21",
       "marketAvg": 216027.53,
       "btmAvg": 249007.38
+    },
+    {
+      "date": "2026-12-22",
+      "marketAvg": 215813.61,
+      "btmAvg": 249007.38
     }
   ],
   "recentlySold": [
-    {
-      "date": "2026-11-19",
-      "scanId": "scan-20261119",
-      "dealer": "Premier Advantage Marine",
-      "competitorId": "premier-advantage",
-      "count": 1,
-      "previousTotal": 73,
-      "newTotal": 72,
-      "detail": "Inventory decreased by 1 (was 73, now 72). New: 12, Used: 60. Reflects the normal one-day change since the prior scan on 2026-11-18."
-    },
     {
       "date": "2026-11-19",
       "scanId": "scan-20261119",
@@ -2096,6 +2097,16 @@
       "previousTotal": 45,
       "newTotal": 44,
       "detail": "Inventory decreased by 1 (was 45, now 44). New: 24, Used: 20. Reflects the normal one-day change since the prior scan on 2026-12-20."
+    },
+    {
+      "date": "2026-12-22",
+      "scanId": "scan-20261222",
+      "dealer": "Kelly's Port",
+      "competitorId": "kellys-port",
+      "count": 1,
+      "previousTotal": 103,
+      "newTotal": 102,
+      "detail": "Inventory decreased by 1 (was 103, now 102). New: 60, Used: 42. Reflects the normal one-day change since the prior scan on 2026-12-21."
     }
   ],
   "recentlyAdded": [
@@ -4603,14 +4614,19 @@
       "date": "2026-12-21",
       "type": "data_quality",
       "text": "Nightly scan completed 2026-12-21 (scan-20261221). 1 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: heartland-marine."
+    },
+    {
+      "date": "2026-12-22",
+      "type": "data_quality",
+      "text": "Nightly scan completed 2026-12-22 (scan-20261222). 1 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: heartland-marine."
     }
   ],
   "summary": {
-    "date": "2026-12-21",
-    "scanId": "scan-20261221",
-    "marketTotal": 1209,
+    "date": "2026-12-22",
+    "scanId": "scan-20261222",
+    "marketTotal": 1208,
     "credibleChangesCount": 1,
-    "soldCount": 1912,
+    "soldCount": 1913,
     "addedCount": 1157
   },
   "addedByDealer": {

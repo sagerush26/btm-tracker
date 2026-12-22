@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T13:42:08.913444+00:00",
+  "lastUpdated": "2026-12-22T13:06:29.314893+00:00",
   "dealers": [
     {
       "id": "big-thunder-marine",
@@ -132,7 +132,7 @@
       "newBoats": 12,
       "usedBoats": 99,
       "avgPriceNew": 511616.67,
-      "avgPriceUsed": 501908.44,
+      "avgPriceUsed": 501804.27,
       "byCondition": {
         "New": 12,
         "Used": 99
@@ -190,17 +190,17 @@
       "id": "kellys-port",
       "name": "Kelly's Port",
       "isOwn": false,
-      "totalBoats": 103,
-      "newBoats": 61,
+      "totalBoats": 102,
+      "newBoats": 60,
       "usedBoats": 42,
-      "avgPriceNew": 309555.58,
+      "avgPriceNew": 306803.73,
       "avgPriceUsed": 304983.21,
       "byCondition": {
-        "New": 61,
+        "New": 60,
         "Used": 42
       },
       "byCategory": {
-        "Bowrider": 30,
+        "Bowrider": 29,
         "Pontoon / Tritoon": 48,
         "Cruiser / Cabin": 13,
         "Wakeboard / Ski": 12
@@ -208,7 +208,7 @@
       "byBrand": {
         "Regal": 26,
         "Bennington": 48,
-        "Grady-White": 6,
+        "Grady-White": 5,
         "Nautique": 11,
         "Cobalt": 2,
         "Cruisers Yachts": 2,
@@ -235,13 +235,13 @@
         "Used": 37
       },
       "byCategory": {
-        "Bowrider": 40,
-        "Cruiser / Cabin": 2,
-        "Wakeboard / Ski": 7,
         "Yacht": 1,
+        "Cruiser / Cabin": 2,
+        "Performance": 1,
+        "Bowrider": 40,
+        "Wakeboard / Ski": 7,
         "Fishing": 1,
-        "Pontoon / Tritoon": 3,
-        "Performance": 1
+        "Pontoon / Tritoon": 3
       },
       "byBrand": {
         "Carver": 1,
@@ -650,11 +650,11 @@
     }
   ],
   "marketTotals": {
-    "totalBoats": 1209,
-    "newBoats": 610,
+    "totalBoats": 1208,
+    "newBoats": 609,
     "usedBoats": 596,
     "byCondition": {
-      "New": 610,
+      "New": 609,
       "Used": 596
     },
     "byCategory": {
@@ -662,7 +662,7 @@
       "Wakeboard / Ski": 171,
       "Center Console": 92,
       "Cruiser / Cabin": 85,
-      "Bowrider": 229,
+      "Bowrider": 228,
       "Performance": 100,
       "Yacht": 29,
       "Fishing": 67,
@@ -710,10 +710,10 @@
       "Supra": 7,
       "Capoforte": 6,
       "Boston Whaler": 6,
-      "Grady-White": 6,
       "AMP": 5,
       "ATX": 5,
       "Sea-Doo": 5,
+      "Grady-White": 5,
       "Rinker": 5,
       "Beneteau": 5,
       "Aviara": 4,
@@ -811,6 +811,6 @@
     "byLength": {},
     "byPropulsion": {}
   },
-  "scanId": "scan-20261221",
-  "date": "2026-12-21"
+  "scanId": "scan-20261222",
+  "date": "2026-12-22"
 }

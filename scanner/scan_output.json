@@ -1425,7 +1425,7 @@
           "used"
         ],
         [
-          39950,
+          29950,
           "used"
         ],
         [
@@ -1624,11 +1624,11 @@
     "kellys-port": {
       "name": "Kelly's Port",
       "isOwn": false,
-      "total": 103,
-      "new": 61,
+      "total": 102,
+      "new": 60,
       "used": 42,
       "category": {
-        "Bowrider": 30,
+        "Bowrider": 29,
         "Pontoon / Tritoon": 48,
         "Cruiser / Cabin": 13,
         "Wakeboard / Ski": 12
@@ -1636,7 +1636,7 @@
       "brand": {
         "Regal": 26,
         "Bennington": 48,
-        "Grady-White": 6,
+        "Grady-White": 5,
         "Nautique": 11,
         "Cobalt Boats": 2,
         "Cruisers Yachts": 2,
@@ -1665,10 +1665,6 @@
         ],
         [
           129900,
-          "new"
-        ],
-        [
-          449900,
           "new"
         ],
         [
@@ -2035,13 +2031,13 @@
       "new": 18,
       "used": 37,
       "category": {
-        "Bowrider": 40,
-        "Cruiser / Cabin": 2,
-        "Wakeboard / Ski": 7,
         "Yacht": 1,
+        "Cruiser / Cabin": 2,
+        "Performance": 1,
+        "Bowrider": 40,
+        "Wakeboard / Ski": 7,
         "Fishing": 1,
-        "Pontoon / Tritoon": 3,
-        "Performance": 1
+        "Pontoon / Tritoon": 3
       },
       "brand": {
         "Carver": 1,
