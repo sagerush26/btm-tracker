@@ -3,15 +3,15 @@
     "big-thunder-marine": {
       "name": "Big Thunder Marine",
       "isOwn": true,
-      "total": 204,
-      "new": 108,
-      "used": 96,
+      "total": 206,
+      "new": 109,
+      "used": 97,
       "category": {
         "Pontoon / Tritoon": 43,
-        "Wakeboard / Ski": 54,
+        "Wakeboard / Ski": 56,
         "Center Console": 34,
-        "Cruiser / Cabin": 22,
-        "Bowrider": 23,
+        "Cruiser / Cabin": 21,
+        "Bowrider": 24,
         "Performance": 12,
         "Yacht": 4,
         "Fishing": 0,
@@ -21,11 +21,11 @@
       "brand": {
         "Dutch American": 2,
         "Cigarette": 3,
-        "Fountain": 11,
+        "Fountain": 12,
         "Invictus": 8,
         "Pirelli": 1,
         "Chris Craft": 6,
-        "Monterey": 15,
+        "Monterey": 16,
         "Sea Ray": 8,
         "Jeanneau": 1,
         "YOT": 2,
@@ -142,6 +142,10 @@
           "new"
         ],
         [
+          559900,
+          "used"
+        ],
+        [
           550222,
           "new"
         ],
@@ -188,6 +192,10 @@
         [
           369900,
           "used"
+        ],
+        [
+          354140,
+          "new"
         ],
         [
           353363,
@@ -1146,14 +1154,14 @@
     "performance-boat-center": {
       "name": "Performance Boat Center",
       "isOwn": false,
-      "total": 113,
+      "total": 114,
       "new": 12,
-      "used": 99,
+      "used": 100,
       "category": {
         "Fishing": 1,
         "Other": 43,
         "Bowrider": 8,
-        "Center Console": 33,
+        "Center Console": 34,
         "Performance": 22,
         "Power": 2,
         "Cruiser / Cabin": 4
@@ -1161,7 +1169,7 @@
       "brand": {
         "Skater": 10,
         "Sunsation Powerboats": 19,
-        "MTI": 18,
+        "MTI": 19,
         "Outerlimits": 3,
         "IRON": 2,
         "Performance Powerboats": 4,
@@ -1390,6 +1398,10 @@
         ],
         [
           99950,
+          "used"
+        ],
+        [
+          1199950,
           "used"
         ],
         [
@@ -2031,13 +2043,13 @@
       "new": 18,
       "used": 37,
       "category": {
-        "Yacht": 1,
-        "Cruiser / Cabin": 2,
         "Performance": 1,
-        "Bowrider": 40,
+        "Pontoon / Tritoon": 3,
         "Wakeboard / Ski": 7,
         "Fishing": 1,
-        "Pontoon / Tritoon": 3
+        "Yacht": 1,
+        "Bowrider": 40,
+        "Cruiser / Cabin": 2
       },
       "brand": {
         "Carver": 1,
@@ -2553,8 +2565,8 @@
     "premier-advantage": {
       "name": "Premier Advantage Marine",
       "isOwn": false,
-      "total": 73,
-      "new": 10,
+      "total": 72,
+      "new": 9,
       "used": 63,
       "category": {
         "Pontoon / Tritoon": 6,
@@ -2564,7 +2576,7 @@
         "Bowrider": 38,
         "Performance": 0,
         "Yacht": 0,
-        "Fishing": 16,
+        "Fishing": 15,
         "Power": 0,
         "Other": 0
       },
@@ -2579,7 +2591,7 @@
         "Scarab": 1,
         "Bennington": 2,
         "Wellcraft": 3,
-        "Alumacraft": 16
+        "Alumacraft": 15
       },
       "prices": [
         [
@@ -2712,10 +2724,6 @@
         ],
         [
           39995,
-          "new"
-        ],
-        [
-          22995,
           "new"
         ],
         [
@@ -3610,17 +3618,18 @@
     "martys-marine": {
       "name": "Marty's Marine",
       "isOwn": false,
-      "total": 45,
+      "total": 46,
       "new": 44,
-      "used": 1,
+      "used": 2,
       "category": {
-        "Pontoon / Tritoon": 44,
+        "Pontoon / Tritoon": 45,
         "Bowrider": 1
       },
       "brand": {
         "Barletta": 43,
         "PlayCraft": 1,
-        "Chaparral": 1
+        "Chaparral": 1,
+        "Regency": 1
       },
       "prices": [
         [
@@ -3802,22 +3811,26 @@
         [
           68500,
           "used"
+        ],
+        [
+          43900,
+          "used"
         ]
       ],
-      "priceLow": 68500,
+      "priceLow": 43900,
       "priceHigh": 349590,
       "priceQuality": "full"
     },
     "surdyke-yamaha": {
       "name": "Surdyke Yamaha & Marina",
       "isOwn": false,
-      "total": 116,
-      "new": 77,
+      "total": 117,
+      "new": 78,
       "used": 39,
       "category": {
         "Pontoon / Tritoon": 19,
         "Wakeboard / Ski": 1,
-        "Center Console": 11,
+        "Center Console": 12,
         "Cruiser / Cabin": 16,
         "Bowrider": 28,
         "Performance": 8,
@@ -3834,7 +3847,7 @@
         "Scarab": 6,
         "Sun Tracker": 1,
         "SunCatcher/G3": 1,
-        "G3": 32,
+        "G3": 33,
         "Sundance": 1,
         "Axopar": 11,
         "Landau": 1,
@@ -3924,10 +3937,6 @@
           "new"
         ],
         [
-          76999,
-          "new"
-        ],
-        [
           19999,
           "used"
         ],
@@ -3974,10 +3983,6 @@
         [
           9999,
           "used"
-        ],
-        [
-          67299,
-          "new"
         ],
         [
           47999,
@@ -4306,7 +4311,7 @@
       ],
       "priceLow": 3399,
       "priceHigh": 699900,
-      "priceQuality": "full"
+      "priceQuality": "partial-94pct"
     },
     "all-about-boats": {
       "name": "All About Boats",
