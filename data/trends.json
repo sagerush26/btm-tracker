@@ -932,6 +932,12 @@
       "totalMarket": 1215,
       "btm": 205,
       "competitors": 1010
+    },
+    {
+      "date": "2026-12-26",
+      "totalMarket": 1215,
+      "btm": 205,
+      "competitors": 1010
     }
   ],
   "priceTrend": [
@@ -1637,6 +1643,11 @@
     },
     {
       "date": "2026-12-25",
+      "marketAvg": 217224.57,
+      "btmAvg": 252023.12
+    },
+    {
+      "date": "2026-12-26",
       "marketAvg": 217224.57,
       "btmAvg": 252023.12
     }
@@ -4668,11 +4679,16 @@
       "date": "2026-12-25",
       "type": "data_quality",
       "text": "Nightly scan completed 2026-12-25 (scan-20261225). 3 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: all-about-boats, heartland-marine, surdyke-yamaha."
+    },
+    {
+      "date": "2026-12-26",
+      "type": "data_quality",
+      "text": "Nightly scan completed 2026-12-26 (scan-20261226). 3 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: all-about-boats, heartland-marine, surdyke-yamaha."
     }
   ],
   "summary": {
-    "date": "2026-12-25",
-    "scanId": "scan-20261225",
+    "date": "2026-12-26",
+    "scanId": "scan-20261226",
     "marketTotal": 1215,
     "credibleChangesCount": 0,
     "soldCount": 1915,
