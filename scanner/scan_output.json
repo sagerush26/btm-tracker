@@ -3,11 +3,11 @@
     "big-thunder-marine": {
       "name": "Big Thunder Marine",
       "isOwn": true,
-      "total": 205,
+      "total": 206,
       "new": 109,
-      "used": 96,
+      "used": 97,
       "category": {
-        "Pontoon / Tritoon": 43,
+        "Pontoon / Tritoon": 44,
         "Wakeboard / Ski": 56,
         "Center Console": 34,
         "Cruiser / Cabin": 21,
@@ -66,10 +66,10 @@
         "Crest": 1,
         "Princecraft": 1,
         "Chaparral": 2,
+        "Bennington": 2,
         "Correct Craft": 1,
         "SEA DOO": 4,
-        "CYPRESS CAY": 1,
-        "Bennington": 1
+        "CYPRESS CAY": 1
       },
       "prices": [
         [
@@ -758,6 +758,10 @@
         ],
         [
           37500,
+          "used"
+        ],
+        [
+          34900,
           "used"
         ],
         [
@@ -2040,11 +2044,11 @@
       "category": {
         "Pontoon / Tritoon": 3,
         "Performance": 1,
-        "Cruiser / Cabin": 2,
-        "Wakeboard / Ski": 7,
         "Yacht": 1,
         "Fishing": 1,
-        "Bowrider": 40
+        "Cruiser / Cabin": 2,
+        "Bowrider": 40,
+        "Wakeboard / Ski": 7
       },
       "brand": {
         "Carver": 1,

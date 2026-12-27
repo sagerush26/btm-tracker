@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-12-26T12:03:10.551353+00:00",
+  "lastUpdated": "2026-12-27T12:17:49.245541+00:00",
   "dealers": [
     {
       "id": "big-thunder-marine",
       "name": "Big Thunder Marine",
       "isOwn": true,
-      "totalBoats": 205,
+      "totalBoats": 206,
       "newBoats": 109,
-      "usedBoats": 96,
+      "usedBoats": 97,
       "avgPriceNew": 318399.47,
-      "avgPriceUsed": 180806.83,
+      "avgPriceUsed": 179302.64,
       "byCondition": {
         "New": 109,
-        "Used": 96
+        "Used": 97
       },
       "byCategory": {
-        "Pontoon / Tritoon": 43,
+        "Pontoon / Tritoon": 44,
         "Wakeboard / Ski": 56,
         "Center Console": 34,
         "Cruiser / Cabin": 21,
@@ -74,10 +74,10 @@
         "Crest": 1,
         "Princecraft": 1,
         "Chaparral": 2,
+        "Bennington": 2,
         "Correct Craft": 1,
         "Sea-Doo": 4,
-        "Cypress Cay": 1,
-        "Bennington": 1
+        "Cypress Cay": 1
       },
       "byLength": {},
       "byPropulsion": {}
@@ -236,11 +236,11 @@
       "byCategory": {
         "Pontoon / Tritoon": 3,
         "Performance": 1,
-        "Cruiser / Cabin": 2,
-        "Wakeboard / Ski": 7,
         "Yacht": 1,
         "Fishing": 1,
-        "Bowrider": 40
+        "Cruiser / Cabin": 2,
+        "Bowrider": 40,
+        "Wakeboard / Ski": 7
       },
       "byBrand": {
         "Carver": 1,
@@ -594,15 +594,15 @@
     }
   ],
   "marketTotals": {
-    "totalBoats": 1215,
+    "totalBoats": 1216,
     "newBoats": 614,
-    "usedBoats": 598,
+    "usedBoats": 599,
     "byCondition": {
       "New": 614,
-      "Used": 598
+      "Used": 599
     },
     "byCategory": {
-      "Pontoon / Tritoon": 243,
+      "Pontoon / Tritoon": 244,
       "Wakeboard / Ski": 172,
       "Center Console": 78,
       "Cruiser / Cabin": 68,
@@ -615,7 +615,7 @@
     },
     "byBrand": {
       "Chaparral": 57,
-      "Bennington": 55,
+      "Bennington": 56,
       "Godfrey": 52,
       "Formula": 47,
       "MasterCraft": 47,
@@ -738,6 +738,6 @@
     "byLength": {},
     "byPropulsion": {}
   },
-  "scanId": "scan-20261226",
-  "date": "2026-12-26"
+  "scanId": "scan-20261227",
+  "date": "2026-12-27"
 }

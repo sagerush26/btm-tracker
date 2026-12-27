@@ -103,7 +103,7 @@
     "Bowrider": 902,
     "Performance": 119,
     "Wakeboard / Ski": 297,
-    "Pontoon / Tritoon": 849,
+    "Pontoon / Tritoon": 850,
     "Center Console": 136,
     "Other": 193,
     "Yacht": 30,
@@ -938,6 +938,12 @@
       "totalMarket": 1215,
       "btm": 205,
       "competitors": 1010
+    },
+    {
+      "date": "2026-12-27",
+      "totalMarket": 1216,
+      "btm": 206,
+      "competitors": 1010
     }
   ],
   "priceTrend": [
@@ -1650,6 +1656,11 @@
       "date": "2026-12-26",
       "marketAvg": 217224.57,
       "btmAvg": 252023.12
+    },
+    {
+      "date": "2026-12-27",
+      "marketAvg": 217069.27,
+      "btmAvg": 250937.51
     }
   ],
   "recentlySold": [
@@ -2158,16 +2169,6 @@
     {
       "date": "2026-12-01",
       "scanId": "scan-20261201",
-      "dealer": "Premier Advantage Marine",
-      "competitorId": "premier-advantage",
-      "count": 1,
-      "previousTotal": 73,
-      "newTotal": 74,
-      "detail": "Inventory increased by 1 (was 73, now 74). New: 11, Used: 63. Reflects the normal one-day change since the prior scan on 2026-11-30."
-    },
-    {
-      "date": "2026-12-01",
-      "scanId": "scan-20261201",
       "dealer": "Heartland Marine",
       "competitorId": "heartland-marine",
       "count": 3,
@@ -2654,6 +2655,16 @@
       "previousTotal": 53,
       "newTotal": 54,
       "detail": "Inventory increased by 1 (was 53, now 54). New: 36, Used: 18. Reflects the normal one-day change since the prior scan on 2026-12-23."
+    },
+    {
+      "date": "2026-12-27",
+      "scanId": "scan-20261227",
+      "dealer": "Big Thunder Marine",
+      "competitorId": "big-thunder-marine",
+      "count": 1,
+      "previousTotal": 205,
+      "newTotal": 206,
+      "detail": "Inventory increased by 1 (was 205, now 206). New: 109, Used: 97. Reflects the normal one-day change since the prior scan on 2026-12-26."
     }
   ],
   "insights": [
@@ -4684,18 +4695,23 @@
       "date": "2026-12-26",
       "type": "data_quality",
       "text": "Nightly scan completed 2026-12-26 (scan-20261226). 3 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: all-about-boats, heartland-marine, surdyke-yamaha."
+    },
+    {
+      "date": "2026-12-27",
+      "type": "data_quality",
+      "text": "Nightly scan completed 2026-12-27 (scan-20261227). 3 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: all-about-boats, heartland-marine, surdyke-yamaha."
     }
   ],
   "summary": {
-    "date": "2026-12-26",
-    "scanId": "scan-20261226",
-    "marketTotal": 1215,
-    "credibleChangesCount": 0,
+    "date": "2026-12-27",
+    "scanId": "scan-20261227",
+    "marketTotal": 1216,
+    "credibleChangesCount": 1,
     "soldCount": 1915,
-    "addedCount": 1166
+    "addedCount": 1167
   },
   "addedByDealer": {
-    "Big Thunder Marine": 98,
+    "Big Thunder Marine": 99,
     "Formula Boats of Missouri": 53,
     "Performance Marine Watersports": 32,
     "Marty's Marine": 128,
@@ -4713,7 +4729,7 @@
   },
   "addedByCondition": {
     "New": 3370,
-    "Used": 2420
+    "Used": 2421
   },
   "addedByBrand": {
     "Aviara": 9,
@@ -4721,7 +4737,7 @@
     "Formula": 91,
     "MasterCraft": 70,
     "Nautique": 91,
-    "Bennington": 365,
+    "Bennington": 366,
     "Grady-White": 52,
     "Crownline": 65,
     "Regal": 224,
