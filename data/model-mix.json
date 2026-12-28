@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T12:17:49.245541+00:00",
+  "lastUpdated": "2026-12-28T15:00:28.678389+00:00",
   "dealers": [
     {
       "id": "big-thunder-marine",
@@ -234,13 +234,13 @@
         "Used": 37
       },
       "byCategory": {
-        "Pontoon / Tritoon": 3,
         "Performance": 1,
-        "Yacht": 1,
-        "Fishing": 1,
-        "Cruiser / Cabin": 2,
         "Bowrider": 40,
-        "Wakeboard / Ski": 7
+        "Pontoon / Tritoon": 3,
+        "Yacht": 1,
+        "Cruiser / Cabin": 2,
+        "Wakeboard / Ski": 7,
+        "Fishing": 1
       },
       "byBrand": {
         "Carver": 1,
@@ -738,6 +738,6 @@
     "byLength": {},
     "byPropulsion": {}
   },
-  "scanId": "scan-20261227",
-  "date": "2026-12-27"
+  "scanId": "scan-20261228",
+  "date": "2026-12-28"
 }

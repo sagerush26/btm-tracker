@@ -2042,13 +2042,13 @@
       "new": 18,
       "used": 37,
       "category": {
-        "Pontoon / Tritoon": 3,
         "Performance": 1,
-        "Yacht": 1,
-        "Fishing": 1,
-        "Cruiser / Cabin": 2,
         "Bowrider": 40,
-        "Wakeboard / Ski": 7
+        "Pontoon / Tritoon": 3,
+        "Yacht": 1,
+        "Cruiser / Cabin": 2,
+        "Wakeboard / Ski": 7,
+        "Fishing": 1
       },
       "brand": {
         "Carver": 1,
