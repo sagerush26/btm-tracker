@@ -2,7 +2,7 @@
   "soldByCategory": {
     "Cruiser / Cabin": 58,
     "Bowrider": 127,
-    "Performance": 119,
+    "Performance": 120,
     "Other": 107,
     "Center Console": 33,
     "Pontoon / Tritoon": 266,
@@ -15,7 +15,7 @@
   "soldByLengthBand": {},
   "soldByCondition": {
     "New": 3753,
-    "Used": 2475
+    "Used": 2476
   },
   "soldByBrand": {
     "Cruisers Yachts": 1,
@@ -99,16 +99,16 @@
     "Surdyke Yamaha & Marina": 349
   },
   "addedByCategory": {
-    "Cruiser / Cabin": 248,
-    "Bowrider": 902,
-    "Performance": 119,
-    "Wakeboard / Ski": 297,
-    "Pontoon / Tritoon": 850,
-    "Center Console": 136,
-    "Other": 193,
-    "Yacht": 30,
-    "Fishing": 212,
-    "Power": 25
+    "Cruiser / Cabin": 268,
+    "Bowrider": 931,
+    "Performance": 134,
+    "Wakeboard / Ski": 299,
+    "Pontoon / Tritoon": 869,
+    "Center Console": 148,
+    "Other": 204,
+    "Yacht": 32,
+    "Fishing": 234,
+    "Power": 26
   },
   "inventoryTrend": [
     {
@@ -950,6 +950,12 @@
       "totalMarket": 1216,
       "btm": 206,
       "competitors": 1010
+    },
+    {
+      "date": "2026-12-29",
+      "totalMarket": 1231,
+      "btm": 207,
+      "competitors": 1024
     }
   ],
   "priceTrend": [
@@ -1672,6 +1678,11 @@
       "date": "2026-12-28",
       "marketAvg": 217069.27,
       "btmAvg": 250937.51
+    },
+    {
+      "date": "2026-12-29",
+      "marketAvg": 215463.85,
+      "btmAvg": 250509.46
     }
   ],
   "recentlySold": [
@@ -2178,46 +2189,6 @@
   ],
   "recentlyAdded": [
     {
-      "date": "2026-12-01",
-      "scanId": "scan-20261201",
-      "dealer": "Heartland Marine",
-      "competitorId": "heartland-marine",
-      "count": 3,
-      "previousTotal": 67,
-      "newTotal": 70,
-      "detail": "Inventory increased by 3 (was 67, now 70). New: 25, Used: 45. Reflects the normal one-day change since the prior scan on 2026-11-30."
-    },
-    {
-      "date": "2026-12-02",
-      "scanId": "scan-20261202",
-      "dealer": "MarineMax",
-      "competitorId": "marinemax",
-      "count": 4,
-      "previousTotal": 46,
-      "newTotal": 50,
-      "detail": "Inventory increased by 4 (was 46, now 50). New: 26, Used: 24. Reflects the normal one-day change since the prior scan on 2026-12-01."
-    },
-    {
-      "date": "2026-12-02",
-      "scanId": "scan-20261202",
-      "dealer": "Village Marina & Yacht Club",
-      "competitorId": "village-marina",
-      "count": 1,
-      "previousTotal": 53,
-      "newTotal": 54,
-      "detail": "Inventory increased by 1 (was 53, now 54). New: 17, Used: 37. Reflects the normal one-day change since the prior scan on 2026-12-01."
-    },
-    {
-      "date": "2026-12-02",
-      "scanId": "scan-20261202",
-      "dealer": "Formula Boats of Missouri",
-      "competitorId": "formula-boats-mo",
-      "count": 1,
-      "previousTotal": 30,
-      "newTotal": 31,
-      "detail": "Inventory increased by 1 (was 30, now 31). New: 17, Used: 14. Reflects the normal one-day change since the prior scan on 2026-12-01."
-    },
-    {
       "date": "2026-12-02",
       "scanId": "scan-20261202",
       "dealer": "Heartland Marine",
@@ -2676,6 +2647,46 @@
       "previousTotal": 205,
       "newTotal": 206,
       "detail": "Inventory increased by 1 (was 205, now 206). New: 109, Used: 97. Reflects the normal one-day change since the prior scan on 2026-12-26."
+    },
+    {
+      "date": "2026-12-29",
+      "scanId": "scan-20261229",
+      "dealer": "Big Thunder Marine",
+      "competitorId": "big-thunder-marine",
+      "count": 1,
+      "previousTotal": 206,
+      "newTotal": 207,
+      "detail": "Inventory increased by 1 (was 206, now 207). New: 109, Used: 98. Reflects the normal one-day change since the prior scan on 2026-12-28."
+    },
+    {
+      "date": "2026-12-29",
+      "scanId": "scan-20261229",
+      "dealer": "MarineMax",
+      "competitorId": "marinemax",
+      "count": 2,
+      "previousTotal": 59,
+      "newTotal": 61,
+      "detail": "Inventory increased by 2 (was 59, now 61). New: 38, Used: 23. Reflects the normal one-day change since the prior scan on 2026-12-28."
+    },
+    {
+      "date": "2026-12-29",
+      "scanId": "scan-20261229",
+      "dealer": "Performance Marine Watersports",
+      "competitorId": "performance-marine",
+      "count": 1,
+      "previousTotal": 44,
+      "newTotal": 45,
+      "detail": "Inventory increased by 1 (was 44, now 45). New: 24, Used: 21. Reflects the normal one-day change since the prior scan on 2026-12-28."
+    },
+    {
+      "date": "2026-12-29",
+      "scanId": "scan-20261229",
+      "dealer": "Surdyke Yamaha & Marina",
+      "competitorId": "surdyke-yamaha",
+      "count": 11,
+      "previousTotal": 117,
+      "newTotal": 128,
+      "detail": "Inventory increased by 11 (was 117, now 128). New: 88, Used: 40. Reflects the normal one-day change since the prior scan on 2026-12-28."
     }
   ],
   "insights": [
@@ -4716,57 +4727,62 @@
       "date": "2026-12-28",
       "type": "data_quality",
       "text": "Nightly scan completed 2026-12-28 (scan-20261228). 3 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: all-about-boats, heartland-marine, surdyke-yamaha."
+    },
+    {
+      "date": "2026-12-29",
+      "type": "data_quality",
+      "text": "Nightly scan completed 2026-12-29 (scan-20261229). 2 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: all-about-boats, heartland-marine."
     }
   ],
   "summary": {
-    "date": "2026-12-28",
-    "scanId": "scan-20261228",
-    "marketTotal": 1216,
-    "credibleChangesCount": 0,
+    "date": "2026-12-29",
+    "scanId": "scan-20261229",
+    "marketTotal": 1231,
+    "credibleChangesCount": 4,
     "soldCount": 1915,
-    "addedCount": 1167
+    "addedCount": 1182
   },
   "addedByDealer": {
-    "Big Thunder Marine": 99,
+    "Big Thunder Marine": 100,
     "Formula Boats of Missouri": 53,
-    "Performance Marine Watersports": 32,
+    "Performance Marine Watersports": 33,
     "Marty's Marine": 128,
     "Iguana Marine Group": 76,
     "Premier Advantage Marine": 37,
     "Heartland Marine": 236,
     "Premier 54 Motorsports": 91,
-    "MarineMax": 76,
+    "MarineMax": 78,
     "Performance Boat Center": 64,
     "Village Marina & Yacht Club": 47,
     "Kelly's Port": 80,
-    "Surdyke Yamaha & Marina": 53,
+    "Surdyke Yamaha & Marina": 64,
     "Stateamind Water Sports": 84,
     "All About Boats": 11
   },
   "addedByCondition": {
-    "New": 3370,
-    "Used": 2421
+    "New": 3383,
+    "Used": 2424
   },
   "addedByBrand": {
     "Aviara": 9,
     "Sunsation Powerboats": 9,
-    "Formula": 91,
+    "Formula": 92,
     "MasterCraft": 70,
     "Nautique": 91,
     "Bennington": 366,
     "Grady-White": 52,
     "Crownline": 65,
     "Regal": 224,
-    "Cobalt": 162,
+    "Cobalt": 163,
     "Tiara Yachts": 21,
-    "Sea Ray": 96,
+    "Sea Ray": 99,
     "Cruiser": 5,
     "Prestige": 7,
-    "Yamaha": 95,
-    "Four Winns": 228,
+    "Yamaha": 131,
+    "Four Winns": 231,
     "South Bay": 15,
     "Larson": 4,
-    "Rinker": 11,
+    "Rinker": 12,
     "Carver Yachts": 5,
     "Silverton": 5,
     "Volvo Penta": 13,
@@ -4774,26 +4790,26 @@
     "Manitou": 8,
     "Tahoe": 5,
     "Godrey": 4,
-    "Axopar": 33,
-    "Beneteau": 18,
-    "G3": 83,
-    "Scarab": 36,
+    "Axopar": 44,
+    "Beneteau": 23,
+    "G3": 118,
+    "Scarab": 42,
     "SunCatcher": 51,
-    "Ranger": 5,
+    "Ranger": 6,
     "Robalo": 5,
     "G3/Yamaha": 3,
-    "Nitro": 3,
-    "Voyager": 6,
-    "Fountain": 24,
-    "Sundance": 3,
-    "Lowe": 8,
-    "Tahoe\u00ae": 3,
-    "Tracker\u00ae": 4,
-    "Bayliner": 5,
+    "Nitro": 4,
+    "Voyager": 8,
+    "Fountain": 25,
+    "Sundance": 4,
+    "Lowe": 9,
+    "Tahoe\u00ae": 4,
+    "Tracker\u00ae": 6,
+    "Bayliner": 8,
     "Harris": 28,
     "Chaparral": 62,
     "Premier": 11,
-    "Tige": 30,
+    "Tige": 31,
     "Viaggio": 35,
     "Performance Powerboats": 3,
     "Donzi": 9,
@@ -4807,7 +4823,7 @@
     "Pioneer": 3,
     "Sea-Doo": 15,
     "Godfrey": 31,
-    "Bass Cat": 2,
+    "Bass Cat": 3,
     "Ebbtide": 2,
     "Glasstream": 2,
     "Berkshire": 74,
@@ -4829,7 +4845,7 @@
     "Hurricane": 3,
     "Tracker": 1,
     "Cigarette": 9,
-    "Sun Tracker": 3,
+    "Sun Tracker": 4,
     "Carver": 2,
     "Outerlimits": 2,
     "Sunseeker": 2,
@@ -4841,7 +4857,7 @@
     "Opus": 4,
     "Princecraft": 3,
     "Dock & Jetski Dock": 2,
-    "PlayCraft": 2,
+    "PlayCraft": 3,
     "Balise": 3,
     "Moomba": 4,
     "Trifecta": 2,
@@ -4851,7 +4867,7 @@
     "Harris-Kayot": 1,
     "Cruiser Yachts": 1,
     "Cruisers Yachts": 11,
-    "Yamaha Marine": 10,
+    "Yamaha Marine": 20,
     "Suncatcher": 1,
     "Landa": 1,
     "Nor-Tech": 2,
@@ -4877,7 +4893,7 @@
     "Anthem": 2,
     "Concept": 1,
     "Navan": 1,
-    "Capoforte": 6,
+    "Capoforte": 7,
     "Deep Impact": 1,
     "JC Tritoon": 7,
     "Montara": 2,
@@ -4888,12 +4904,12 @@
     "Correct Craft": 1,
     "Cypress Cay": 1,
     "Mercury": 1,
-    "SunCatcher/G3": 17,
+    "SunCatcher/G3": 18,
     "Saxdor": 1,
     "Azimut": 1,
     "Mercury Racing": 1,
     "Galeon": 1,
-    "Landau": 1,
+    "Landau": 2,
     "Suncatcher/G3": 1
   }
 }
