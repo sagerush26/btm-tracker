@@ -884,11 +884,11 @@
     "marinemax": {
       "name": "MarineMax",
       "isOwn": false,
-      "total": 61,
-      "new": 38,
+      "total": 62,
+      "new": 39,
       "used": 23,
       "category": {
-        "Performance": 8,
+        "Performance": 9,
         "Cruiser / Cabin": 18,
         "Pontoon / Tritoon": 14,
         "Yacht": 11,
@@ -899,7 +899,7 @@
         "Bowrider": 2
       },
       "brand": {
-        "Sea Ray": 25,
+        "Sea Ray": 26,
         "Harris": 14,
         "Cruisers Yachts": 6,
         "Galeon": 1,
@@ -913,6 +913,10 @@
         "Ocean Alexander": 1
       },
       "prices": [
+        [
+          88764,
+          "new"
+        ],
         [
           227389,
           "new"
@@ -2054,13 +2058,13 @@
       "new": 18,
       "used": 37,
       "category": {
-        "Fishing": 1,
-        "Pontoon / Tritoon": 3,
         "Bowrider": 40,
+        "Pontoon / Tritoon": 3,
         "Performance": 1,
         "Wakeboard / Ski": 7,
-        "Cruiser / Cabin": 2,
-        "Yacht": 1
+        "Fishing": 1,
+        "Yacht": 1,
+        "Cruiser / Cabin": 2
       },
       "brand": {
         "Carver": 1,
@@ -2845,12 +2849,12 @@
     "performance-marine": {
       "name": "Performance Marine Watersports",
       "isOwn": false,
-      "total": 45,
+      "total": 44,
       "new": 24,
-      "used": 21,
+      "used": 20,
       "category": {
         "Pontoon / Tritoon": 4,
-        "Wakeboard / Ski": 40,
+        "Wakeboard / Ski": 39,
         "Other": 1
       },
       "brand": {
@@ -2860,8 +2864,7 @@
         "Supra": 5,
         "Moomba": 2,
         "Cobalt": 1,
-        "Tige": 1,
-        "Nautique": 1
+        "Tige": 1
       },
       "prices": [
         [
@@ -3009,7 +3012,7 @@
           "used"
         ],
         [
-          76990,
+          73990,
           "used"
         ],
         [
@@ -3019,7 +3022,7 @@
       ],
       "priceLow": 49990,
       "priceHigh": 435990,
-      "priceQuality": "partial-84pct"
+      "priceQuality": "partial-86pct"
     },
     "heartland-marine": {
       "name": "Heartland Marine",
@@ -3843,547 +3846,12 @@
       "total": 128,
       "new": 88,
       "used": 40,
-      "category": {
-        "Pontoon / Tritoon": 19,
-        "Wakeboard / Ski": 1,
-        "Center Console": 12,
-        "Cruiser / Cabin": 17,
-        "Bowrider": 28,
-        "Performance": 15,
-        "Yacht": 2,
-        "Fishing": 22,
-        "Power": 1,
-        "Other": 11
-      },
-      "brand": {
-        "Axopar": 11,
-        "Beneteau": 5,
-        "G3": 35,
-        "Yamaha Marine": 10,
-        "Scarab": 6,
-        "Yamaha Boats": 18,
-        "RANGER": 1,
-        "Sun Tracker": 1,
-        "Yamaha": 18,
-        "Tracker\u00ae Boats": 2,
-        "Four Winns": 3,
-        "SunCatcher/G3": 1,
-        "Bass Cat": 1,
-        "Nitro": 1,
-        "Tahoe\u00ae": 1,
-        "Bayliner": 3,
-        "Sea Ray": 1,
-        "Cobalt Boats": 1,
-        "Voyager": 2,
-        "Fountain": 1,
-        "Rinker": 1,
-        "Landau": 1,
-        "PLAYCRAFT": 1,
-        "Sundance": 1,
-        "LOWE": 1,
-        "FORMULA": 1
-      },
-      "prices": [
-        [
-          589999,
-          "new"
-        ],
-        [
-          315900,
-          "new"
-        ],
-        [
-          427760,
-          "new"
-        ],
-        [
-          44599,
-          "new"
-        ],
-        [
-          49499,
-          "new"
-        ],
-        [
-          67299,
-          "new"
-        ],
-        [
-          78499,
-          "new"
-        ],
-        [
-          77399,
-          "new"
-        ],
-        [
-          86999,
-          "new"
-        ],
-        [
-          102499,
-          "new"
-        ],
-        [
-          124299,
-          "new"
-        ],
-        [
-          110299,
-          "new"
-        ],
-        [
-          135999,
-          "new"
-        ],
-        [
-          66999,
-          "new"
-        ],
-        [
-          85999,
-          "new"
-        ],
-        [
-          85999,
-          "new"
-        ],
-        [
-          65099,
-          "new"
-        ],
-        [
-          84999,
-          "new"
-        ],
-        [
-          259999,
-          "new"
-        ],
-        [
-          241999,
-          "new"
-        ],
-        [
-          269999,
-          "new"
-        ],
-        [
-          239999,
-          "new"
-        ],
-        [
-          424999,
-          "new"
-        ],
-        [
-          424999,
-          "new"
-        ],
-        [
-          469900,
-          "new"
-        ],
-        [
-          589900,
-          "new"
-        ],
-        [
-          37499,
-          "new"
-        ],
-        [
-          46999,
-          "new"
-        ],
-        [
-          72999,
-          "new"
-        ],
-        [
-          32999,
-          "new"
-        ],
-        [
-          51999,
-          "new"
-        ],
-        [
-          103499,
-          "new"
-        ],
-        [
-          76999,
-          "new"
-        ],
-        [
-          76999,
-          "new"
-        ],
-        [
-          25999,
-          "new"
-        ],
-        [
-          41999,
-          "new"
-        ],
-        [
-          66799,
-          "new"
-        ],
-        [
-          66799,
-          "new"
-        ],
-        [
-          66599,
-          "new"
-        ],
-        [
-          74499,
-          "new"
-        ],
-        [
-          69999,
-          "new"
-        ],
-        [
-          69999,
-          "new"
-        ],
-        [
-          103499,
-          "new"
-        ],
-        [
-          129999,
-          "new"
-        ],
-        [
-          54999,
-          "new"
-        ],
-        [
-          57999,
-          "new"
-        ],
-        [
-          134999,
-          "new"
-        ],
-        [
-          118999,
-          "new"
-        ],
-        [
-          43999,
-          "new"
-        ],
-        [
-          54999,
-          "new"
-        ],
-        [
-          63999,
-          "new"
-        ],
-        [
-          63999,
-          "new"
-        ],
-        [
-          87999,
-          "new"
-        ],
-        [
-          90449,
-          "new"
-        ],
-        [
-          85999,
-          "new"
-        ],
-        [
-          92999,
-          "new"
-        ],
-        [
-          118999,
-          "new"
-        ],
-        [
-          109999,
-          "new"
-        ],
-        [
-          42999,
-          "new"
-        ],
-        [
-          42999,
-          "new"
-        ],
-        [
-          42999,
-          "new"
-        ],
-        [
-          53999,
-          "new"
-        ],
-        [
-          51999,
-          "new"
-        ],
-        [
-          229999,
-          "new"
-        ],
-        [
-          234999,
-          "new"
-        ],
-        [
-          23999,
-          "new"
-        ],
-        [
-          79999,
-          "new"
-        ],
-        [
-          69999,
-          "new"
-        ],
-        [
-          129999,
-          "new"
-        ],
-        [
-          129999,
-          "new"
-        ],
-        [
-          699900,
-          "new"
-        ],
-        [
-          56999,
-          "used"
-        ],
-        [
-          53999,
-          "new"
-        ],
-        [
-          38999,
-          "used"
-        ],
-        [
-          71999,
-          "used"
-        ],
-        [
-          136999,
-          "used"
-        ],
-        [
-          28999,
-          "used"
-        ],
-        [
-          47999,
-          "used"
-        ],
-        [
-          25999,
-          "used"
-        ],
-        [
-          29999,
-          "used"
-        ],
-        [
-          49999,
-          "new"
-        ],
-        [
-          39999,
-          "new"
-        ],
-        [
-          45799,
-          "used"
-        ],
-        [
-          59999,
-          "used"
-        ],
-        [
-          22999,
-          "used"
-        ],
-        [
-          24999,
-          "used"
-        ],
-        [
-          44500,
-          "used"
-        ],
-        [
-          29999,
-          "used"
-        ],
-        [
-          66999,
-          "used"
-        ],
-        [
-          24999,
-          "used"
-        ],
-        [
-          43999,
-          "new"
-        ],
-        [
-          18999,
-          "used"
-        ],
-        [
-          25999,
-          "used"
-        ],
-        [
-          21999,
-          "used"
-        ],
-        [
-          19499,
-          "used"
-        ],
-        [
-          14499,
-          "used"
-        ],
-        [
-          9999,
-          "used"
-        ],
-        [
-          24999,
-          "used"
-        ],
-        [
-          64999,
-          "used"
-        ],
-        [
-          15999,
-          "used"
-        ],
-        [
-          9999,
-          "used"
-        ],
-        [
-          99999,
-          "used"
-        ],
-        [
-          7500,
-          "used"
-        ],
-        [
-          21999,
-          "used"
-        ],
-        [
-          19999,
-          "used"
-        ],
-        [
-          18999,
-          "used"
-        ],
-        [
-          10999,
-          "used"
-        ],
-        [
-          6799,
-          "used"
-        ],
-        [
-          10999,
-          "used"
-        ],
-        [
-          6850,
-          "used"
-        ],
-        [
-          11999,
-          "used"
-        ],
-        [
-          23999,
-          "used"
-        ],
-        [
-          3399,
-          "used"
-        ],
-        [
-          53899,
-          "new"
-        ],
-        [
-          62699,
-          "new"
-        ],
-        [
-          110299,
-          "new"
-        ],
-        [
-          123499,
-          "new"
-        ],
-        [
-          53599,
-          "new"
-        ],
-        [
-          58399,
-          "new"
-        ],
-        [
-          58399,
-          "new"
-        ],
-        [
-          58399,
-          "new"
-        ],
-        [
-          85999,
-          "new"
-        ],
-        [
-          85999,
-          "new"
-        ],
-        [
-          36999,
-          "used"
-        ]
-      ],
-      "priceLow": 3399,
-      "priceHigh": 699900,
-      "priceQuality": "full"
+      "category": {},
+      "brand": {},
+      "prices": [],
+      "priceLow": 0,
+      "priceHigh": 0,
+      "priceQuality": "range-only"
     },
     "all-about-boats": {
       "name": "All About Boats",
@@ -4402,6 +3870,10 @@
   "failures": [
     [
       "heartland-marine",
+      "scrape() returned total <= 0"
+    ],
+    [
+      "surdyke-yamaha",
       "scrape() returned total <= 0"
     ],
     [
