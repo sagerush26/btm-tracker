@@ -100,14 +100,14 @@
   },
   "addedByCategory": {
     "Cruiser / Cabin": 268,
-    "Bowrider": 931,
+    "Bowrider": 932,
     "Performance": 135,
     "Wakeboard / Ski": 299,
     "Pontoon / Tritoon": 869,
     "Center Console": 148,
     "Other": 204,
     "Yacht": 32,
-    "Fishing": 234,
+    "Fishing": 235,
     "Power": 26
   },
   "inventoryTrend": [
@@ -962,6 +962,12 @@
       "totalMarket": 1231,
       "btm": 207,
       "competitors": 1024
+    },
+    {
+      "date": "2026-12-31",
+      "totalMarket": 1233,
+      "btm": 207,
+      "competitors": 1026
     }
   ],
   "priceTrend": [
@@ -1694,6 +1700,11 @@
       "date": "2026-12-30",
       "marketAvg": 215369.62,
       "btmAvg": 250509.46
+    },
+    {
+      "date": "2026-12-31",
+      "marketAvg": 215104.57,
+      "btmAvg": 250509.46
     }
   ],
   "recentlySold": [
@@ -2202,16 +2213,6 @@
     {
       "date": "2026-12-04",
       "scanId": "scan-20261204",
-      "dealer": "MarineMax",
-      "competitorId": "marinemax",
-      "count": 2,
-      "previousTotal": 50,
-      "newTotal": 52,
-      "detail": "Inventory increased by 2 (was 50, now 52). New: 28, Used: 24. Reflects the normal one-day change since the prior scan on 2026-12-02."
-    },
-    {
-      "date": "2026-12-04",
-      "scanId": "scan-20261204",
       "dealer": "Kelly's Port",
       "competitorId": "kellys-port",
       "count": 1,
@@ -2698,6 +2699,16 @@
       "previousTotal": 61,
       "newTotal": 62,
       "detail": "Inventory increased by 1 (was 61, now 62). New: 39, Used: 23. Reflects the normal one-day change since the prior scan on 2026-12-29."
+    },
+    {
+      "date": "2026-12-31",
+      "scanId": "scan-20261231",
+      "dealer": "Premier Advantage Marine",
+      "competitorId": "premier-advantage",
+      "count": 2,
+      "previousTotal": 72,
+      "newTotal": 74,
+      "detail": "Inventory increased by 2 (was 72, now 74). New: 9, Used: 65. Reflects the normal one-day change since the prior scan on 2026-12-30."
     }
   ],
   "insights": [
@@ -4748,15 +4759,20 @@
       "date": "2026-12-30",
       "type": "data_quality",
       "text": "Nightly scan completed 2026-12-30 (scan-20261230). 3 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: all-about-boats, heartland-marine, surdyke-yamaha."
+    },
+    {
+      "date": "2026-12-31",
+      "type": "data_quality",
+      "text": "Nightly scan completed 2026-12-31 (scan-20261231). 3 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: all-about-boats, heartland-marine, surdyke-yamaha."
     }
   ],
   "summary": {
-    "date": "2026-12-30",
-    "scanId": "scan-20261230",
-    "marketTotal": 1231,
-    "credibleChangesCount": 2,
+    "date": "2026-12-31",
+    "scanId": "scan-20261231",
+    "marketTotal": 1233,
+    "credibleChangesCount": 1,
     "soldCount": 1916,
-    "addedCount": 1183
+    "addedCount": 1185
   },
   "addedByDealer": {
     "Big Thunder Marine": 100,
@@ -4764,7 +4780,7 @@
     "Performance Marine Watersports": 33,
     "Marty's Marine": 128,
     "Iguana Marine Group": 76,
-    "Premier Advantage Marine": 37,
+    "Premier Advantage Marine": 39,
     "Heartland Marine": 236,
     "Premier 54 Motorsports": 91,
     "MarineMax": 79,
@@ -4777,7 +4793,7 @@
   },
   "addedByCondition": {
     "New": 3384,
-    "Used": 2424
+    "Used": 2426
   },
   "addedByBrand": {
     "Aviara": 9,

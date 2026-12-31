@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T13:24:11.712826+00:00",
+  "lastUpdated": "2026-12-31T13:38:20.921687+00:00",
   "dealers": [
     {
       "id": "big-thunder-marine",
@@ -89,8 +89,8 @@
       "totalBoats": 62,
       "newBoats": 39,
       "usedBoats": 23,
-      "avgPriceNew": 376865.33,
-      "avgPriceUsed": 374659.3,
+      "avgPriceNew": 376759.69,
+      "avgPriceUsed": 368876.0,
       "byCondition": {
         "New": 39,
         "Used": 23
@@ -234,13 +234,13 @@
         "Used": 37
       },
       "byCategory": {
-        "Bowrider": 40,
-        "Pontoon / Tritoon": 3,
         "Performance": 1,
-        "Wakeboard / Ski": 7,
-        "Fishing": 1,
+        "Cruiser / Cabin": 2,
+        "Pontoon / Tritoon": 3,
         "Yacht": 1,
-        "Cruiser / Cabin": 2
+        "Fishing": 1,
+        "Wakeboard / Ski": 7,
+        "Bowrider": 40
       },
       "byBrand": {
         "Carver": 1,
@@ -325,24 +325,24 @@
       "id": "premier-advantage",
       "name": "Premier Advantage Marine",
       "isOwn": false,
-      "totalBoats": 72,
+      "totalBoats": 74,
       "newBoats": 9,
-      "usedBoats": 63,
+      "usedBoats": 65,
       "avgPriceNew": 102328.33,
-      "avgPriceUsed": 45704.42,
+      "avgPriceUsed": 48896.96,
       "byCondition": {
         "New": 9,
-        "Used": 63
+        "Used": 65
       },
       "byCategory": {
         "Pontoon / Tritoon": 6,
         "Wakeboard / Ski": 5,
         "Center Console": 3,
         "Cruiser / Cabin": 5,
-        "Bowrider": 38,
+        "Bowrider": 39,
         "Performance": 0,
         "Yacht": 0,
-        "Fishing": 15,
+        "Fishing": 16,
         "Power": 0,
         "Other": 0
       },
@@ -594,22 +594,22 @@
     }
   ],
   "marketTotals": {
-    "totalBoats": 1231,
+    "totalBoats": 1233,
     "newBoats": 628,
-    "usedBoats": 600,
+    "usedBoats": 602,
     "byCondition": {
       "New": 628,
-      "Used": 600
+      "Used": 602
     },
     "byCategory": {
       "Pontoon / Tritoon": 244,
       "Wakeboard / Ski": 172,
       "Center Console": 78,
       "Cruiser / Cabin": 71,
-      "Bowrider": 190,
+      "Bowrider": 191,
       "Performance": 90,
       "Yacht": 28,
-      "Fishing": 44,
+      "Fishing": 45,
       "Power": 9,
       "Other": 65
     },
@@ -738,6 +738,6 @@
     "byLength": {},
     "byPropulsion": {}
   },
-  "scanId": "scan-20261230",
-  "date": "2026-12-30"
+  "scanId": "scan-20261231",
+  "date": "2026-12-31"
 }

@@ -1010,7 +1010,7 @@
           "new"
         ],
         [
-          83879,
+          79759,
           "new"
         ],
         [
@@ -1154,7 +1154,7 @@
           "new"
         ],
         [
-          353186,
+          220170,
           "used"
         ],
         [
@@ -2058,13 +2058,13 @@
       "new": 18,
       "used": 37,
       "category": {
-        "Bowrider": 40,
-        "Pontoon / Tritoon": 3,
         "Performance": 1,
-        "Wakeboard / Ski": 7,
-        "Fishing": 1,
+        "Cruiser / Cabin": 2,
+        "Pontoon / Tritoon": 3,
         "Yacht": 1,
-        "Cruiser / Cabin": 2
+        "Fishing": 1,
+        "Wakeboard / Ski": 7,
+        "Bowrider": 40
       },
       "brand": {
         "Carver": 1,
@@ -2580,18 +2580,18 @@
     "premier-advantage": {
       "name": "Premier Advantage Marine",
       "isOwn": false,
-      "total": 72,
+      "total": 74,
       "new": 9,
-      "used": 63,
+      "used": 65,
       "category": {
         "Pontoon / Tritoon": 6,
         "Wakeboard / Ski": 5,
         "Center Console": 3,
         "Cruiser / Cabin": 5,
-        "Bowrider": 38,
+        "Bowrider": 39,
         "Performance": 0,
         "Yacht": 0,
-        "Fishing": 15,
+        "Fishing": 16,
         "Power": 0,
         "Other": 0
       },
@@ -2631,6 +2631,10 @@
         ],
         [
           42900,
+          "used"
+        ],
+        [
+          174900,
           "used"
         ],
         [
@@ -2742,6 +2746,10 @@
           "new"
         ],
         [
+          5900,
+          "used"
+        ],
+        [
           67215,
           "used"
         ],
@@ -2750,9 +2758,9 @@
           "used"
         ]
       ],
-      "priceLow": 9900,
+      "priceLow": 5900,
       "priceHigh": 239995,
-      "priceQuality": "partial-49pct"
+      "priceQuality": "partial-50pct"
     },
     "formula-boats-mo": {
       "name": "Formula Boats of Missouri",
