@@ -1,12 +1,12 @@
 {
   "soldByCategory": {
     "Cruiser / Cabin": 58,
-    "Bowrider": 127,
+    "Bowrider": 128,
     "Performance": 120,
     "Other": 107,
     "Center Console": 33,
     "Pontoon / Tritoon": 266,
-    "Wakeboard / Ski": 56,
+    "Wakeboard / Ski": 57,
     "Fishing": 55,
     "Yacht": 17,
     "Power": 5
@@ -15,7 +15,7 @@
   "soldByLengthBand": {},
   "soldByCondition": {
     "New": 3753,
-    "Used": 2477
+    "Used": 2479
   },
   "soldByBrand": {
     "Cruisers Yachts": 1,
@@ -27,8 +27,8 @@
     "Bennington": 8,
     "Regal": 7,
     "Crownline": 10,
-    "MasterCraft": 9,
-    "Cobalt": 16,
+    "MasterCraft": 10,
+    "Cobalt": 17,
     "Sylvan": 4,
     "Godfrey": 8,
     "Skater": 3,
@@ -91,10 +91,10 @@
     "Performance Boat Center": 161,
     "Formula Boats of Missouri": 74,
     "Marty's Marine": 112,
-    "Performance Marine Watersports": 93,
+    "Performance Marine Watersports": 94,
     "Stateamind Water Sports": 140,
     "All About Boats": 24,
-    "Village Marina & Yacht Club": 63,
+    "Village Marina & Yacht Club": 64,
     "Big Thunder Marine": 120,
     "Surdyke Yamaha & Marina": 349
   },
@@ -968,6 +968,12 @@
       "totalMarket": 1233,
       "btm": 207,
       "competitors": 1026
+    },
+    {
+      "date": "2027-01-01",
+      "totalMarket": 1231,
+      "btm": 207,
+      "competitors": 1024
     }
   ],
   "priceTrend": [
@@ -1705,29 +1711,14 @@
       "date": "2026-12-31",
       "marketAvg": 215104.57,
       "btmAvg": 250509.46
+    },
+    {
+      "date": "2027-01-01",
+      "marketAvg": 215824.2,
+      "btmAvg": 250509.46
     }
   ],
   "recentlySold": [
-    {
-      "date": "2026-11-24",
-      "scanId": "scan-20261124",
-      "dealer": "Big Thunder Marine",
-      "competitorId": "big-thunder-marine",
-      "count": 1,
-      "previousTotal": 207,
-      "newTotal": 206,
-      "detail": "Inventory decreased by 1 (was 207, now 206). New: 110, Used: 96. Reflects the normal one-day change since the prior scan on 2026-11-23."
-    },
-    {
-      "date": "2026-11-24",
-      "scanId": "scan-20261124",
-      "dealer": "Iguana Marine Group",
-      "competitorId": "iguana-marine",
-      "count": 1,
-      "previousTotal": 99,
-      "newTotal": 98,
-      "detail": "Inventory decreased by 1 (was 99, now 98). New: 65, Used: 33. Reflects the normal one-day change since the prior scan on 2026-11-23."
-    },
     {
       "date": "2026-11-24",
       "scanId": "scan-20261124",
@@ -2207,6 +2198,26 @@
       "previousTotal": 45,
       "newTotal": 44,
       "detail": "Inventory decreased by 1 (was 45, now 44). New: 24, Used: 20. Reflects the normal one-day change since the prior scan on 2026-12-29."
+    },
+    {
+      "date": "2027-01-01",
+      "scanId": "scan-20270101",
+      "dealer": "Village Marina & Yacht Club",
+      "competitorId": "village-marina",
+      "count": 1,
+      "previousTotal": 55,
+      "newTotal": 54,
+      "detail": "Inventory decreased by 1 (was 55, now 54). New: 18, Used: 36. Reflects the normal one-day change since the prior scan on 2026-12-31."
+    },
+    {
+      "date": "2027-01-01",
+      "scanId": "scan-20270101",
+      "dealer": "Performance Marine Watersports",
+      "competitorId": "performance-marine",
+      "count": 1,
+      "previousTotal": 44,
+      "newTotal": 43,
+      "detail": "Inventory decreased by 1 (was 44, now 43). New: 24, Used: 19. Reflects the normal one-day change since the prior scan on 2026-12-31."
     }
   ],
   "recentlyAdded": [
@@ -4764,14 +4775,19 @@
       "date": "2026-12-31",
       "type": "data_quality",
       "text": "Nightly scan completed 2026-12-31 (scan-20261231). 3 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: all-about-boats, heartland-marine, surdyke-yamaha."
+    },
+    {
+      "date": "2027-01-01",
+      "type": "data_quality",
+      "text": "Nightly scan completed 2027-01-01 (scan-20270101). 4 dealer(s) failed to load live data and are showing carried-forward values from the prior scan: all-about-boats, heartland-marine, marinemax, surdyke-yamaha."
     }
   ],
   "summary": {
-    "date": "2026-12-31",
-    "scanId": "scan-20261231",
-    "marketTotal": 1233,
-    "credibleChangesCount": 1,
-    "soldCount": 1916,
+    "date": "2027-01-01",
+    "scanId": "scan-20270101",
+    "marketTotal": 1231,
+    "credibleChangesCount": 2,
+    "soldCount": 1918,
     "addedCount": 1185
   },
   "addedByDealer": {
