@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T14:06:08.720659+00:00",
+  "lastUpdated": "2027-01-02T12:46:25.360932+00:00",
   "dealers": [
     {
       "id": "big-thunder-marine",
@@ -86,17 +86,40 @@
       "id": "marinemax",
       "name": "MarineMax",
       "isOwn": false,
-      "totalBoats": 62,
-      "newBoats": 39,
+      "totalBoats": 61,
+      "newBoats": 38,
       "usedBoats": 23,
-      "avgPriceNew": 373835.1,
-      "avgPriceUsed": 373835.1,
+      "avgPriceNew": 358880.89,
+      "avgPriceUsed": 368876.0,
       "byCondition": {
-        "New": 39,
+        "New": 38,
         "Used": 23
       },
-      "byCategory": {},
-      "byBrand": {},
+      "byCategory": {
+        "Performance": 9,
+        "Cruiser / Cabin": 17,
+        "Pontoon / Tritoon": 14,
+        "Yacht": 11,
+        "Fishing": 5,
+        "Center Console": 1,
+        "Other": 1,
+        "Wakeboard / Ski": 1,
+        "Bowrider": 2
+      },
+      "byBrand": {
+        "Sea Ray": 25,
+        "Harris": 14,
+        "Cruisers Yachts": 6,
+        "Galeon": 1,
+        "Boston Whaler": 6,
+        "Sunseeker": 1,
+        "Regal": 1,
+        "Chaparral": 1,
+        "Aviara": 3,
+        "Nautique": 1,
+        "Saxdor": 1,
+        "Ocean Alexander": 1
+      },
       "byLength": {},
       "byPropulsion": {}
     },
@@ -211,13 +234,13 @@
         "Used": 36
       },
       "byCategory": {
-        "Wakeboard / Ski": 7,
         "Pontoon / Tritoon": 3,
+        "Wakeboard / Ski": 7,
+        "Performance": 1,
         "Cruiser / Cabin": 2,
         "Bowrider": 39,
-        "Yacht": 1,
         "Fishing": 1,
-        "Performance": 1
+        "Yacht": 1
       },
       "byBrand": {
         "Carver": 1,
@@ -571,27 +594,27 @@
     }
   ],
   "marketTotals": {
-    "totalBoats": 1231,
-    "newBoats": 628,
+    "totalBoats": 1230,
+    "newBoats": 627,
     "usedBoats": 600,
     "byCondition": {
-      "New": 628,
+      "New": 627,
       "Used": 600
     },
     "byCategory": {
-      "Pontoon / Tritoon": 230,
-      "Wakeboard / Ski": 170,
-      "Center Console": 77,
-      "Cruiser / Cabin": 53,
-      "Bowrider": 188,
-      "Performance": 81,
-      "Yacht": 17,
-      "Fishing": 40,
+      "Pontoon / Tritoon": 244,
+      "Wakeboard / Ski": 171,
+      "Center Console": 78,
+      "Cruiser / Cabin": 70,
+      "Bowrider": 190,
+      "Performance": 90,
+      "Yacht": 28,
+      "Fishing": 45,
       "Power": 9,
-      "Other": 64
+      "Other": 65
     },
     "byBrand": {
-      "Chaparral": 56,
+      "Chaparral": 57,
       "Bennington": 56,
       "Godfrey": 52,
       "Formula": 47,
@@ -599,7 +622,8 @@
       "Four Winns": 45,
       "Barletta": 44,
       "Cobalt": 42,
-      "Regal": 38,
+      "Sea Ray": 41,
+      "Regal": 39,
       "Viaggio": 27,
       "Tige": 26,
       "Malibu": 25,
@@ -608,13 +632,14 @@
       "Monterey": 19,
       "Sunsation Powerboats": 19,
       "MTI": 19,
-      "Sea Ray": 16,
       "Cigarette": 15,
+      "Nautique": 15,
       "Alumacraft": 15,
-      "Nautique": 14,
+      "Harris": 14,
       "Axis": 14,
       "MB Sports": 13,
       "Crownline": 12,
+      "Cruisers Yachts": 10,
       "Skater": 10,
       "iKon": 9,
       "Invictus": 8,
@@ -622,13 +647,14 @@
       "Capoforte": 7,
       "JC Tritoon": 7,
       "Supra": 7,
+      "Boston Whaler": 6,
       "ATX": 5,
       "Yamaha": 5,
       "Sea-Doo": 5,
       "Grady-White": 5,
+      "Aviara": 4,
       "Donzi": 4,
       "Outerlimits": 4,
-      "Cruisers Yachts": 4,
       "Crest": 4,
       "Performance Powerboats": 4,
       "Wellcraft": 4,
@@ -667,7 +693,6 @@
       "Sunsation": 1,
       "Dock & Jetski Dock": 1,
       "Navan": 1,
-      "Aviara": 1,
       "Deep Impact": 1,
       "Glasstream": 1,
       "Mercury Racing": 1,
@@ -676,6 +701,10 @@
       "Heritage": 1,
       "Correct Craft": 1,
       "Cypress Cay": 1,
+      "Galeon": 1,
+      "Sunseeker": 1,
+      "Saxdor": 1,
+      "Ocean Alexander": 1,
       "Ford": 1,
       "Interceptor": 1,
       "Wright Performance": 1,
@@ -709,6 +738,6 @@
     "byLength": {},
     "byPropulsion": {}
   },
-  "scanId": "scan-20270101",
-  "date": "2027-01-01"
+  "scanId": "scan-20270102",
+  "date": "2027-01-02"
 }
